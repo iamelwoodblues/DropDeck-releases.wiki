@@ -1,0 +1,65 @@
+The output is the full-screen picture on your second display. DropDeck finds an HDMI or other external display by itself and goes full screen there; with one display, the output plays in a window. The side panel's **Setup** tab holds where the output goes, its quality, the monitors, the library and the app's own options.
+
+## Starting and stopping the output
+
+- **STOP OUTPUT** (top right) turns the output off (it asks first while something is live). The audience sees black until you start it again. Meanwhile presets check at full speed, clicking a preset auditions it in Preview, and Auto pauses.
+- **START OUTPUT** turns it back on.
+- **Esc** on the output window turns full screen back into a window; pick a display in Setup to go full screen again.
+- **Test pattern** shows colour bars and a grid for lining up a projector.
+
+## Output display
+
+A light and a few words at the top say where the output is: *Output off*, *Starting…*, the display's name, or *In a window*, with the size and frame rate. The dropdown picks:
+
+| Choice | Output goes |
+| --- | --- |
+| Automatic | Full screen on an external display when one is plugged in; otherwise a window (default) |
+| A display by name | Full screen on that display (the list shows size and refresh rate, and marks the built-in and the controls' own screen) |
+| Window | Always a window |
+
+When the output is in a window on the same screen as the controls, it sits behind them, also when the controls are full screen. Tick **Keep output on top** to put it in front.
+
+## Quality
+
+| Setting | What it does | Default |
+| --- | --- | --- |
+| Resolution | Match display, 540p, 720p, 1080p, 1440p or 4K. Lower runs cooler | 1080p |
+| Render scale | 50% to 150%. Lower it if presets can't keep up; above 100% sharpens simple ones | 100% |
+| Adaptive resolution | Heavy presets drop resolution instead of stuttering | On |
+| FPS cap | 24, 30, 50, 60, 120 or Max. 30 halves the load | 60 |
+| Warp detail | Light, Normal, Fine or Ultra: how finely presets warp the picture. Finer is smoother but uses more CPU | Normal |
+
+## Monitors
+
+| Setting | What it does | Default |
+| --- | --- | --- |
+| Half-rate Preview | Preview renders at half the output rate, to save power | On |
+| Monitor fps | 15, 30 or 60: how often PREVIEW and PROGRAM refresh on the controls. The output isn't affected | 30 |
+| Preview on hover | Library thumbnails play live under the mouse | On |
+
+## Library
+
+- **Check presets while live**: lets the background check run while a preset is live. Off gives the show the whole Mac (default off).
+- **Review N heavy presets…**: opens the heavy presets report (see [Checking presets](Checking-presets)).
+- **Texture folders**: where presets find their pictures. Your library's packs and the texture pack inside the app are searched already. **+ Add texture folder…** adds another; × stops looking in one. A preset with a missing texture shows the slashed-picture mark, and its Info lists what's missing.
+
+## App
+
+| Setting | What it does | Default |
+| --- | --- | --- |
+| Animations | Smooth motion for buttons, menus and panels. The Mac's *Reduce motion* setting is followed too | On |
+| Start in full screen | Opens the controls in full screen at launch. Leaving full screen later doesn't change it | Off |
+| Typeface | Electrolize with Space Mono (DropDeck's own look), or System, the Mac's own fonts | Electrolize |
+| Show the welcome screen | Opens the welcome screen again |  |
+
+## Full screen controls
+
+The arrows at the right of the status bar, or **⌃⌘F**, fill the screen with the controls and back.
+
+## Tips for a MacBook Air
+
+The Air has no fan, so it slows down when it gets hot.
+
+- Watch **HEAT** in the status bar. If it turns amber or red, lower the resolution (1080p or 720p) or set **FPS cap** to 30.
+- Leave **Half-rate Preview**, **Adaptive resolution** and **Avoid heavy presets** on.
+- Before a gig, stop the output and let DropDeck check the whole library, then set the speed filter to **Smooth only** for a set that never struggles.
