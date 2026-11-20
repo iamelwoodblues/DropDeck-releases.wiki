@@ -31,7 +31,7 @@ Two presets play at once during a transition, so each gets a share of the frame 
 | **heavy** | Over 45% of the frame budget at full resolution | Plays at a lower resolution ("plays at 70%") when *Adaptive resolution* is on. Without it, **Avoid heavy** keeps it out of Auto if it won't fit at the chosen render scale |
 | **too slow** | Over 90% of the budget even at half resolution | Kept out of Auto while **Avoid heavy** is on (as it is at first); hidden by the *Hide slow* filter |
 
-A preset can also become heavy as it plays: if it runs slowly on the output or in Preview, DropDeck says so and marks it, and **Avoid heavy** then keeps it out of Auto.
+A preset can also become heavy as it plays: if it runs slowly on the output or in Preview, DropDeck says so and marks it, and **Avoid heavy** then keeps it out of Auto. While a camera is on the output or the check is running, it is only skipped until you quit, since they slow every preset.
 
 **Reviewing heavy presets.** *Setup › Library › Review N heavy presets…* lists them with their render scale, frame time and why they were flagged. Tick some (*Tick ≥100%*, *Tick all*, *Tick none*), then **Check N again** to measure them afresh, or **Unflag** to trust them now; they are marked heavy again if they still run slowly.
 
