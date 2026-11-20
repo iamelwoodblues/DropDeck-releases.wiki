@@ -1,4 +1,4 @@
-DropDeck listens to the music, finds the tempo and Beat 1 of every bar, and times takes, Auto, beat effects, overlay motion and FX to that grid. You set up the input and the tempo in the side panel's **Audio** tab, and steer the beat live from the top bar.
+DropDeck listens to the music, finds the tempo and Beat 1 of every bar, and times takes, Auto, beat effects, overlay motion and FX to that grid. You set up the input and the tempo in the side panel's **Audio** tab, and steer the beat live from the top bar. The tab runs from the top: the **Spectrum**, the levels, the **Input**, **Tempo** and **Sync**.
 
 ## Choosing the input
 
@@ -6,13 +6,13 @@ DropDeck listens to the music, finds the tempo and Beat 1 of every bar, and time
 | --- | --- |
 | Default input (named) | The Mac's current input: the built-in microphone, a USB interface, a mixer feed |
 | A named device | Any other input device the Mac has |
-| This Mac's audio | Whatever is playing on this Mac (Spotify, a DJ app, a browser), with no extra driver. Needs macOS 14.2 or later; macOS asks once for permission. On older macOS use a loopback driver such as BlackHole |
+| Mac audio | Whatever is playing on this Mac (Spotify, a DJ app, a browser), with no extra driver. Needs macOS 14.2 or later; macOS asks once for permission. On older macOS use a loopback driver such as BlackHole |
 | Test beat | A built-in beat at **Test BPM** (70 to 180, default 124), for trying things without music |
 | Off | No audio |
 
-Below the input: **Level** (dBFS), an **Onsets** light that flashes on each hit, and **Bass**, **Mid** and **Treble** meters. **Gain** boosts or cuts the input before analysis and visuals (−24 to +24 dB). **Audio reaction** sets how strongly presets react to the music (0 to 4, default 1).
+Above the input, under the spectrum, are the levels: **Level** (dBFS), an **Onsets** light that flashes on each hit, and **Bass**, **Mid** and **Treble** meters. Below the input, **Gain** boosts or cuts it before analysis and visuals (−24 to +24 dB). **Audio reaction** sets how strongly presets react to the music (0 to 4, default 1).
 
-If only silence arrives, DropDeck says where to grant permission: *Microphone* for an input, *Screen & System Audio Recording* for This Mac's audio (both under System Settings › Privacy & Security). If an input stops, it reconnects by itself.
+If only silence arrives, DropDeck says where to grant permission: *Microphone* for an input, *Screen & System Audio Recording* for Mac audio (both under System Settings › Privacy & Security). If an input stops, it reconnects by itself.
 
 ## Tempo
 
@@ -26,7 +26,7 @@ If only silence arrives, DropDeck says where to grant permission: *Microphone* f
 
 ## Steering the beat live
 
-The top bar shows the BPM and its state: *listening*, *detecting*, *locked*, *tapped*, *manual* or *no audio*. Beside it, the beat lights count the bar and *bar 3/8* counts the phrase.
+The top bar shows the BPM and its state: *listening*, *detecting*, *locked*, *tapped*, *manual* or *silent* (shown after about three seconds without sound, so the gaps between hits don't count). Beside it, the beat lights count the bar and *bar 3/8* counts the phrase.
 
 - **TAP** (or **T**): tap along on the beat. Each tap marks a beat; the tempo is the middle of your last few taps, and a pause over 2 seconds starts afresh. A tapped tempo holds for 20 seconds before detection may move it.
 - **½** and **×2**: halve or double the tempo when detection lands an octave off.
@@ -43,8 +43,8 @@ Projectors and TVs add their own delay, so a flash can land after the beat you h
 
 ## Spectrum
 
-The Audio tab ends with a spectrum of the input. The status bar's AUDIO readout shows the same in stereo: 56 bands per channel from 20 Hz to 20 kHz, left above and right below.
+The Audio tab opens with a spectrum of the input. The status bar's AUDIO readout shows the same in stereo: 56 bands per channel from 20 Hz to 20 kHz, left above and right below.
 
 ## How the beat tracker works
 
-The tracker finds onsets (sudden rises in the spectrum), scores candidate tempos against them, and follows the winner with a phase-locked loop. The beat moves to other onsets only on several beats of evidence or for new music, so fills and syncopation can't throw it. *Cut on the drop* and *Match the music* in Auto also use it to notice breakdowns and when the bass returns.
+The tracker finds onsets (sudden rises in the spectrum), scores candidate tempos against them, and follows the winner with a phase-locked loop. The beat moves to other onsets only on several beats of evidence or for new music, so fills and syncopation can't throw it. *Drop cuts* and *Match music* in Auto also use it to notice breakdowns and when the bass returns.

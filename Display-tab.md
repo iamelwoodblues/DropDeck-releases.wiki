@@ -2,7 +2,7 @@ The **Display** tab adjusts the whole picture on the output, whatever preset is 
 
 | Group | Setting | What it does | Range (default) |
 | --- | --- | --- | --- |
-| Freeze and fade | Freeze | Holds the current frame | On / off (off) |
+| Freeze & fade | Freeze | Holds the current frame | On / off (off) |
 |  | Blackout fade | How long Blackout (FADE, B) takes | 0 to 10 s (1 s) |
 | Motion | Speed | How fast presets move. It really slows presets down or speeds them up, not just the frame rate | 0.1× to 3× (1×) |
 |  | Zoom | Crops into the centre | 1× to 3× (1×) |

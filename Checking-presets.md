@@ -1,14 +1,14 @@
-DropDeck **checks** every preset on your Mac: it plays it briefly to a test beat, times it, and tags what it looks like. The results drive the tile badges, the filters, the sorts, the hover card and what Auto will play. A preset not measured yet is marked *not checked yet*.
+DropDeck **checks** every preset on your Mac: it plays it briefly to a test beat, times it, and tags what it looks like. The results drive the tile badges, the filters, the sorts, the captions and tile cards, and what Auto will play. A preset not measured yet is marked *unchecked*.
 
 ## When the check runs
 
 | Situation | How it runs |
 | --- | --- |
-| Output on | Gently in the background, for thumbnails and problems. While a preset is live it holds off, unless **Setup › Check presets while live** is ticked (off by default, giving the show the whole Mac). Presets on screen in the library still get thumbnails |
+| Output on | Gently, for thumbnails and problems, while you work. While a preset is live it holds off, unless **Setup › Live checks** is ticked (off by default, giving the show the whole Mac). Presets on screen in the library still get thumbnails |
 | Output off (STOP OUTPUT) | At full speed, one checker per performance core |
-| You ask | **Check…** in the library toolbar: *Check this list* or *Check all presets*. Or right-click a preset › **Check again** |
+| You ask | **Check…** in the library toolbar: *Check shown* or *Check all*. Or right-click a preset › **Check again** |
 
-The status bar shows *Checking 1,204 of 9,800 · about 3 min left* with **pause** and **Stop**. With the output off, PROGRAM shows the same progress. Before a gig, stop the output and let it check the whole library.
+The status bar shows *Checking 1,204 of 9,800 · about 3 min left* with a pause button, and **Stop** for a check you asked for; paused, it reads *Checking paused · 1,204 of 9,800*. With the output off, PROGRAM shows the same progress. Before a gig, stop the output and let it check the whole library.
 
 ## What a check does
 
@@ -28,20 +28,20 @@ Two presets play at once during a transition, so each gets a share of the frame 
 | Badge | Means | What DropDeck does |
 | --- | --- | --- |
 | *(none)*, smooth | Fits comfortably | Plays at full resolution |
-| **heavy** | Over 45% of the frame budget at full resolution | Plays at a lower resolution ("plays at 70%") when *Adaptive resolution* is on. **Avoid heavy presets** keeps it out of Auto |
-| **too slow** | Over 90% of the budget even at half resolution | Skipped by Auto; hidden by the *Hide too slow* filter |
+| **heavy** | Over 45% of the frame budget at full resolution | Plays at a lower resolution ("plays at 70%") when *Adaptive resolution* is on. Without it, **Avoid heavy** keeps it out of Auto if it won't fit at the chosen render scale |
+| **too slow** | Over 90% of the budget even at half resolution | Kept out of Auto while **Avoid heavy** is on (as it is at first); hidden by the *Hide slow* filter |
 
-A preset can also become heavy live: if it runs slowly on the output, DropDeck says so and marks it.
+A preset can also become heavy as it plays: if it runs slowly on the output or in Preview, DropDeck says so and marks it, and **Avoid heavy** then keeps it out of Auto.
 
-**Reviewing heavy presets.** *Setup › Library › Review N heavy presets…* lists them with their render scale, frame time and why they were flagged. Tick some (*Tick 100% and above*, *Tick all*, *Tick none*), then **Check N again** to measure them afresh, or **Unflag without checking** to trust them now; they are flagged again if they still struggle.
+**Reviewing heavy presets.** *Setup › Library › Review N heavy presets…* lists them with their render scale, frame time and why they were flagged. Tick some (*Tick ≥100%*, *Tick all*, *Tick none*), then **Check N again** to measure them afresh, or **Unflag** to trust them now; they are marked heavy again if they still run slowly.
 
 ## Presets that fail
 
 | Health | Meaning |
 | --- | --- |
-| Fails to load | The visuals engine refused the file |
-| Crashed when played | It crashed a checker, the hover preview or the output |
-| Froze when played | It hung the renderer |
+| Load fails | DropDeck couldn't load the file |
+| Crashed | It crashed a checker, the hover preview or the output |
+| Froze | It froze the output |
 
 Failed presets go to **Needs attention** and Auto skips them. If a preset takes the output down, DropDeck names it, won't use it again, and restarts the output.
 
@@ -58,7 +58,7 @@ Every checked preset gets these tags:
 | Pace | Slow, Medium, Fast |
 | Detail | Minimal, Balanced, Busy |
 | Beat | Strong beat, Loose beat, Ignores beat |
-| Driven by | Bass, Hi-hats, Overall level, Mixed |
+| Driver | Bass, Hi-hats, Overall level, Mixed |
 | Flashes | No flashes, Some flashes, Strong flashes (shown as an amber or red bolt, and ⚠ on the phone) |
 | Textures | A slashed-picture mark when a texture the preset needs is missing |
 
@@ -79,24 +79,26 @@ A small **heartbeat** beside the icons under PREVIEW or PROGRAM shows a watch is
 - Motion and beat tags always stay the check's.
 - A preset the check never measured gets its colours, brightness and flashing from the watches.
 
-The hover card's SOURCE row says where the tags came from: quick check, older check, watched in Preview, watched live, refined in Preview and live, and whether any were corrected by hand.
+The caption's *source* words, and the last line of a tile's card, say where the tags came from: quick check, older check, watched in Preview, watched live, refined in Preview, refined live or refined in Preview and live, and whether any were corrected by hand.
 
-## The hover card
+## The caption
 
-Rest the mouse on the icons under PREVIEW or PROGRAM. They spread open into rows: LOOK, MOTION, MUSIC and the warnings first, then SPEED, FILE, PLAYED, NOTE, TAGS, PACK and SOURCE. When there is more than fits, it pans along, and it folds away a moment after you move off.
+Rest the mouse on the icons under PREVIEW or PROGRAM. They spread apart in one line with their words: the look, movement, music and any warnings first, then speed, file, played, your tags, pack and source. When the line is wider than the picture it pans to and fro; it folds away a moment after you move off.
+
+<img src="images/caption.jpg" width="380" alt="PROGRAM's caption opened out: the preset's colours, movement and pace beside their icons">
 
 ## The Info tab
 
 Select a preset and press **I** (or right-click › Tags › More tags…) to see everything about it in the side panel's **Info** tab:
 
-- **Cue**, **Take now**, **Favourite** and **Check again** buttons.
-- **Your tags**: toggle them, or type a **New tag** and click **Add**.
-- **Tags**: Brightness, Motion, Pace, Detail, Beat, Driven by, Flashes and Darkness, each a dropdown. Pick a value to correct a tag; it sticks. *As measured* undoes it, and **Undo all corrections** undoes them all.
+- **Cue**, **Take**, **Favourite** and **Check again** buttons.
+- **Custom tags**: toggle them, or type a **Tag** and click **Add**.
+- **Tags**: Brightness, Motion, Pace, Detail, Beat, Driver, Flashes and Darkness, each a dropdown. Pick a value to correct a tag; it sticks. *As measured* undoes it, and **Undo corrections** undoes them all.
 - **Measurements**: the raw numbers behind the tags.
-- **Speed on this Mac**, **File** (with its textures, and any that are missing), and **Played** (plays, holds, pulled early, last played).
-- **Quick tags**: the numbered tags you reach from the right-click menu, the phone and MIDI.
+- **Speed**, **File** (with its textures, and any that are missing), and **Played** (plays, holds, pulled early, last played).
+- **Quick tags**: the four numbered tags you reach from the right-click menu, the phone and MIDI. Type in a field to rename one.
 
-## Skip in Auto, and warnings
+## Skip, Allow and warnings
 
-- **Skip in Auto** (right-click a preset, or the menu on PROGRAM) keeps a preset out of Auto without deleting it. It moves to *Needs attention*. **Allow in Auto** brings it back.
+- **Skip** (right-click a preset, or the menu on PROGRAM) keeps a preset out of Auto without deleting it. It moves to *Needs attention*. **Allow** brings it back.
 - **Clear warning** clears a preset's skip, heavy mark and failure, so Auto tries it again.

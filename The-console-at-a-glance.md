@@ -1,34 +1,18 @@
-The console is one window in five areas: the top bar, the live controls (PREVIEW, the take column, PROGRAM and MASTER), the library underneath, the side panel on the right, and the status bar along the bottom.
+![The DropDeck console, its five areas numbered](images/console-areas.jpg)
 
-```text
-┌────────────────────────────────────────────────────────────────────────────┐
-│ TOP BAR   MANUAL | AUTO · BPM · TAP · Beat 1 · Auto status                 │
-│           help · STOP OUTPUT · QUIT                                        │
-├─────────────┬────────────┬─────────────┬────────┬──────────────────────────┤
-│ PREVIEW     │ Take       │ PROGRAM     │ MASTER │ SIDE PANEL               │
-│ cued preset │ Transition │ live preset │ Level  │ ┌──────────────────────┐ │
-│ only you    │ TAKE  CUT  │ what the    │ FADE   │ │ PADS & FX            │ │
-│ see it      │ HOLD  FAV  │ audience    │        │ │ 8 pads, 8 FX buttons │ │
-│             │ T-bar      │ sees        │        │ └──────────────────────┘ │
-├─────────────┴────────────┴─────────────┴────────┤ ┌──────────────────────┐ │
-│ LIBRARY                                         │ │ Tabs                 │ │
-│ ┌───────────┐ ┌──────────────────────────────┐  │ │ Auto     Display     │ │
-│ │ List      │ │ Search · Filters · Sort · …  │  │ │ Overlays Audio       │ │
-│ │ All       │ └──────────────────────────────┘  │ │ Control  Setup       │ │
-│ │ Faves     │ ┌──────────────────────────────┐  │ │ Info                 │ │
-│ │ Cue list  │ │ Preset tiles                 │  │ └──────────────────────┘ │
-│ │ Playlists │ │ click to cue                 │  │                          │
-│ │ Folders   │ │ double-click to take         │  │                          │
-│ └───────────┘ └──────────────────────────────┘  │                          │
-├─────────────────────────────────────────────────┴──────────────────────────┤
-│ STATUS BAR  Engine · FPS · FRAME · CPU · HEAT · AUDIO · MIDI · check       │
-│             messages · full screen                                         │
-└────────────────────────────────────────────────────────────────────────────┘
-```
+The console is one window in five areas:
+
+1. **Top bar**: MANUAL | AUTO, the tempo and the beat, Auto's status, help, STOP OUTPUT and QUIT.
+2. **Live controls**: PREVIEW, the take column (BREAKDOWN, DROP, TAKE, CUT, HOLD, FAVOURITE and the T-bar), PROGRAM and MASTER.
+3. **Library**: the list on the left that picks what to show, the toolbar, and the preset tiles.
+4. **Side panel**: PADS & FX (the pads, the FX buttons and, with a rig, the Light FX) above the eight tabs.
+5. **Status bar**: how the output is running, the audio, MIDI and LIGHTS, the check, the messages and full screen.
 
 PROGRAM, the live picture, is the one box the audience sees; everything else is yours.
 
 ## Top bar
+
+![The top bar](images/console-top-bar.jpg)
 
 From left to right:
 
@@ -36,53 +20,62 @@ From left to right:
 | --- | --- |
 | Logo | Animated DROPDECK logo. Hover for the version and build |
 | **MANUAL \| AUTO** | Manual: you choose and take every preset. Auto: DropDeck picks and takes presets on the beat · A |
-| BPM readout | The tempo, with its state underneath: listening, detecting, locked, tapped, manual or no audio |
+| BPM readout | The tempo, with its state underneath: listening, detecting, locked, tapped, manual or silent |
 | Beat lights | One light per beat of the bar; the big one is Beat 1 |
 | bar n/N | Where you are in the current phrase |
 | **TAP** | Tap along to set the tempo · T |
 | **½** and **×2** | Halve or double the tempo |
 | **Beat 1** | Press on the first beat of a bar to line the bars up · 1 |
 | ⟳ | Re-detect the tempo (takes a few seconds) |
-| Auto status | What Auto is doing: Next in 12 beats, Preparing next…, Checking next…, Mixing…, Held or Paused |
+| Auto status | Shown while Auto is on, saying what it is doing: Next in 12 beats, Preparing next…, Checking next…, Mixing…, Held, Breakdown, Drop, or Paused (output off) |
 | **?** | Help and shortcuts |
-| **STOP OUTPUT** / **START OUTPUT** | Turn the output off (presets then check at full speed) and back on |
-| **QUIT** | Close DropDeck. It asks first while the output is live · ⌘Q |
+| **STOP OUTPUT** / **START OUTPUT** | Turn the output off (it asks first while something is live; presets then check at full speed) and back on |
+| **QUIT** | Close DropDeck. It always asks first; while something is live, **Keep running** is the default · ⌘Q |
 
 ## Live controls
 
+![The live controls: PREVIEW, the take column, PROGRAM and MASTER](images/console-live-controls.jpg)
+
 The row under the top bar holds the two monitors with the take column between them and the master strip on the right. See [Preview and PROGRAM](Preview-and-PROGRAM).
 
-- **PREVIEW** (left): what's cued. Only you see it.
-- **Take column** (centre): TRANSITION, LENGTH and ON at the top; TAKE, CUT, HOLD and FAVOURITE at the bottom; the T-bar beside them.
+- **PREVIEW** (left): the preset waiting to go live. Only you see it.
+- **Take column** (centre): BREAKDOWN and DROP at the top; TAKE, CUT, HOLD and FAVOURITE at the bottom; the T-bar beside them. How a take happens (Transition, Length, Start) is set in the Auto tab.
 - **PROGRAM** (right): what the audience sees.
 - **MASTER** strip: the master fader with its level and the FADE (blackout) button.
 
-Under each monitor, a caption gives the preset's name and a row of icons for what it is like. Rest the mouse on the icons and they unfurl into a card of everything its tags hold.
+Under each monitor, a caption gives the preset's name and a row of icons for what it is like. Rest the mouse on the icons and they spread apart, each with its words: everything its tags hold. See [The caption](Checking-presets#the-caption).
 
 ## Library
 
-The library fills the rest of the window under the live controls. A list on its left picks what to show (All presets, Favourites, Cue list, playlists, Recently played, Needs attention, Not checked yet and Folders); the tiles show those presets. A toolbar above holds search, Preset Filters, sort, detail, thumbnail size and the speed filter. See [The preset library](The-preset-library).
+![The library: the list, the toolbar and the tiles](images/console-library.jpg)
+
+The library fills the rest of the window under the live controls. A list on its left picks what to show (All presets, Favourites, Cue list, playlists, Recently played, Needs attention, Unchecked and Folders); the tiles show those presets. A toolbar above holds search, Preset Filters, sort, detail, thumbnail size and the speed filter. See [The preset library](The-preset-library).
 
 ## Side panel
 
-The panel on the right opens with **PADS & FX** at the top: the eight pads, the eight FX buttons and **All FX off**. Below them are seven tabs: **Auto**, **Display**, **Overlays**, **Audio**, **Control**, **Setup** and **Info**. The » button folds the panel to a narrow rail of just the pads and FX, which gives the monitors and library more room; « unfolds it.
+<img src="images/console-side-panel.jpg" width="372" alt="The side panel: PADS & FX above the Auto tab">
+
+The panel on the right opens with **PADS & FX** at the top: the eight pads, the eight FX buttons and, while an FX is on, **Stop all**; with a rig, the eight Light FX buttons sit under them. Below are eight tabs: **Auto**, **Display**, **Overlays**, **Lights**, **Audio**, **Control**, **Setup** and **Info**. The » button folds the panel to a narrow rail of just the pads and FX, which gives the monitors and library more room; « unfolds it.
 
 ## Status bar
+
+![The status bar](images/console-status-bar.jpg)
 
 From left to right:
 
 | Readout | What it shows |
 | --- | --- |
-| Engine light | Green while the output runs. It swells yellow when the picture stutters, and stays yellow after five stutters in a minute |
+| Engine light | Green while the output runs, red while it restarts, dark with the output off. It swells yellow when the picture stutters, and stays yellow after five stutters in a minute |
 | FPS | Pictures per second the audience sees, against the target |
-| FRAME | Time per frame against the frame budget |
+| FRAME | Frame times against the frame budget |
 | CPU | CPU and memory (100% = one core) |
 | HEAT | How hard the Mac works to stay cool: amber or red means lower the resolution |
 | AUDIO | A stereo spectrum, 20 Hz to 20 kHz, left channel above and right below |
 | MIDI | Lights up when MIDI arrives |
-| Check status | Checking 1,204 of 9,800 · about 3 min left, with pause and stop |
+| LIGHTS | Green while the lighting box answers; dark with no tubes, no port chosen or the lights stopped; amber otherwise. Click it to open the Lights window; right-click it to stop or start the lights |
+| Check status | Checking 1,204 of 9,800 · about 3 min left, with a pause button, and **Stop** for a check you asked for. Paused, it reads Checking paused · 1,204 of 9,800 |
 | Messages | The latest messages take turns; click them, or the list icon, to see recent ones |
 | Uptime and helm | How long DropDeck has run, beside a slowly turning helm |
 | Full screen | Fills the screen with the controls and back · ⌃⌘F |
 
-Clicking the engine light, FPS, FRAME, CPU or HEAT opens the [Performance panel](Performance-panel-and-messages).
+Clicking the engine light, FPS, FRAME, CPU or HEAT opens the Performance panel (see Performance panel and messages, below).

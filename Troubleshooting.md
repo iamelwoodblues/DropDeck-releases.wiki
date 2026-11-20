@@ -6,20 +6,46 @@ Most problems show up as a message in the status bar that says what happened and
 | --- | --- |
 | macOS won't open DropDeck the first time | It isn't notarised yet. System Settings › Privacy & Security › **Open Anyway** (or Control-click › Open on macOS 13 and 14) |
 | *The output can't start: this Mac has no graphics DropDeck can use* | Usually a virtual machine. Run DropDeck on the Mac itself |
-| The welcome screen keeps opening | Tick **Don't show this again** |
+| The welcome screen keeps opening | Tick **Never show** |
 
 ## Sound and beat
 
 | Problem | Fix |
 | --- | --- |
 | *Only silence is arriving* (microphone or input) | Allow microphone access in System Settings › Privacy & Security › Microphone |
-| *Only silence is arriving* (This Mac's audio) | Allow DropDeck in System Settings › Privacy & Security › Screen & System Audio Recording |
-| This Mac's audio is greyed out | It needs macOS 14.2 or later. Use a loopback driver such as BlackHole instead |
+| *Only silence is arriving* (Mac audio) | Allow DropDeck in System Settings › Privacy & Security › Screen & System Audio Recording |
+| Mac audio is greyed out | It needs macOS 14.2 or later. Use a loopback driver such as BlackHole instead |
 | *Audio input stopped; reconnecting…* | DropDeck reconnects by itself. Check the cable or interface if it keeps happening |
 | The tempo is double or half | Press **½** or **×2**, or set **Range** (100–200 for drum & bass) |
 | The bars start on the wrong beat | Press **Beat 1** (or 1) on the first beat of a bar |
 | The music changed and the beat is lost | Press **⟳ Re-detect**; it locks again in about 6 seconds |
 | Flashes land after the beat on the projector | Turn on **Sync test** and raise **Sync offset** until flash and click land together |
+
+## Cameras
+
+| Problem | Fix |
+| --- | --- |
+| *The camera isn't allowed* | Turn on DropDeck in System Settings › Privacy & Security › Camera, then quit and open DropDeck again if the picture doesn't come |
+| The picture says *Allow camera* | macOS is asking: answer its question |
+| *Camera "…" was unplugged* | Plug it in again; layers and pads using it come back by themselves |
+| The picture says *No picture* | Another app may be using the camera. Close it there |
+| The picture says *Output off* | Start the output; the cameras are opened by it |
+| Nothing shows after ticking *Remove background* | Nobody is in view, so there is nothing to keep: step in front of the camera. It finds people, not objects |
+| The edge of the person is rough | Better light helps, and a plain background behind you. **Soften** (under Remove background) fades the person's edge; **Shrink / grow** pulls it in or out |
+| An iPhone isn't in the list | Check Continuity Camera is on for the iPhone and Mac (same Apple Account, Wi-Fi and Bluetooth on); it appears when the iPhone is near |
+
+## Lights
+
+| Problem | Fix |
+| --- | --- |
+| *No port* | Choose the port the box is plugged into on the Lights window's Connection page |
+| *Looking for the box…* stays | The box may not answer ArtPoll: type its address. Check the cable, and that the box's network matches the Mac's port (box menu › Network) |
+| *No answer* and the tubes stay dark | The box may not answer polls even though it works: run **Colours**. If the tubes stay dark, try the other **Universe 1**, and check each tube's ID |
+| *Wrong network* | Set the box's network to match the Mac's port (box menu › Network) |
+| The tubes show the wrong colours | Change **Colour order** in the Rig page until **Colours** is right |
+| The cell climbs from the top | Set **Cell 1** to Top |
+| The cell walk stutters | Lower **Update rate** in the Connection page |
+| macOS asked about the local network | Allow it: DropDeck needs it to send to the box |
 
 ## Picture and performance
 
@@ -30,7 +56,7 @@ Most problems show up as a message in the status bar that says what happened and
 | A preset is marked heavy or too slow | Expected on a busy preset. Review them in Setup › Library › Review heavy presets, or use the *Smooth only* filter |
 | A preset shows a missing-texture mark | Add the folder with its pictures in **Setup › Texture folders** |
 | A preset stays black | With *Blackouts* kept out of Auto, Auto skips it. Otherwise it may simply be dark: check its Info |
-| The output is in a window on the controls' screen | Esc on the output turned it into a window, or there's only one display. Pick a display in Setup, or tick **Keep output on top** |
+| The output is in a window on the controls' screen | Esc on the output turned it into a window, or there's only one display. Pick a display in Setup, or tick **On top** |
 
 ## Crashes and recovery
 
@@ -44,8 +70,8 @@ Most problems show up as a message in the status bar that says what happened and
 | Problem | Fix |
 | --- | --- |
 | *Files only stored online* | Download them in Finder (iCloud Drive, OneDrive), then import again |
-| An import skipped presets you deleted before | Tick **Bring them back** |
-| *Find similar looks* says the preset isn't checked | Check it first (right-click › Check again), then try again |
+| An import skipped presets you deleted before | Tick **Restore** |
+| *Find similar* says the preset isn't checked | Check it first (right-click › Check again), then try again |
 | *Auto has nothing to play* | Pick another list in the library or Auto's *From*, or allow skipped presets |
 | A preset vanished from Auto | It may be skipped, heavy or flagged: look in **Needs attention** |
 
@@ -54,6 +80,8 @@ Most problems show up as a message in the status bar that says what happened and
 | Problem | Fix |
 | --- | --- |
 | The phone can't connect | Put both on the same Wi-Fi, click Allow if macOS asks about incoming connections, and scan the QR code again |
-| *That code didn't work* | Type the 8-character code shown in Control › Phone remote, or make a **New code** |
-| A MIDI controller doesn't appear | Plug it in over USB or Bluetooth and wait a few seconds; check **Use MIDI controllers** is on |
+| *That code didn't work* | Type the 8-character code shown in Control › Phone remote, or make a **Reset code** |
+| *Too many wrong codes: wait a moment.* | Wait half a minute: with the right code the phone connects by itself; otherwise type the code again |
+| The phone can't connect through a VPN or from another network | It isn't meant to: put the phone on the Mac's own Wi-Fi |
+| A MIDI controller doesn't appear | Plug it in over USB or Bluetooth and wait a few seconds; check **Enabled** is on |
 | A fader does nothing at first | Soft takeover is on: move it past the current value |
