@@ -25,7 +25,7 @@ When the output is in a window on the same screen as the controls, it sits behin
 | --- | --- | --- |
 | Resolution | Match display, 540p, 720p, 1080p, 1440p or 4K. Lower runs cooler | 1080p |
 | Render scale | 50% to 150%. Lower it if presets can't keep up; above 100% sharpens simple ones | 100% |
-| Adaptive resolution | Heavy presets drop resolution instead of stuttering | On |
+| Adaptive resolution | Heavy presets drop resolution instead of stuttering (only when the preset itself is slow: one held back by something else, such as a camera on the output, keeps its resolution) | On |
 | FPS cap | 24, 30, 50, 60, 120 or Max. 30 halves the load | 60 |
 | Warp detail | Light, Normal, Fine or Ultra: how finely presets warp the picture. Finer is smoother but uses more CPU | Normal |
 
@@ -39,7 +39,7 @@ When the output is in a window on the same screen as the controls, it sits behin
 
 ## Library
 
-- **Live checks**: keeps checking presets while something is live. Off gives the show the whole Mac (default off).
+- **Live checks**: keeps checking presets while something is live, giving way to the show (also in the **Check…** menu). Off gives the show the whole Mac (on for a new install).
 - **Review N heavy presets…**: opens the heavy presets report (see [Checking presets](Checking-presets)).
 - **Texture folders**: where presets find their pictures. Your library's packs and the texture pack inside the app are searched already. **+ Add texture folder…** adds another; × stops looking in one. A preset with a missing texture shows the slashed-picture mark, and its Info lists what's missing.
 

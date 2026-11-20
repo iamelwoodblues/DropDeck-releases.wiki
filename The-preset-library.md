@@ -17,7 +17,7 @@ The list on the left of the library picks what the tiles show. Drag the line bet
 | Favourites | Starred presets |
 | Cue list | Your running order, with saved playlists indented under it |
 | Recently played | The last 300 presets played, newest first |
-| Needs attention | Presets kept out of Auto with Skip, and presets that failed to load, crashed or froze |
+| Needs attention | Presets that need you to look: kept out of Auto with Skip, failed to load, crashed or froze, stay black in Preview, or marked heavy. While it is open, a row under it for each reason that has presets: **Skipped**, **Can't render**, **Stays black**, **Heavy** |
 | Unchecked | Presets still waiting for their check |
 | Folders | Each pack, with its subfolders folding open underneath |
 
@@ -34,7 +34,7 @@ Right-click a pack for **Rescan** (reads the library from disk again), **Reveal*
 | Thumbnail size | A slider, shown when there is room. Pinching on the trackpad over the tiles works too |
 | Speed filter | All presets, Hide slow, or Smooth only |
 | Count | How many presets are shown |
-| Check… | **Check shown** (this list) or **Check all** (the whole library), on this Mac; see [Checking presets](Checking-presets) |
+| Check… | **Check shown** (what each preset in this list needs), **Check colours** (presets whose colours are out of date) or **Check all** (the whole library), on this Mac, and **Live checks**; see [Checking presets](Checking-presets) |
 
 **Sorting notes.** *Recommended* favours favourites, presets you hold and presets you play often, and sinks presets pulled early, skipped or broken. *Lightest first* sorts by how hard a preset works your Mac. *Slowest first* sorts by pace. *Beat strength* puts presets that lock to the beat first. Unchecked presets go last in the tag-based sorts. *Shuffle* gives a random order; pick it again for a new one.
 

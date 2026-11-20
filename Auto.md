@@ -56,6 +56,6 @@ Then Auto's own:
 - Presets marked **Skip**, and presets that failed to load, crashed or froze.
 - While *Avoid heavy* is on (as it is at first): **too slow** presets, presets marked heavy as they played, and, without *Adaptive resolution*, **heavy** ones that won't fit at the chosen render scale.
 - Whatever *Exclude* names.
-- A preset that stays black in Preview, when Blackouts are kept out (DropDeck says it skipped it).
+- A preset that stays black in Preview, when Blackouts are kept out: until you quit the first time, and until it is checked again the second (see [Presets that stay black](Checking-presets#presets-that-stay-black)).
 
 If nothing is left to play, DropDeck says so: pick another list or allow skipped presets.

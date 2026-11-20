@@ -41,6 +41,7 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Melt | Drawing a layer or pad into the preset itself, so its motion smears it (blends: *Melt only*, *On top + melt*) |
 | Mirror L\|R, Mirror T\|B, Quad, Kaleido | The mirror effects |
 | Mode | How an FX or Light FX button plays when pressed: *Tap/hold*, *Toggle*, *Hold* or *One shot* |
+| Needs attention | Presets that need you to look: *Skipped*, *Can't render*, *Stays black*, *Heavy* |
 | Next | Preview, on the phone |
 | Output | The full-screen picture on the second display; *Stop output* / *Start output*, and the state *Output off* |
 | Pad | One of eight buttons that pop a picture on screen |
@@ -60,10 +61,11 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Shrink / grow, Soften | Moving or softening the edge of a removed background |
 | Similar looks | Presets that look alike (*Find similar*) |
 | Skip / Allow | Keeping a preset out of Auto, or letting it back |
+| Stays black | A preset that stayed black in Preview on two cues, kept out of Auto until checked again |
 | Stop lights / Start lights | DropDeck not driving the tubes at all, or driving them again; the state is *Lights stopped* |
 | Strip | What a tube reads of the picture, *Across* or *Around* the room (the Look page's *Strips*) |
 | Strong beat, Loose beat, Ignores beat | How a preset follows the beat. *On beat* means loose or strong |
 | TAKE | Sending Preview live with a transition |
 | Too slow | Can't keep up even at a lower resolution; skipped |
 | Tube | One of the standing LED lights |
-| Unchecked | Not measured yet |
+| Unchecked | Not measured yet (a preset whose colours are only out of date counts as checked) |

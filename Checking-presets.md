@@ -4,11 +4,21 @@ DropDeck **checks** every preset on your Mac: it plays it briefly to a test beat
 
 | Situation | How it runs |
 | --- | --- |
-| Output on | Gently, for thumbnails and problems, while you work. While a preset is live it holds off, unless **Setup › Live checks** is ticked (off by default, giving the show the whole Mac). Presets on screen in the library still get thumbnails |
-| Output off (STOP OUTPUT) | At full speed, one checker per performance core |
-| You ask | **Check…** in the library toolbar: *Check shown* or *Check all*. Or right-click a preset › **Check again** |
+| Output on | Gently, one preset at a time, while you work. While a preset is live it carries on only with **Live checks** ticked (in the **Check…** menu and *Setup › Library*; on for a new install), and gives way to the show: it waits while a transition runs, the picture stutters or drops frames, a camera is on the output, or the Mac is hot enough to slow itself down, and it never times speed during the show. Presets on screen in the library still get thumbnails |
+| Output off (STOP OUTPUT) | At full speed, one checker per performance core, timing speed too |
+| You ask | **Check…** in the library toolbar: *Check shown*, *Check colours* or *Check all*. Or right-click a preset › **Check again** |
 
 The status bar shows *Checking 1,204 of 9,800 · about 3 min left* with a pause button, and **Stop** for a check you asked for; paused, it reads *Checking paused · 1,204 of 9,800*. With the output off, PROGRAM shows the same progress. Before a gig, stop the output and let it check the whole library.
+
+## What each preset needs
+
+One rule decides what the check has still to do, and the lists, the counts, the status bar and the log all use it:
+
+- **Unchecked**: never checked.
+- **Colours**: checked before 0.4.2, when the colour reading changed; its other tags stand, and only its colours are read again (about half the work of a check). A preset you have played has had its colours read from the screen already, so it needs nothing.
+- **Speed at this size**: timed at another output size, or not yet. A result stays good for sizes within a third of its own pixels (a window a few pixels off the projector's size keeps it); 720p, 1080p, 1440p and 4K are each timed again, with the output off.
+
+**Check…** gathers them: *Check shown* does whatever each preset in the list needs, *Check colours (N)* reads the colours of every preset that needs it, and *Check all* does the whole library. A preset that needs nothing is passed over.
 
 ## What a check does
 
@@ -31,9 +41,13 @@ Two presets play at once during a transition, so each gets a share of the frame 
 | **heavy** | Over 45% of the frame budget at full resolution | Plays at a lower resolution ("plays at 70%") when *Adaptive resolution* is on. Without it, **Avoid heavy** keeps it out of Auto if it won't fit at the chosen render scale |
 | **too slow** | Over 90% of the budget even at half resolution | Kept out of Auto while **Avoid heavy** is on (as it is at first); hidden by the *Hide slow* filter |
 
-A preset can also become heavy as it plays: if it runs slowly on the output or in Preview, DropDeck says so and marks it, and **Avoid heavy** then keeps it out of Auto. While a camera is on the output or the check is running, it is only skipped until you quit, since they slow every preset.
+A preset can also become heavy as it plays: if it runs slowly on the output or in Preview, DropDeck says so and marks it, and **Avoid heavy** then keeps it out of Auto. While Preview times a preset, the check's own work waits, so the timing is the preset's own. While a camera is on the output, it is only skipped until you quit and timed again later, since the camera slows every preset. A mark made at another output size counts as a speed to take again, not as heavy.
 
-**Reviewing heavy presets.** *Setup › Library › Review N heavy presets…* lists them with their render scale, frame time and why they were flagged. Tick some (*Tick ≥100%*, *Tick all*, *Tick none*), then **Check N again** to measure them afresh, or **Unflag** to trust them now; they are marked heavy again if they still run slowly.
+**Reviewing heavy presets.** *Needs attention › Heavy* lists them, and *Setup › Library › Review N heavy presets…* shows them with their render scale, frame time and why they were flagged. Tick some (*Tick ≥100%*, *Tick all*, *Tick none*), then **Check N again** to time them afresh (with the output off; until then they keep their old timing and play), or **Unflag** to trust them now; they are marked heavy again if they still run slowly.
+
+## Presets that stay black
+
+A preset that stays black in Preview for 3 seconds, while music plays and nothing changes the picture (no Freeze, no Display change), gets a strike, and with *Exclude › Blackouts* on, Auto skips it until you quit. A second strike, on another cue, keeps it out until it is checked again: it moves to *Needs attention › Stays black*, and its tile has a black screen mark. If it shows a picture in Preview at any time (cue it by hand to see), its strikes are forgotten. *Check shown* in *Stays black* (or **Clear warning**, or **Check again**) clears them too, so Preview judges it afresh when it is next cued.
 
 ## Presets that fail
 
@@ -43,7 +57,7 @@ A preset can also become heavy as it plays: if it runs slowly on the output or i
 | Crashed | It crashed a checker, the hover preview or the output |
 | Froze | It froze the output |
 
-Failed presets go to **Needs attention** and Auto skips them. If a preset takes the output down, DropDeck names it, won't use it again, and restarts the output.
+Failed presets go to **Needs attention › Can't render** and Auto skips them. If a preset takes the output down, DropDeck names it, won't use it again, and restarts the output. *Check shown* there (or **Check again**) checks them afresh from scratch.
 
 ## Tags
 

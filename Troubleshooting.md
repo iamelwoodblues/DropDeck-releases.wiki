@@ -53,9 +53,9 @@ Most problems show up as a message in the status bar that says what happened and
 | --- | --- |
 | The picture stutters; the status light is yellow | Lower **Resolution** or **Render scale**, set **FPS cap** to 30, leave **Adaptive resolution** on, and check HEAT |
 | HEAT is amber or red | The Mac is slowing to stay cool. Lower the resolution (1080p or 720p) or the FPS cap |
-| A preset is marked heavy or too slow | Expected on a busy preset. Review them in Setup › Library › Review heavy presets, or use the *Smooth only* filter |
+| A preset is marked heavy or too slow | Expected on a busy preset. Review them in *Needs attention › Heavy* or Setup › Library › Review heavy presets, or use the *Smooth only* filter |
 | A preset shows a missing-texture mark | Add the folder with its pictures in **Setup › Texture folders** |
-| A preset stays black | With *Blackouts* kept out of Auto, Auto skips it. Otherwise it may simply be dark: check its Info |
+| A preset stays black | With *Blackouts* kept out of Auto, Auto skips it, and on a second cue it moves to *Needs attention › Stays black*. Cue it by hand: a picture clears it. Otherwise it may simply be dark: check its Info |
 | The output is in a window on the controls' screen | Esc on the output turned it into a window, or there's only one display. Pick a display in Setup, or tick **On top** |
 
 ## Crashes and recovery
