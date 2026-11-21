@@ -5,7 +5,7 @@ The console is one window in five areas:
 1. **Top bar**: MANUAL | AUTO, the tempo and the beat, Auto's status, help, STOP OUTPUT and QUIT.
 2. **Live controls**: PREVIEW, the take column (BREAKDOWN, DROP, TAKE, CUT, HOLD, FAVOURITE and the T-bar), PROGRAM and MASTER.
 3. **Library**: the list on the left that picks what to show, the toolbar, and the preset tiles.
-4. **Side panel**: PADS & FX (the pads, the FX buttons and, with a rig, the Light FX) above the eight tabs.
+4. **Side panel**: PADS & FX (the pads and the FX buttons; with a rig, two pages, **Pads & FX** and **Light FX**) above the eight tabs.
 5. **Status bar**: how the output is running, the audio, MIDI and LIGHTS, the check, the messages and full screen.
 
 PROGRAM, the live picture, is the one box the audience sees; everything else is yours.
@@ -55,7 +55,7 @@ The library fills the rest of the window under the live controls. A list on its 
 
 <img src="images/console-side-panel.jpg" width="372" alt="The side panel: PADS & FX above the Auto tab">
 
-The panel on the right opens with **PADS & FX** at the top: the eight pads, the eight FX buttons and, while an FX is on, **Stop all**; with a rig, the eight Light FX buttons sit under them. Below are eight tabs: **Auto**, **Display**, **Overlays**, **Lights**, **Audio**, **Control**, **Setup** and **Info**. The » button folds the panel to a narrow rail of just the pads and FX, which gives the monitors and library more room; « unfolds it.
+The panel on the right opens with **PADS & FX** at the top: the eight pads, the eight FX buttons and, while an FX is on, **Stop all**. With a rig set up, its top half has two pages, picked with the tabs at its top left: **Pads & FX** (the pads and the FX buttons) and **Light FX** (the sixteen Light FX buttons, four by four, in the same height, so the settings below stay where they are). Below are eight tabs: **Auto**, **Display**, **Overlays**, **Lights**, **Audio**, **Control**, **Setup** and **Info**. The » button folds the panel to a narrow rail of every button, the pads, the FX and, with a rig, the sixteen Light FX (32 in all), which gives the monitors and library more room; « unfolds it.
 
 ## Status bar
 
