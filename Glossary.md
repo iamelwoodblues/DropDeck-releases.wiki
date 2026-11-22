@@ -33,6 +33,8 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Identify | Flashing one tube white to tell which it is |
 | Light effect | BREAKDOWN's or DROP's own effect on the tubes, apart from the sixteen Light FX buttons |
 | Light FX | The sixteen buttons that play effects on the tubes |
+| Flashes, Movers, Washes, Textures, Music | The families the Light FX effects are picked from |
+| Try | Plays a Light FX on the tubes from its settings, while held |
 | Lights (tab and window) | The DMX tubes: their state, and the window that sets them up |
 | Lights off | Putting every tube out until it is switched back |
 | List colour | The colour that marks a pad or layer in the lists; it doesn't change the picture |
