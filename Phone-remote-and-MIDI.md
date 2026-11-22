@@ -34,7 +34,7 @@ Tap the **BPM** at the top, or the Audio row on the Live tab, for *Tempo & audio
 
 <img src="images/phone-tempo.jpg" width="230" alt="Tempo & audio on the phone">
 
-Every button, choice and slider on the phone is the Mac's, with the same look, words and glow; only where things sit differs, to fit a phone. On the phone, the waiting preset is called **Next** (Preview on the Mac), and Favourites are **Faves**.
+Every button, choice and slider on the phone is the Mac's, with the same look, words, glow and motion (a new tab or Light FX page slides in from its side, as on the Mac); only where things sit differs, to fit a phone. On the phone, the waiting preset is called **Next** (Preview on the Mac), and Favourites are **Faves**.
 
 ## MIDI
 
