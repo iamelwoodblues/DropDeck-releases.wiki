@@ -58,7 +58,8 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Remove background | Keeping just the person in a camera's picture |
 | Repeating | A layer that shows for a moment every so often (against *Always on*); *Show now* shows it once |
 | Rig | The tubes as a set |
-| Rise time, Fall time | How slowly a meter's levels climb and fall (the Level meter, the Analyser) |
+| Rise time, Fall time | How slowly a meter's levels climb and fall (the Level meter, the Analyser, Bass pulse) |
+| Layout | How a meter lies on the rig: Vertical (up each tube) or Horizontal (across the tubes) |
 | Setup (tab) | The output, quality, library and app options |
 | Shrink / grow, Soften | Moving or softening the edge of a removed background |
 | Similar looks | Presets that look alike (*Find similar*) |
