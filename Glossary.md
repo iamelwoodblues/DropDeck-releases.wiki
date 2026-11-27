@@ -60,6 +60,7 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Rig | The tubes as a set |
 | Rise time, Fall time | How slowly a meter's levels climb and fall (the Level meter, the Analyser, Bass pulse) |
 | Layout | How a meter lies on the rig: Vertical (up each tube) or Horizontal (across the tubes) |
+| Ramp | How far an effect eases up to speed and back down over each of its cycles |
 | HPF, LPF | The lowest and highest frequencies a meter hears (the Level meter, the Analyser, Bass pulse) |
 | Setup (tab) | The output, quality, library and app options |
 | Shrink / grow, Soften | Moving or softening the edge of a removed background |
