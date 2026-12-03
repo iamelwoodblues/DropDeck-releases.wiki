@@ -72,7 +72,7 @@ From left to right:
 | HEAT | How hard the Mac works to stay cool: amber or red means lower the resolution |
 | AUDIO | A stereo spectrum, 20 Hz to 20 kHz, left channel above and right below |
 | MIDI | Lights up when MIDI arrives |
-| LIGHTS | Green while the lighting box answers; dark with no tubes, no port chosen or the lights stopped; amber otherwise. Click it to open the Lights window; right-click it to stop or start the lights |
+| LIGHTS | Green while the lighting box answers; red when the connection is lost (the cable out, or sending fails); dark with no tubes, no port chosen or the lights stopped; amber otherwise. Click it to open the Lights window; right-click it to stop or start the lights |
 | Check status | Checking 1,204 of 9,800 · about 3 min left, with a pause button, and **Stop** for a check you asked for. Paused, it reads Checking paused · 1,204 of 9,800 |
 | Messages | The latest messages take turns; click them, or the list icon, to see recent ones |
 | Uptime and helm | How long DropDeck has run, beside a slowly turning helm |

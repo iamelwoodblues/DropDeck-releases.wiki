@@ -21,7 +21,7 @@ Out of the box the eight buttons hold these eight effects, in this order. Severa
 
 ## Setting up a button
 
-Right-click an FX button to choose:
+Right-click an FX button to choose (the menu stays open while you set it, until you click outside it or press Esc):
 
 - **Which effect** it runs (any button can run any effect).
 - **Its amount**, where the effect has one.

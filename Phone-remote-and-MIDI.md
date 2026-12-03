@@ -38,10 +38,11 @@ Every button, choice and slider on the phone is the Mac's, with the same look, w
 
 ## MIDI
 
-DropDeck listens to every MIDI controller connected over USB or Bluetooth; one appears in a few seconds. You map controls to actions with **MIDI learn**.
+DropDeck listens to every MIDI controller connected over USB or Bluetooth; one appears in a few seconds, plugged in before DropDeck starts or while it runs. You map controls to actions with **MIDI learn**.
 
 - **Enabled** turns MIDI on or off (on at first).
 - **Soft takeover**: a fader takes over only once it reaches the current value, so nothing jumps (on at first).
+- **X-Touch Mini** runs a Behringer X-Touch Mini with DropDeck's own layout, no mapping needed (off at first; see [X-Touch Mini](#x-touch-mini)).
 - **Controllers** lists what's connected. A controller's dot lights while messages arrive, and its name's tooltip gives the last one.
 
 **Mapping a control**
@@ -61,9 +62,27 @@ Shortcut: right-click HOLD or FAVOURITE and choose **Learn MIDI shortcut…**, t
 | Tempo | Tap tempo, Beat 1, Halve tempo, Double tempo, Re-detect |
 | Display | Speed, Brightness, Contrast, Saturation, Hue shift, Hue cycle, Zoom, Beat pulse, Downbeat flash, Next mirror, Audio reaction, Input gain |
 | Library | Favourite live, Skip live, Quick tag 1 to 4, Saved look 1 to 4 |
-| Lights | Toggle lights, Fade lights, Background state, Lights off, the tuning knobs (Brightness, Saturation, Darks, Floor, Smoothing, Delay, Red, Green, Blue, Width, Flash limit, Block size, Colour threshold), Light FX 1 to 8, and Light FX 1 to 8 level |
+| Lights | Toggle lights, Fade lights, Background state, Lights off, the tuning knobs (Brightness, Saturation, Darks, Floor, Smoothing, Delay, Red, Green, Blue, Width, Flash limit, Block size, Colour threshold), Light FX 1 to 16, and Light FX 1 to 16 level |
 | Pads | Pad 1 to Pad 8 |
 | FX | FX button 1 to 8, Stop all |
 | Overlays | All overlays, Overlay 1 to 4, and Overlay 1 to 4 opacity |
 
-The status bar's MIDI light flashes when messages arrive; its tip names the last one.
+The status bar's MIDI light flashes when messages arrive; its tip names the last one. While the X-Touch Mini preset drives an X-Touch, the X-Touch's page letter (A, B or C) takes the light's place, rolling as the page changes, and brightens the same way.
+
+## X-Touch Mini
+
+Tick **X-Touch Mini** in Control › MIDI and a Behringer X-Touch Mini needs no mapping. DropDeck switches it into MC mode (its MC MODE light comes on, and it keeps that mode until it is switched back) and runs it on three **pages** of its own: A for the visuals, B for Light FX 1 to 8 and C for Light FX 9 to 16. Each knob sits over a column of two buttons. The bottom row is the show's transport on every page.
+
+| | Page A: visuals | Page B: Light FX 1 to 8 | Page C: Light FX 9 to 16 |
+| --- | --- | --- | --- |
+| Knobs 1 to 8 | Speed, Brightness, Contrast, Saturation, Hue shift, Zoom, Beat pulse, Audio reaction | The Level of Light FX 1 to 8, each over its button | The Level of Light FX 9 to 16, each over its button |
+| Top row | FX buttons 1 to 8 | Light FX 1 to 8 | Light FX 9 to 16 |
+| Bottom row | TAKE, BREAKDOWN, DROP, Cue next, Cue previous, CUT, Favourite live, FADE | the same | the same |
+| Fader | Master | The lights' Brightness | The lights' Brightness |
+
+- **Pages.** Its **A** button (▲) goes up a page and **B** (▼) down one, stopping at A and at C. As a page comes on, its own column lights on its own for a moment, ring and both buttons: the first column for A, the second for B, the third for C. After that, A and B show the page: A lit on page A, both on page B, B on page C. The X-Touch's row in Controllers says it too (*Page B*), and so does the status bar, where the X-Touch's page letter takes the MIDI light's place while the preset drives it.
+- **Knobs** turn endlessly, so they never jump: a step moves the value 1/48 of its range (two turns from one end to the other), and a fast turn moves it further. Push a knob to put its value back to the default. Its ring shows the value, lit from the left.
+- **Buttons** play as they do on the Mac (an FX or Light FX button plays by its Mode). Each one lights while what it does is on: an FX or Light FX while it plays (a Light FX waiting for its beat blinks), BREAKDOWN or DROP while it plays, Favourite live while the live preset is a favourite, and FADE while the output is faded to black. TAKE blinks while Preview has a preset to take and lights while it mixes. The cue buttons and CUT light while held. Letting go of a button ends what it began, even after a page change.
+- **The fader** has no motor, so it can't follow the value. With Soft takeover on (as at first) it does nothing until it reaches the value it controls, and after a page change it picks up the new one the same way.
+- **Party lights.** Left alone for 15 seconds, the X-Touch plays to the music: each ring shows a band of the analyser, lowest on the left, and the buttons dance one of the Light FX's effects (Chase, Rise, Sweep, Ripple, Pulse, Bounce, Rain, Build, Scatter, Sparkle, Twinkle or Bass pulse), a new one picked at random every 16 beats. The first touch only wakes it (a button pressed, a knob turned or the fader moved does nothing that time), and its lights show what is on again; left alone again, it goes back to its party lights. Untick **Party lights** under X-Touch Mini to keep it still, or set how long it waits with **Wait** (5 to 120 seconds).
+- While the preset is on, the X-Touch is the preset's, and MIDI learn passes it by. Untick **X-Touch Mini** and DropDeck puts its lights out and switches it back to standard mode, where your own mappings work again. Quitting DropDeck puts its lights out and leaves it in MC mode.

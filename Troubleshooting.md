@@ -85,3 +85,4 @@ Most problems show up as a message in the status bar that says what happened and
 | The phone can't connect through a VPN or from another network | It isn't meant to: put the phone on the Mac's own Wi-Fi |
 | A MIDI controller doesn't appear | Plug it in over USB or Bluetooth and wait a few seconds; check **Enabled** is on |
 | A fader does nothing at first | Soft takeover is on: move it past the current value |
+| The X-Touch Mini's lights don't follow | Tick **X-Touch Mini** and **Enabled** in Control › MIDI; its MC MODE light should then be on |
