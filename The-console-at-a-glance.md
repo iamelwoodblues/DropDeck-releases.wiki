@@ -73,7 +73,8 @@ From left to right:
 | AUDIO | A stereo spectrum, 20 Hz to 20 kHz, left channel above and right below |
 | MIDI | Lights up when MIDI arrives |
 | LIGHTS | Green while the lighting box answers; red when the connection is lost (the cable out, or sending fails); dark with no tubes, no port chosen or the lights stopped; amber otherwise. Click it to open the Lights window; right-click it to stop or start the lights |
-| Check status | Checking 1,204 of 9,800 · about 3 min left, with a pause button, and **Stop** for a check you asked for. Paused, it reads Checking paused · 1,204 of 9,800 |
+| UPDATE | Only while there is an update: purple while a newer DropDeck is out or downloading, green once it is ready to install, amber if its download failed. Click it to open the update pop-up |
+| Check status | Checking 1,204 of 9,800 · about 3 min left, with a pause button, and **Stop** for a check you asked for. Paused, it reads Checking paused · 1,204 of 9,800; waiting for the Mac to cool, Cooling · 1,204 of 9,800. On a narrow window it shows the count alone (Cooling while it waits), and the LIGHTS and UPDATE chips fold to their icon and light to make room for it |
 | Messages | The latest messages take turns; click them, or the list icon, to see recent ones |
 | Uptime and helm | How long DropDeck has run, beside a slowly turning helm |
 | Full screen | Fills the screen with the controls and back · ⌃⌘F |

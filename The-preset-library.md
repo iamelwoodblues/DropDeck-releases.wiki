@@ -17,7 +17,7 @@ The list on the left of the library picks what the tiles show. Drag the line bet
 | Favourites | Starred presets |
 | Cue list | Your running order, with saved playlists indented under it |
 | Recently played | The last 300 presets played, newest first |
-| Needs attention | Presets that need you to look: kept out of Auto with Skip, failed to load, crashed or froze, stay black in Preview, or marked heavy. While it is open, a row under it for each reason that has presets: **Skipped**, **Can't render**, **Stays black**, **Heavy** |
+| Needs attention | Presets that need you to look: kept out of Auto with Skip, failed to load, crashed or froze, stay black in Preview, or marked heavy (too slow in Preview or live while the Mac was cool and nothing else slowed it). While it is open, a row under it for each reason that has presets: **Skipped**, **Can't render**, **Stays black**, **Heavy** |
 | Unchecked | Presets still waiting for their check |
 | Folders | Each pack, with its subfolders folding open underneath |
 

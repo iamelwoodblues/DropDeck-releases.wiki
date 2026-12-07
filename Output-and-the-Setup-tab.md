@@ -1,4 +1,4 @@
-The output is the full-screen picture on your second display. DropDeck finds an HDMI or other external display by itself and goes full screen there; with one display, the output plays in a window. The side panel's **Setup** tab holds where the output goes, its quality, the monitors, the library and the app's own options.
+The output is the full-screen picture on your second display. DropDeck finds an HDMI or other external display by itself and goes full screen there; with one display, the output plays in a window. The side panel's **Setup** tab holds where the output goes, its quality, the monitors, the library, the app's own options and updates.
 
 ## Starting and stopping the output
 
@@ -25,7 +25,7 @@ When the output is in a window on the same screen as the controls, it sits behin
 | --- | --- | --- |
 | Resolution | Match display, 540p, 720p, 1080p, 1440p or 4K. Lower runs cooler | 1080p |
 | Render scale | 50% to 150%. Lower it if presets can't keep up; above 100% sharpens simple ones | 100% |
-| Adaptive resolution | Heavy presets drop resolution instead of stuttering (only when the preset itself is slow: one held back by something else, such as a camera on the output, keeps its resolution) | On |
+| Adaptive resolution | Heavy presets drop resolution instead of stuttering (only when the preset itself is slow: one held back by something else, such as a camera on the output, keeps its resolution). One that slows while the Mac is warm drops resolution all the same, but isn't marked heavy | On |
 | FPS cap | 24, 30, 50, 60, 120 or Max. 30 halves the load | 60 |
 | Warp detail | Light, Normal, Fine or Ultra: how finely presets warp the picture. Finer is smoother but uses more CPU | Normal |
 
@@ -51,6 +51,22 @@ When the output is in a window on the same screen as the controls, it sits behin
 | Launch full screen | Opens the controls in full screen at launch. Leaving full screen later doesn't change it | Off |
 | Typeface | Electrolize with Space Mono (DropDeck's own look), or System, the Mac's own fonts | Electrolize |
 | Show welcome | Opens the welcome screen again |  |
+
+## Updates
+
+| Setting | What it does | Default |
+| --- | --- | --- |
+| Update alerts | Looks on GitHub for a newer DropDeck at start and every six hours. Off, DropDeck only looks when you press **Look now** | On |
+| Look now | Looks at once |  |
+| Update, Restart | **Update** downloads a newer version (as the pop-up's does); once it is ready, **Restart** installs it and opens DropDeck again |  |
+
+Beside the version it says where things stand: *Not looked*, *Looking…*, *Latest version*, *0.9.1 available*, *Downloading 42%*, *Update ready*, *GitHub unreachable*, *Download failed* or *Download damaged*.
+
+What an update does, step by step:
+
+1. **Download.** The release's zip goes to `~/Library/Caches/DropDeck/Updates/`. Cancel stops it, even during the checks below (then nothing installs at quit), and quitting does too.
+2. **Check.** It is kept only if its size and SHA-256 match what GitHub says, it holds just `DropDeck.app`, its signature checks out, and it says it is DropDeck and the version offered. Anything else is *Download damaged*, and nothing changes.
+3. **Install, once DropDeck has quit.** A small helper waits for DropDeck to close, moves the old app to `Updates/previous/` (to go back, drag it to Applications), moves the new one in, and after **Restart** opens it. If it can't, the old app stays, and the next start says so.
 
 ## Full screen controls
 

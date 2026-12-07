@@ -74,3 +74,4 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Too slow | Can't keep up even at a lower resolution; skipped |
 | Tube | One of the standing LED lights |
 | Unchecked | Not measured yet (a preset whose colours are only out of date counts as checked) |
+| Update | A newer DropDeck from GitHub: *Update*, *Look now*, *Restart*, *Skip version*, and the status bar's UPDATE chip |

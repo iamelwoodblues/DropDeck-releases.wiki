@@ -7,6 +7,11 @@ Most problems show up as a message in the status bar that says what happened and
 | macOS won't open DropDeck the first time | It isn't notarised yet. System Settings › Privacy & Security › **Open Anyway** (or Control-click › Open on macOS 13 and 14) |
 | *The output can't start: this Mac has no graphics DropDeck can use* | Usually a virtual machine. Run DropDeck on the Mac itself |
 | The welcome screen keeps opening | Tick **Never show** |
+| *Move DropDeck to Applications to update it here.* | DropDeck runs from Downloads, a disk image, a folder it can't change, or the copy an update kept in `Updates/previous/`. Drag it to Applications and open it from there, or use **Download** to replace it by hand |
+| *GitHub unreachable* in Setup › Updates | The Mac is offline, or GitHub didn't answer. **Look now** tries again |
+| *Download failed* or *Download damaged* | The download stopped, or didn't match the release. Nothing was installed: **Try again** in the pop-up, or **Update** in Setup › Updates |
+| *The update to 0.9.1 couldn't be installed* | The old version stayed. Try the update again; `updater.log` in the log folder says what went wrong |
+| macOS asks again for the microphone, camera or local network after an update | Each version is signed on its own, and macOS asks again for a new one. Click **Allow** once more |
 
 ## Sound and beat
 
@@ -53,7 +58,7 @@ Most problems show up as a message in the status bar that says what happened and
 | --- | --- |
 | The picture stutters; the status light is yellow | Lower **Resolution** or **Render scale**, set **FPS cap** to 30, leave **Adaptive resolution** on, and check HEAT |
 | HEAT is amber or red | The Mac is slowing to stay cool. Lower the resolution (1080p or 720p) or the FPS cap |
-| A preset is marked heavy or too slow | Expected on a busy preset. Review them in *Needs attention › Heavy* or Setup › Library › Review heavy presets, or use the *Smooth only* filter |
+| A preset is marked heavy or too slow | Expected on a busy preset. One found slow while HEAT is amber or red is only skipped until you quit, not marked. Review them in *Needs attention › Heavy* or Setup › Library › Review heavy presets (**Check N again** times them afresh with the output off), or use the *Smooth only* filter |
 | A preset shows a missing-texture mark | Add the folder with its pictures in **Setup › Texture folders** |
 | A preset stays black | With *Blackouts* kept out of Auto, Auto skips it, and on a second cue it moves to *Needs attention › Stays black*. Cue it by hand: a picture clears it. Otherwise it may simply be dark: check its Info |
 | The output is in a window on the controls' screen | Esc on the output turned it into a window, or there's only one display. Pick a display in Setup, or tick **On top** |

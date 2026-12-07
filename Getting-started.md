@@ -6,6 +6,14 @@ You need an Apple Silicon Mac on macOS 13 or later, a second display (optional),
 2. Unzip it and drag **DropDeck** to Applications.
 3. Open it. DropDeck isn't notarised yet, so macOS refuses the first time. Go to **System Settings › Privacy & Security** and click **Open Anyway** (on macOS 13 and 14 you can Control-click the app and choose **Open**). After that it opens normally.
 
+**Updates.** From 0.9.1, DropDeck updates itself (0.9.0 and earlier have to be replaced by hand once more). It looks on GitHub for a newer version when it starts and every six hours:
+
+- **At start**, a pop-up says which version is out and what's new. **Update** downloads it and checks it; **Restart** then quits, installs it and opens DropDeck again, and **Later** installs it the next time you quit. **Later** before downloading just closes the pop-up; **Skip version** stops offering that version (a newer one is still offered); **Release notes** opens the release's page.
+- **During a show** nothing pops up: a small **UPDATE** chip lights in the status bar, and a click on it opens the pop-up.
+- Your presets, favourites and settings are kept, and the version it replaced is kept in `~/Library/Caches/DropDeck/Updates/previous/`.
+- DropDeck has to be in Applications (or another folder you can change) to update itself. Opened from Downloads, from a disk image, or as the copy kept in `Updates/previous/`, the pop-up says *Move DropDeck to Applications to update it here.* and **Download** opens the release's page instead.
+- **Update alerts** in Setup › Updates switches the looking off; **Look now** looks at once.
+
 ## The welcome screen
 
 The welcome screen opens each time DropDeck starts, until you tick **Never show**. It has three parts:

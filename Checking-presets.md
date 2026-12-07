@@ -5,10 +5,10 @@ DropDeck **checks** every preset on your Mac: it plays it briefly to a test beat
 | Situation | How it runs |
 | --- | --- |
 | Output on | Gently, one preset at a time, while you work. While a preset is live it carries on only with **Live checks** ticked (in the **Check…** menu and *Setup › Library*; on for a new install), and gives way to the show: it waits while a transition runs, the picture stutters or drops frames, a camera is on the output, or the Mac is hot enough to slow itself down, and it never times speed during the show. Presets on screen in the library still get thumbnails |
-| Output off (STOP OUTPUT) | At full speed, one checker per performance core, timing speed too |
+| Output off (STOP OUTPUT) | At full speed, one checker per performance core, timing speed too. While the Mac is hot enough to slow itself down (HEAT red), it times nothing: it waits for the Mac to cool, so a timing taken hot doesn't stand, and presets on screen get their thumbnails without one |
 | You ask | **Check…** in the library toolbar: *Check shown*, *Check colours* or *Check all*. Or right-click a preset › **Check again** |
 
-The status bar shows *Checking 1,204 of 9,800 · about 3 min left* with a pause button, and **Stop** for a check you asked for; paused, it reads *Checking paused · 1,204 of 9,800*. With the output off, PROGRAM shows the same progress. Before a gig, stop the output and let it check the whole library.
+The status bar shows *Checking 1,204 of 9,800 · about 3 min left* with a pause button, and **Stop** for a check you asked for; paused, it reads *Checking paused · 1,204 of 9,800*, and while it waits for the Mac to cool, *Cooling · 1,204 of 9,800*. With the output off, PROGRAM shows the same progress. Before a gig, stop the output and let it check the whole library.
 
 ## What each preset needs
 
@@ -41,7 +41,7 @@ Two presets play at once during a transition, so each gets a share of the frame 
 | **heavy** | Over 45% of the frame budget at full resolution | Plays at a lower resolution ("plays at 70%") when *Adaptive resolution* is on. Without it, **Avoid heavy** keeps it out of Auto if it won't fit at the chosen render scale |
 | **too slow** | Over 90% of the budget even at half resolution | Kept out of Auto while **Avoid heavy** is on (as it is at first); hidden by the *Hide slow* filter |
 
-A preset can also become heavy as it plays: if it runs slowly on the output or in Preview, DropDeck says so and marks it, and **Avoid heavy** then keeps it out of Auto. While Preview times a preset, the check's own work waits, so the timing is the preset's own. While a camera is on the output, it is only skipped until you quit and timed again later, since the camera slows every preset. A mark made at another output size counts as a speed to take again, not as heavy.
+A preset can also become heavy as it plays: if it runs slowly on the output or in Preview, DropDeck says so and marks it, and **Avoid heavy** then keeps it out of Auto. While Preview times a preset, the check's own work waits, so the timing is the preset's own. While a camera is on the output, or the Mac is warm (HEAT amber or red), it is only skipped until you quit and timed again later, since either slows every preset: a warm room leaves no lasting marks. A mark made at another output size counts as a speed to take again, not as heavy.
 
 **Reviewing heavy presets.** *Needs attention › Heavy* lists them, and *Setup › Library › Review N heavy presets…* shows them with their render scale, frame time and why they were flagged. Tick some (*Tick ≥100%*, *Tick all*, *Tick none*), then **Check N again** to time them afresh (with the output off; until then they keep their old timing and play), or **Unflag** to trust them now; they are marked heavy again if they still run slowly.
 

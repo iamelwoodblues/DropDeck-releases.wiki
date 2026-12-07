@@ -9,7 +9,7 @@ Every change of preset goes through two monitors: you **cue** a preset into PREV
 
 When the output is off, clicking a preset **auditions** it in Preview instead; it stays in Preview when the output starts again.
 
-Preview also times the waiting preset: its badge says *checking…*, then *⚠ TOO SLOW 23 ms* if it can't keep up. A preset that is too slow there is marked heavy, and with Auto on, Auto cues another. While a camera layer or pad is on the output, or the check is running, every preset runs slower, so one found too slow then is only skipped until you quit, not marked heavy.
+Preview also times the waiting preset: its badge says *checking…*, then *⚠ TOO SLOW 23 ms* if it can't keep up. A preset that is too slow there is marked heavy, and with Auto on, Auto cues another. While a camera layer or pad is on the output, the check is running, or the Mac is warm (HEAT amber or red), every preset runs slower, so one found too slow then is only skipped until you quit, not marked heavy, and its speed is taken again later.
 
 ## Taking it live
 
