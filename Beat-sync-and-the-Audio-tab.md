@@ -19,7 +19,7 @@ If only silence arrives, DropDeck says where to grant permission: *Microphone* f
 | Control | What it does | Default |
 | --- | --- | --- |
 | Detect BPM | On: the tempo comes from the music. Off: use the tempo you set or tap | On |
-| BPM | The tempo, with the detection's confidence; set it by hand when Detect BPM is off (60 to 200) | 120 |
+| BPM | The tempo, with the detection's confidence; set it by hand when Detect BPM is off (40 to 250) | 120 |
 | Range | The expected tempo range: 70–140, 85–170 or 100–200. Stops 87 BPM reading as 174; use 100–200 for drum & bass | 85–170 |
 | Beats / bar | 3, 4 or 6 | 4 |
 | Bars / phrase | 4, 8, 16 or 32 | 8 |
@@ -39,7 +39,6 @@ Projectors and TVs add their own delay, so a flash can land after the beat you h
 
 - **Sync test** makes the output flash and the Mac click on every beat. Raise **Sync offset** until they land together.
 - **Sync offset** fires beat effects earlier (−150 to +250 ms) to make up for display delay.
-- **Nudge** (−10 ms / +10 ms) moves the beat grid earlier or later when the detected beat sits slightly off.
 
 ## Spectrum
 

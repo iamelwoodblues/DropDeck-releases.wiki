@@ -30,7 +30,7 @@ Only a phone on one of the Mac's own networks gets an answer, never one reaching
 | Lights | What the tubes are doing and the box's state, with **Stop lights** / **Start lights** (stopping asks first); the tubes as they are now; **Lights off**, **Fade lights** and **Background state**; **Follows** (Picture or Colours); **Brightness**, **Saturation**, **Darks** and **Smoothing**; the sixteen **Light FX** buttons, eight at a time (**1–8** or **9–16**, beside **Stop all**), four across as in the Mac's side panel, which tap and hold as they do on the Mac and glow in the colour they send. Set the buttons up on the Mac. With no rig it says how to set one up |
 | Stats | Frame rate, frame time, stutters, CPU, heat, render size, audio to output delay, audio input, running time and what's connected, with the Mac's warnings listed under them; the tab gets an amber mark while there are any |
 
-Tap the **BPM** at the top, or the Audio row on the Live tab, for *Tempo & audio*: **TAP**, ½×, 2×, Beat 1, ⟳ Re-detect, Nudge ±10 ms, Detect BPM with manual ±1 and ±0.1 steps, and the Mac's audio **Gain**. Skipping the live preset and stopping the output ask first.
+Tap the **BPM** at the top, or the Audio row on the Live tab, for *Tempo & audio*: **TAP**, ½×, 2×, Beat 1, ⟳ Re-detect, Detect BPM with manual ±1 and ±0.1 steps, and the Mac's audio **Gain**. Skipping the live preset and stopping the output ask first.
 
 <img src="images/phone-tempo.jpg" width="230" alt="Tempo & audio on the phone">
 

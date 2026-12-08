@@ -27,7 +27,7 @@ From left to right:
 | **½** and **×2** | Halve or double the tempo |
 | **Beat 1** | Press on the first beat of a bar to line the bars up · 1 |
 | ⟳ | Re-detect the tempo (takes a few seconds) |
-| Auto status | Shown while Auto is on, saying what it is doing: Next in 12 beats, Preparing next…, Checking next…, Mixing…, Held, Breakdown, Drop, or Paused (output off) |
+| Auto status | Shown while Auto is on, saying what it is doing: Next in 12 beats (Next in 0:12, in minutes and seconds, without a tempo), Preparing next…, Checking next…, Mixing…, Held, Breakdown, Drop, or Paused (output off) |
 | **?** | Help and shortcuts |
 | **STOP OUTPUT** / **START OUTPUT** | Turn the output off (it asks first while something is live; presets then check at full speed) and back on |
 | **QUIT** | Close DropDeck. It always asks first; while something is live, **Keep running** is the default · ⌘Q |

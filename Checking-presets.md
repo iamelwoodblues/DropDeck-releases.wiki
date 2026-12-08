@@ -114,5 +114,5 @@ Select a preset and press **I** (or right-click › Tags › More tags…) to se
 
 ## Skip, Allow and warnings
 
-- **Skip** (right-click a preset, or the menu on PROGRAM) keeps a preset out of Auto without deleting it. It moves to *Needs attention*. **Allow** brings it back.
+- **Skip** (right-click a preset, or the menu on PROGRAM) keeps a preset out of Auto without deleting it. It moves to *Needs attention*. **Allow**, in the same two menus, brings it back.
 - **Clear warning** clears a preset's skip, heavy mark and failure, so Auto tries it again.

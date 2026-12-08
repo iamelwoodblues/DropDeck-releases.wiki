@@ -35,7 +35,7 @@ Press **?** in DropDeck for the help window, *Help*, which lists the main ones. 
 | Double-click a preset | Cue it and send it live |
 | Double-click PREVIEW | Take it |
 | Double-click PROGRAM | Find the live preset in the library |
-| Right-click PROGRAM | Favourite, Skip, Find similar or Reveal the live preset |
+| Right-click PROGRAM | Favourite, Skip or Allow, Find similar or Reveal the live preset |
 | Drag the T-bar | Fade by hand |
 | Pinch over the tiles | Resize thumbnails |
 | Drag a layer on PROGRAM | Move it; pinch to resize it |

@@ -63,7 +63,7 @@ The right-click menu has: **Cue** · **Take** · **Favourite** · **Remove**, Mo
 
 ## Favourites and your own tags
 
-- **Favourites**: right-click › Favourite, press **S** on a selected preset, or **F** (or the FAVOURITE button) for the live one.
+- **Favourites**: right-click › Favourite, press **S** on a selected preset, or **F** (or the FAVOURITE button) for the live one. Favouriting the live one says so in a message (*Favourited: …* or *Unfavourited: …*), whether from the Mac, the phone or MIDI.
 - **Custom tags** are hashtags you add yourself. Four quick tags come ready: **#Intro**, **#Peak**, **#Chill** and **#Closer** (rename them in the Info tab's **Quick tags**). Toggle them from the right-click menu's *Tags*; add new ones in the Info tab. Custom tags appear in Preset Filters, and MIDI can toggle quick tags on the live preset.
 
 ## The cue list and playlists
