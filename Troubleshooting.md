@@ -51,6 +51,11 @@ Most problems show up as a message in the status bar that says what happened and
 | The cell climbs from the top | Set **Cell 1** to Top |
 | The cell walk stutters | Lower **Update rate** in the Connection page |
 | macOS asked about the local network | Allow it: DropDeck needs it to send to the box |
+| RDM finds nothing | Choose Art-Net (sACN has no RDM), and check the box answers and does RDM, the fixtures do RDM and are switched on, and the cable runs from the box's output through them to a terminator; then press **Find** again |
+| A fixture RDM found has **Add…**, not Add | No fixture type in the library has its RDM ids: import its GDTF file on the Fixture types page, or pick its type from the menu |
+| A moving head turns the wrong way | Set **Invert** for its Pan or Tilt on the Rig page |
+| A head swings too fast, or a fixture's colours flicker | Set its **Limits** on the Rig page: Move speed, Colour fade, Wheel wait or its own Flash limit |
+| A Light FX doesn't play on some fixtures | Check the button's **Fixtures** and **Kinds**, and the fixture type's **Kind** on the Fixture types page |
 
 ## Picture and performance
 
