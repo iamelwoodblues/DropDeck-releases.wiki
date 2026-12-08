@@ -6,6 +6,7 @@ Everything DropDeck keeps lives in three folders in your user Library: `Applicat
 | Favourites, your tags, tag corrections, play counts, holds and speed results | `~/Library/Application Support/DropDeck/library.sqlite` |
 | Imported presets, a folder per pack | `~/Library/Application Support/DropDeck/Presets/` |
 | Their textures, a folder per pack | `~/Library/Application Support/DropDeck/Textures/` |
+| Fixture types made or imported (`library.json`), and a copy of each GDTF file read | `~/Library/Application Support/DropDeck/Fixtures/` |
 | Thumbnails | `~/Library/Caches/DropDeck/thumbs/` |
 | Rendered text layers | `~/Library/Caches/DropDeck/overlays/` |
 | A downloaded update, and the version the last one replaced | `~/Library/Caches/DropDeck/Updates/` (the replaced version in `previous/`) |

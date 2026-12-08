@@ -2,47 +2,63 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 
 | Term | Meaning |
 | --- | --- |
+| Address | Where a fixture's channels start: *By ID* (the ID picks them, as for the tubes) or by hand, a *Universe* and *Channel* |
 | Auto | The auto-pilot that picks and takes presets on the beat |
 | Auto (tab) | The side tab with Auto's settings, and how TAKE, BREAKDOWN and DROP play |
-| Auto gain | Lifting quiet music so a meter still fills the tubes |
-| Background state | What the tubes fall back to, when you switch it on (*Fade to: Background state*; what it shows is its *Background look*) |
+| Area | Where a fixture placed on the *Mapping* page reads, and how its cells lie there: *Strip*, *Line*, *Spot* or *Grid* (*Room* while it follows the room), and its *Turn* |
+| Auto gain | Lifting quiet music so a meter still fills the fixtures |
+| Background state | What the fixtures fall back to, when you switch it on (*Fade to: Background state*; what it shows is its *Background look*) |
 | Beat 1 | The first beat of the bar |
-| Blackout | A fade to black and back (FADE, B). Also a lights test; putting the tubes out is *Lights off* |
+| Blackout | A fade to black and back (FADE, B). Also a lights test; putting the fixtures out is *Lights off* |
 | BREAKDOWN | The button that morphs to a calm preset until the drop; *Breakdown* in words |
-| Calibration | A still picture shown on the output and the tubes at once, to match the tubes to the projector (the Tuning page's pictures: White, Red, … Colour bands, Grey bands) |
+| Calibration | A still picture shown on the output and the fixtures at once, to match the fixtures to the projector (the Tuning page's pictures: White, Red, … Colour bands, Grey bands) |
 | Camera | A live picture from a webcam, an iPhone or a capture card, as a layer or a pad (kind *CAM* in the list) |
 | Camera colour and effects | What changes a camera's picture: *Colour* (Brightness, Contrast, Saturation, Hue) and *Effects* (Invert, Black and white, Sepia, Threshold, Posterise, Pixelate, Edges); also Mirror, Flip and Square |
-| Cell | One of a tube's 24 lit sections, red, green and blue |
-| Cell walk | One cell climbing from the floor, to test the tubes |
+| Cell | One of a fixture's lit sections: a PAR has one, a tube 24 |
+| Cell walk | One cell climbing from the floor, to test the fixtures |
 | Check | DropDeck playing a preset briefly to time it and tag it. *Check again* measures it afresh |
+| Columns | How many cells a row of a panel's mode has (on the *Fixture types* page) |
 | Control (tab) | The phone remote and MIDI |
 | Corners, Feather | Rounding and softening a picture's edge |
 | Cue | To put a preset in Preview. The *cue list* is your running order |
 | CUT | An instant change, still on the beat |
-| Delay | Holding the tubes back to match the projector (set it with the *Sync test*) |
+| Delay | Holding the fixtures back to match the projector (set it with the *Sync test*) |
 | Display (tab) | Brightness, zoom, colour and beat effects |
 | DROP | The button that cuts to a preset strong on the beat for some bars; *Drop* in words |
-| Fade lights | Fading the tubes out, to the Background state or to black, and back |
+| Fade lights | Fading the fixtures out, to the Background state or to black, and back |
 | Faves | Favourites, on the phone |
 | Favourites | Starred presets |
+| Fixed | A fixture type's channel sent at its default, whatever the show does |
+| Fixture | One light in the rig, of any kind: a tube, a PAR, a pixel bar, a moving wash or head |
+| Fixture type | What kind a fixture is, its modes and channels, read from a GDTF file or made on the *Fixture types* page |
 | Flow | Auto's order that picks presets close in look and energy to the last one |
-| Follows | What a tube shows: *Picture* or *Colours* |
+| Follows | What a fixture shows: *Picture* or *Colours* |
 | Full screen | Filling the screen, with the controls or the output |
 | Heavy | Plays at a lower resolution to keep up |
 | HOLD | Keeps what's live so Auto leaves it alone |
-| Identify | Flashing one tube white to tell which it is |
-| Light effect | BREAKDOWN's or DROP's own effect on the tubes, apart from the sixteen Light FX buttons |
-| Light FX | The sixteen buttons that play effects on the tubes |
-| Flashes, Movers, Washes, Textures, Music | The families the Light FX effects are picked from |
-| Try | Plays a Light FX on the tubes from its settings, while held |
-| Lights (tab and window) | The DMX tubes: their state, and the window that sets them up |
-| Lights off | Putting every tube out until it is switched back |
+| Identify | Flashing one fixture white to tell which it is; a moving head nods |
+| Kinds | Which kinds of fixture a Light FX plays on: *Suitable* (where the effect suits), *All*, *Pixels*, *One-cell*, *Moving heads* |
+| Light effect | BREAKDOWN's or DROP's own effect on the fixtures, apart from the sixteen Light FX buttons |
+| Light FX | The sixteen buttons that play effects on the fixtures |
+| Flashes, Runs, Washes, Textures, Music, Movers | The families the Light FX effects are picked from |
+| Runs | The Light FX that run along and across the fixtures: Chase, Sweep, Ripple, Bounce, Rise, Rain, Build |
+| Movers | The Light FX that move the moving heads round their Aim: Circle, Figure 8, Pan wave, Tilt wave, Fan, Jump |
+| Aim | Where a moving head points when nothing moves it: its Pan and Tilt, in degrees |
+| Pan range, Tilt range | How far a moving head pans and tilts, end to end |
+| Curve | How a fixture's light follows its dimmer: *Linear*, *Square*, *S-curve* or *From file*; DropDeck undoes it |
+| Strobe | How a fixture with a shutter flashes for the strobe effects: *Dimmer*, *Shutter cut* or *Shutter strobe* (its fixture type's *Open*, *Closed*, *Slow strobe* and *Fast strobe* say how) |
+| Slot | One position of a colour wheel, with the value that turns the wheel to it and its colour |
+| Try | Plays a Light FX on the fixtures from its settings, while held |
+| Effects | A Light FX button's list of effects: each time it starts, it plays one of them at random |
+| Lights (tab and window) | The DMX fixtures: their state, and the window that sets them up |
+| Lights off | Putting every fixture out until it is switched back |
 | List colour | The colour that marks a pad or layer in the lists; it doesn't change the picture |
 | Live | What the audience sees right now |
 | Look | A saved set of Preset Filters |
+| Mapping | The Lights page where fixtures are placed on the picture (*Place* on a fixture's Rig form opens it) |
 | Melt | Drawing a layer or pad into the preset itself, so its motion smears it (blends: *Melt only*, *On top + melt*) |
 | Mirror L\|R, Mirror T\|B, Quad, Kaleido | The mirror effects |
-| Mode | How an FX or Light FX button plays when pressed: *Tap/hold*, *Toggle*, *Hold* or *One shot* |
+| Mode | How an FX or Light FX button plays when pressed: *Tap/hold*, *Toggle*, *Hold* or *One shot*. On a fixture, the channel layout it is set to, as its manual names it |
 | Needs attention | Presets that need you to look: *Skipped*, *Can't render*, *Stays black*, *Heavy* |
 | Next | Preview, on the phone |
 | Output | The full-screen picture on the second display; *Stop output* / *Start output*, and the state *Output off* |
@@ -56,10 +72,11 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Rainbow | A Light FX colour that steps round the twelve light colours |
 | Re-detect | Finding the tempo again |
 | Remove background | Keeping just the person in a camera's picture |
+| Repeat | Making a mode's cell-1 channels again for each of its cells |
 | Repeating | A layer that shows for a moment every so often (against *Always on*); *Show now* shows it once |
-| Rig | The tubes as a set |
+| Rig | The fixtures as a set |
 | Rise time, Fall time | How slowly a meter's levels climb and fall (the Level meter, the Analyser, Bass pulse) |
-| Layout | How a meter lies on the rig: Vertical (up each tube) or Horizontal (across the tubes) |
+| Layout | How a meter lies on the rig: Vertical (up each fixture) or Horizontal (across the fixtures) |
 | Ramp | How far an effect eases up to speed and back down over each of its cycles |
 | HPF, LPF | The lowest and highest frequencies a meter hears (the Level meter, the Analyser, Bass pulse) |
 | Setup (tab) | The output, quality, library and app options |
@@ -67,11 +84,13 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Similar looks | Presets that look alike (*Find similar*) |
 | Skip / Allow | Keeping a preset out of Auto, or letting it back |
 | Stays black | A preset that stayed black in Preview on two cues, kept out of Auto until checked again |
-| Stop lights / Start lights | DropDeck not driving the tubes at all, or driving them again; the state is *Lights stopped* |
-| Strip | What a tube reads of the picture, *Across* or *Around* the room (the Look page's *Strips*) |
+| Stop lights / Start lights | DropDeck not driving the fixtures at all, or driving them again; the state is *Lights stopped* |
+| Strip | What a fixture reads of the picture, *Across* or *Around* the room (the Look page's *Strips*) |
 | Strong beat, Loose beat, Ignores beat | How a preset follows the beat. *On beat* means loose or strong |
 | TAKE | Sending Preview live with a transition |
 | Too slow | Can't keep up even at a lower resolution; skipped |
-| Tube | One of the standing LED lights |
+| Tube | The RZ360 LED tube, the built-in fixture type; one with no name is *Tube* and its ID |
 | Unchecked | Not measured yet (a preset whose colours are only out of date counts as checked) |
 | Update | A newer DropDeck from GitHub: *Update*, *Look now*, *Restart*, *Skip version*, and the status bar's UPDATE chip |
+| Whole | A channel that serves every cell of a fixture at once |
+| Zone | A named set of fixtures (*Truss*, *Floor*) a Light FX button can play on; made on the Rig page (*Zones*, *Add*) |

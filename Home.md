@@ -1,4 +1,4 @@
-The DropDeck wiki covers everything the app does, top to bottom. It is written for DropDeck 0.9.3; [download the latest release](https://github.com/iamelwoodblues/DropDeck-releases/releases/latest).
+The DropDeck wiki covers everything the app does, top to bottom. It is written for DropDeck 0.10.0; [download the latest release](https://github.com/iamelwoodblues/DropDeck-releases/releases/latest).
 
 DropDeck is a macOS app that plays MilkDrop presets full screen on a second display while you run the show from your MacBook, like a VJ desk. You line up the next preset in **Preview**, then **TAKE** it live on the beat, or switch on **Auto** and let DropDeck follow the music by itself.
 
@@ -7,12 +7,12 @@ DropDeck is a macOS app that plays MilkDrop presets full screen on a second disp
 |  |  |
 | --- | --- |
 | Platform | macOS 13 or later, Apple Silicon (M1 or later) |
-| Current version | 0.9.3 |
+| Current version | 0.10.0 |
 | Visuals engine | libprojectM 4.1.8, patched for DropDeck (LGPL-2.1, linked dynamically) |
 | Presets | MilkDrop `.milk` and projectM `.prjm` files, imported by you |
 | Audio | Any input device, or *Mac audio* (macOS 14.2 or later) |
 | Control | Mouse and keyboard, MIDI controllers, a phone remote over Wi-Fi |
-| Lights | LED tubes over Art-Net |
+| Lights | LED tubes, PARs, pixel bars and moving lights over Art-Net |
 | Downloads | [DropDeck-releases](https://github.com/iamelwoodblues/DropDeck-releases/releases/latest) |
 
 ## The big ideas
@@ -22,7 +22,7 @@ DropDeck is a macOS app that plays MilkDrop presets full screen on a second disp
 - **Auto.** An auto-pilot that changes presets every so many beats, bars or phrases. Its **Flow** order picks each preset to look and feel close to the last one, like a DJ blending tracks.
 - **A managed library.** Presets are copied into DropDeck's own library, checked on your Mac for speed, and tagged automatically by colour, brightness, motion, pace and how they follow the beat.
 - **Layers on top.** Logo, image, GIF, text and camera layers, eight pads that pop a picture on screen, and eight FX buttons (strobe, hue, invert, mirrors, quad, kaleido, prism).
-- **Lights.** DropDeck can drive LED tubes over Art-Net: they follow the picture or its colours, with sixteen Light FX buttons on top.
+- **Lights.** DropDeck can drive lights over Art-Net, its built-in LED tubes or any fixture from a GDTF file or made here: they follow the picture or its colours, with sixteen Light FX buttons on top.
 - **Built for live use.** The visuals run in a separate process. If a preset crashes, the controls keep working and the output is back within about a second.
 
 ## Who it is for

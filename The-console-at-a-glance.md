@@ -30,7 +30,7 @@ From left to right:
 | Auto status | Shown while Auto is on, saying what it is doing: Next in 12 beats (Next in 0:12, in minutes and seconds, without a tempo), Preparing next…, Checking next…, Mixing…, Held, Breakdown, Drop, or Paused (output off) |
 | **?** | Help and shortcuts |
 | **STOP OUTPUT** / **START OUTPUT** | Turn the output off (it asks first while something is live; presets then check at full speed) and back on |
-| **QUIT** | Close DropDeck. It always asks first; while something is live, **Keep running** is the default · ⌘Q |
+| **QUIT** | Close DropDeck. It always asks first (only an update's **Restart** quits without asking); while something is live, **Keep running** is the default · ⌘Q |
 
 ## Live controls
 
@@ -72,7 +72,7 @@ From left to right:
 | HEAT | How hard the Mac works to stay cool: amber or red means lower the resolution |
 | AUDIO | A stereo spectrum, 20 Hz to 20 kHz, left channel above and right below |
 | MIDI | Lights up when MIDI arrives |
-| LIGHTS | Green while the lighting box answers; red when the connection is lost (the cable out, or sending fails); dark with no tubes, no port chosen or the lights stopped; amber otherwise. Click it to open the Lights window; right-click it to stop or start the lights |
+| LIGHTS | Green while the lighting box answers; red when the connection is lost (the cable out, or sending fails); dark with no fixtures, no port chosen or the lights stopped; amber otherwise. Click it to open the Lights window; right-click it to stop or start the lights |
 | UPDATE | Only while there is an update: purple while a newer DropDeck is out or downloading, green once it is ready to install, amber if its download failed. Click it to open the update pop-up |
 | Check status | Checking 1,204 of 9,800 · about 3 min left, with a pause button, and **Stop** for a check you asked for. Paused, it reads Checking paused · 1,204 of 9,800; waiting for the Mac to cool, Cooling · 1,204 of 9,800. On a narrow window it shows the count alone (Cooling while it waits), and the LIGHTS and UPDATE chips fold to their icon and light to make room for it |
 | Messages | The latest messages take turns; click them, or the list icon, to see recent ones |

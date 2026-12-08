@@ -45,9 +45,9 @@ Most problems show up as a message in the status bar that says what happened and
 | --- | --- |
 | *No port* | Choose the port the box is plugged into on the Lights window's Connection page |
 | *Looking for the box…* stays | The box may not answer ArtPoll: type its address. Check the cable, and that the box's network matches the Mac's port (box menu › Network) |
-| *No answer* and the tubes stay dark | The box may not answer polls even though it works: run **Colours**. If the tubes stay dark, try the other **Universe 1**, and check each tube's ID |
+| *No answer* and the fixtures stay dark | The box may not answer polls even though it works: run **Colours**. If the fixtures stay dark, try the other **Universe 1**, and check each tube's ID |
 | *Wrong network* | Set the box's network to match the Mac's port (box menu › Network) |
-| The tubes show the wrong colours | Change **Colour order** in the Rig page until **Colours** is right |
+| The fixtures show the wrong colours | Change **Colour order** in the Rig page until **Colours** is right |
 | The cell climbs from the top | Set **Cell 1** to Top |
 | The cell walk stutters | Lower **Update rate** in the Connection page |
 | macOS asked about the local network | Allow it: DropDeck needs it to send to the box |
