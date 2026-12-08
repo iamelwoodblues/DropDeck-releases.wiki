@@ -9,7 +9,7 @@ Either way the import opens in the welcome window and works as in [Getting start
 
 ## The library list
 
-The list on the left of the library picks what the tiles show. Drag the line between the list and the tiles to make it wider or narrower.
+The list on the left of the library picks what the tiles show. Drag the line between the list and the tiles to make it wider or narrower. In a narrow window it stops where the toolbar above the tiles would no longer fit.
 
 | Row | Shows |
 | --- | --- |
