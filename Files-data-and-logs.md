@@ -2,7 +2,7 @@ Everything DropDeck keeps lives in three folders in your user Library: `Applicat
 
 | What | Where |
 | --- | --- |
-| Settings: output, Display, Auto, audio, the cue list, playlists, saved looks, overlays, pads, FX buttons, MIDI mappings, the phone remote, and the lights (rig, tuning, Light FX, BREAKDOWN and DROP light effects) | `~/Library/Application Support/DropDeck/settings.json` |
+| Settings: output, Display, Auto, audio, the cue list, playlists, saved looks, overlays, pads, FX buttons, MIDI mappings, the phone remote, and the lights (rig, look, Light FX, BREAKDOWN and DROP light effects) | `~/Library/Application Support/DropDeck/settings.json` |
 | Favourites, your tags, tag corrections, play counts, holds and speed results | `~/Library/Application Support/DropDeck/library.sqlite` |
 | Imported presets, a folder per pack | `~/Library/Application Support/DropDeck/Presets/` |
 | Their textures, a folder per pack | `~/Library/Application Support/DropDeck/Textures/` |

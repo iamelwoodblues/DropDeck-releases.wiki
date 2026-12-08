@@ -1,4 +1,4 @@
-Eight **FX buttons** in PADS & FX change the whole picture for as long as you want: tap to latch one on, hold it for a moment, and right-click to set it up. **Stop all**, shown while one is on, clears them. With a rig, PADS & FX has a third set, **LIGHT FX**, which play on the tubes; see [Light FX](Lights#light-fx).
+Eight **FX buttons** in PADS & FX change the whole picture for as long as you want: tap to latch one on, hold it for a moment, and right-click to set it up. **Stop all**, shown while one is on, clears them. With a rig, PADS & FX has a page of **LIGHT FX**, which play on the fixtures, with a **Stop all** of their own; see [Light FX](Lights#light-fx).
 
 ## The eight effects
 

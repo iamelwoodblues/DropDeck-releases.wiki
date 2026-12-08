@@ -27,7 +27,7 @@ Only a phone on one of the Mac's own networks gets an answer, never one reaching
 | Set | The preset browser: All, Faves, Cue list or Recent, with your saved looks as chips above **Preset Filters**, in name order or shuffled (Shuffle again). Tap to cue, tap three times to take, hold for info and tags. If Auto plays from another list, it offers *Play this set* |
 | FX | The set-up sits above the buttons, always shown: **Edit** is a row of 1 to 8 that picks the button to set up (pressing a button picks it too), then its effect, amount and mode. Under it the eight FX buttons, and **Stop all** |
 | Pads | The pads: tap one to fire it |
-| Lights | What the fixtures are doing and the box's state, with **Stop lights** / **Start lights** (stopping asks first); the fixtures as they are now; **Lights off**, **Fade lights** and **Background state**; **Follows** (Picture or Colours); **Brightness**, **Saturation**, **Darks** and **Smoothing**; the sixteen **Light FX** buttons, eight at a time (**1–8** or **9–16**, beside **Stop all**), four across as in the Mac's side panel, which tap and hold as they do on the Mac and glow in the colour they send. Set the buttons up on the Mac. With no rig it says how to set one up |
+| Lights | What the fixtures are doing and the box's state, with **Stop lights** / **Start lights** (stopping asks first); the rig bar; **Fade lights**, **Background state** and **Lights off**; **Follows** (Picture or Colours); **Brightness**, **Saturation**, **Darks** and **Smoothing**; the sixteen **Light FX** buttons, eight at a time (**1–8** or **9–16**, beside **Stop all**), four across as in the Mac's side panel, which tap and hold as they do on the Mac and glow in the colour they send. Set the buttons up on the Mac. With no rig it says how to set one up |
 | Stats | Frame rate, frame time, stutters, CPU, heat, render size, audio to output delay, audio input, running time and what's connected, with the Mac's warnings listed under them; the tab gets an amber mark while there are any |
 
 Tap the **BPM** at the top, or the Audio row on the Live tab, for *Tempo & audio*: **TAP**, ½×, 2×, Beat 1, ⟳ Re-detect, Detect BPM with manual ±1 and ±0.1 steps, and the Mac's audio **Gain**. Skipping the live preset and stopping the output ask first.
@@ -62,7 +62,7 @@ Shortcut: right-click HOLD or FAVOURITE and choose **Learn MIDI shortcut…**, t
 | Tempo | Tap tempo, Beat 1, Halve tempo, Double tempo, Re-detect |
 | Display | Speed, Brightness, Contrast, Saturation, Hue shift, Hue cycle, Zoom, Beat pulse, Downbeat flash, Next mirror, Audio reaction, Input gain |
 | Library | Favourite live, Skip live, Quick tag 1 to 4, Saved look 1 to 4 |
-| Lights | Toggle lights, Fade lights, Background state, Lights off, the tuning knobs (Brightness, Saturation, Darks, Floor, Smoothing, Delay, Red, Green, Blue, Width, Flash limit, Block size, Colour threshold), Light FX 1 to 16, and Light FX 1 to 16 level |
+| Lights | Toggle lights, Fade lights, Background state, Lights off, the knobs (Brightness, Saturation, Darks, Floor, Smoothing, Delay, Red, Green, Blue, Width, Flash limit, Block size, Colour threshold), Light FX 1 to 16, and Light FX 1 to 16 level |
 | Pads | Pad 1 to Pad 8 |
 | FX | FX button 1 to 8, Stop all |
 | Overlays | All overlays, Overlay 1 to 4, and Overlay 1 to 4 opacity |
