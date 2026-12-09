@@ -11,6 +11,7 @@ You need an Apple Silicon Mac on macOS 13 or later, a second display (optional),
 - **At start**, a pop-up says which version is out and what's new. **Update** downloads it and checks it; **Restart** then quits at once (pressing it is the choice to quit, so the quit question isn't asked, even with something live), installs it and opens DropDeck again, and **Later** installs it the next time you quit. **Later** before downloading just closes the pop-up; **Skip version** stops offering that version (a newer one is still offered); **Release notes** opens the release's page.
 - **During a show** nothing pops up: a small **UPDATE** chip lights in the status bar, and a click on it opens the pop-up.
 - Your presets, favourites and settings are kept, and the version it replaced is kept in `~/Library/Caches/DropDeck/Updates/previous/`.
+- From 0.10.7 an update changes only what is inside the app, which stays where it is, so its Dock icon and aliases go on opening it. The update to 0.10.7 itself can leave a second DropDeck in the Dock once: right-click the old one and choose Options › Remove from Dock, then Options › Keep in Dock on the new one.
 - DropDeck has to be in Applications (or another folder you can change) to update itself. Opened from Downloads, from a disk image, or as the copy kept in `Updates/previous/`, the pop-up says *Move DropDeck to Applications to update it here.* and **Download** opens the release's page instead.
 - **Update alerts** in Setup › Updates switches the looking off; **Look now** looks at once.
 

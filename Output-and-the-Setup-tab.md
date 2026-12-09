@@ -66,7 +66,7 @@ What an update does, step by step:
 
 1. **Download.** The release's zip goes to `~/Library/Caches/DropDeck/Updates/`. Cancel stops it, even during the checks below (then nothing installs at quit), and quitting does too.
 2. **Check.** It is kept only if its size and SHA-256 match what GitHub says, it holds just `DropDeck.app`, its signature checks out, and it says it is DropDeck and the version offered. Anything else is *Download damaged*, and nothing changes.
-3. **Install, once DropDeck has quit.** A small helper waits for DropDeck to close, moves the old app to `Updates/previous/` (to go back, drag it to Applications), moves the new one in, and after **Restart** opens it. If it can't, the old app stays, and the next start says so.
+3. **Install, once DropDeck has quit.** A small helper, the new version's own, waits for DropDeck to close, keeps a copy of the old app in `Updates/previous/` (to go back, drag it to Applications), puts the new version inside the app, which stays where it is, and after **Restart** opens it. If it can't, the old app stays, and the next start says so.
 
 ## Full screen controls
 
