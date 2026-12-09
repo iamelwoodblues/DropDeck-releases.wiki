@@ -49,10 +49,15 @@ Most problems show up as a message in the status bar that says what happened and
 | *Wrong network* | Set the box's network to match the Mac's port (box menu › Network) |
 | The fixtures show the wrong colours | Change **Colour order** in the Rig page until **Colours** is right |
 | The cell climbs from the top | Set **Cell 1** to Top |
+| A warm white, cool white, lime or other added colour stays dark | The type was imported before DropDeck knew those channels: import its GDTF file again (**Import…** on Fixture types) |
+| A UV fixture stays dark | Only the **UV** Light FX lights UV: put it on a button and press it |
+| A strobe stays dark | A strobe is dark until something flashes it: a strobe effect, the Pads and FX Strobe, DROP or an accent. Check **Strobes off**, the **Strobe master**, and that the header doesn't say *Strobes paused*. For a low glow between flashes, raise its type's **Show level** |
+| A pixel bar's strobe LEDs follow the picture | Its type marks them as a **Dimmer**: set those channels to **Strobe dimmer** on Fixture types |
 | The cell walk stutters | Lower **Update rate** in the Connection page |
 | macOS asked about the local network | Allow it: DropDeck needs it to send to the box |
 | RDM finds nothing | Choose Art-Net (sACN has no RDM), and check the box answers and does RDM, the fixtures do RDM and are switched on, and the cable runs from the box's output through them to a terminator; then press **Find** again |
-| A fixture RDM found has **Add…**, not Add | No fixture type in the library has its RDM ids: import its GDTF file on the Fixture types page, or pick its type from the menu |
+| A fixture type RDM made has every channel Fixed | The fixture doesn't describe its channels, or that mode wasn't the one it was in: set each channel's What on the Fixture types page, or import its GDTF file and use that type instead |
+| RDM added fixtures that shouldn't be there, or moved some | Press **Undo** under the list: it takes out the fixtures and the fixture types that Add made, and moves the fixtures back on the fixtures themselves (until the next Find or Add, or the window closes) |
 | A moving head turns the wrong way | Set **Invert** for its Pan or Tilt on the Rig page |
 | A head swings too fast, or a fixture's colours flicker | Set its **Limits** on the Rig page: Move speed, Colour fade, Wheel wait or its own Flash limit |
 | A Light FX doesn't play on some fixtures | Check the button's **Fixtures** and **Kinds**, and the fixture type's **Kind** on the Fixture types page |

@@ -83,7 +83,7 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | PROGRAM | The live monitor's title |
 | R. strobe | Random strobe, on a small button (Pads and FX, the phone) |
 | Rainbow | A Light FX colour that steps round the twelve light colours |
-| RDM | Finding fixtures through their boxes, and setting their address and mode there (*Find*, *Identify*, *Add*; the *Connection* page) |
+| RDM | Finding fixtures through their boxes, setting their address and mode there, and adding them to the rig (*Find*, *Identify*, *Add*, *Add all*, *Undo*, *New type*, *Link*, *Send*; the first row of the *Fixture types* page) |
 | Re-detect | Finding the tempo again |
 | Remove background | Keeping just the person in a camera's picture |
 | Repeat | Making a mode's cell-1 channels again for each of its cells |
@@ -105,7 +105,11 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Strong beat, Loose beat, Ignores beat | How a preset follows the beat. *On beat* means loose or strong |
 | TAKE | Sending Preview live with a transition |
 | Too slow | Can't keep up even at a lower resolution; skipped |
-| Tube | The RZ360 LED tube, the built-in fixture type; one with no name is *Tube* and its ID |
+| Tube | The RZ360 LED tube, the fixture type every library starts with; one with no name is *Tube* and its ID |
+| Balance | A fixture type's trim of each colour it mixes, so its white matches the rest; changes what its fixtures are sent, never what the screens show |
+| Light colours | The twelve colours a Light FX button or the Background state can send, and White; each fixture type says how it makes each (*Mix*, *Macro*, *Slot*) |
+| Colour macro | A channel whose values are colours the fixture makes itself; each one a *macro* |
+| Test (a light colour's) | Lights one fixture type's fixtures in one light colour, the rest dark, to tune it by eye |
 | Unchecked | Not measured yet (a preset whose colours are only out of date counts as checked) |
 | Update | A newer DropDeck from GitHub: *Update*, *Look now*, *Restart*, *Skip version*, and the status bar's UPDATE chip |
 | Whole | A channel that serves every cell of a fixture at once |

@@ -62,7 +62,7 @@ Shortcut: right-click HOLD or FAVOURITE and choose **Learn MIDI shortcut…**, t
 | Tempo | Tap tempo, Beat 1, Halve tempo, Double tempo, Re-detect |
 | Display | Speed, Brightness, Contrast, Saturation, Hue shift, Hue cycle, Zoom, Beat pulse, Downbeat flash, Next mirror, Audio reaction, Input gain |
 | Library | Favourite live, Skip live, Quick tag 1 to 4, Saved look 1 to 4 |
-| Lights | Toggle lights, Fade lights, Background state, Lights off, the knobs (Brightness, Saturation, Darks, Floor, Smoothing, Delay, Red, Green, Blue, Width, Flash limit, Block size, Colour threshold), Light FX 1 to 16, and Light FX 1 to 16 level |
+| Lights | Toggle lights, Fade lights, Background state, Lights off, the knobs (Brightness, Saturation, Darks, Floor, Smoothing, Delay, Width, Flash limit, Block size, Colour threshold), Light FX 1 to 16, and Light FX 1 to 16 level |
 | Pads | Pad 1 to Pad 8 |
 | FX | FX button 1 to 8, Stop all |
 | Overlays | All overlays, Overlay 1 to 4, and Overlay 1 to 4 opacity |
@@ -78,7 +78,7 @@ Tick **X-Touch Mini** in Control › MIDI and a Behringer X-Touch Mini needs no 
 | Knobs 1 to 8 | Speed, Brightness, Contrast, Saturation, Hue shift, Zoom, Beat pulse, Audio reaction | The Level of Light FX 1 to 8, each over its button | The Level of Light FX 9 to 16, each over its button |
 | Top row | FX buttons 1 to 8 | Light FX 1 to 8 | Light FX 9 to 16 |
 | Bottom row | TAKE, BREAKDOWN, DROP, Cue next, Cue previous, CUT, Favourite live, FADE | the same | the same |
-| Fader | Master | The lights' Brightness | The lights' Brightness |
+| Fader | Master | The lights' Brightness | The **Strobe master** |
 
 - **Pages.** Its **A** button (▲) goes up a page and **B** (▼) down one, stopping at A and at C. As a page comes on, its own column lights on its own for a moment, ring and both buttons: the first column for A, the second for B, the third for C. After that, A and B show the page: A lit on page A, both on page B, B on page C. The X-Touch's row in Controllers says it too (*Page B*), and so does the status bar, where the X-Touch's page letter takes the MIDI light's place while the preset drives it.
 - **Knobs** turn endlessly, so they never jump: a step moves the value 1/48 of its range (two turns from one end to the other), and a fast turn moves it further. Push a knob to put its value back to the default. Its ring shows the value, lit from the left.

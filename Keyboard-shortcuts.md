@@ -9,6 +9,7 @@ Press **?** in DropDeck for the help window, *Help*, which lists the main ones. 
 | C | DROP: a lively, beat-driven preset for a while |
 | B | Blackout: fade to black; press again to fade back |
 | H | Hold: keep what's live, so Auto leaves it |
+| V | Accent: one flash on the strobes that take accents by hand |
 | F | Favourite what's live |
 | **Browse** |  |
 | ← ↑ ↓ → | Move through presets |
