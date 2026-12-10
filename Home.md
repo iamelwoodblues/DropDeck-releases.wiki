@@ -15,19 +15,18 @@ DropDeck is a macOS app that plays MilkDrop presets full screen on a second disp
 | Lights | LED tubes, PARs, pixel bars and moving lights over Art-Net |
 | Downloads | [DropDeck-releases](https://github.com/iamelwoodblues/DropDeck-releases/releases/latest) |
 
-## The big ideas
+## Primary features
 
-- **Preview and PROGRAM.** Two monitors sit side by side. Preview is yours alone: try a preset there. PROGRAM is what the audience sees. TAKE blends Preview into PROGRAM with a transition, timed to the next beat, bar or phrase.
-- **Beat sync.** DropDeck listens to the music, finds the tempo and the first beat of each bar, and times takes, effects, overlays and Auto to it.
-- **Auto.** An auto-pilot that changes presets every so many beats, bars or phrases. Its **Flow** order picks each preset to look and feel close to the last one, like a DJ blending tracks.
-- **A managed library.** Presets are copied into DropDeck's own library, checked on your Mac for speed, and tagged automatically by colour, brightness, motion, pace and how they follow the beat.
-- **Layers on top.** Logo, image, GIF, text and camera layers, eight pads that pop a picture on screen, and eight FX buttons (strobe, hue, invert, mirrors, quad, kaleido, prism).
-- **Lights.** DropDeck can drive lights over Art-Net, the RZ360 LED tubes it starts with or any fixture from a GDTF file or made here: they follow the picture or its colours, with sixteen Light FX buttons on top.
-- **Built for live use.** The visuals run in a separate process. If a preset crashes, the controls keep working and the output is back within about a second.
+- **Preview and PROGRAM.** Two monitors sit side by side. Preview shows the next preset in the queue. PROGRAM shows the currently playing preset. TAKE blends Preview into PROGRAM with a transition, timed to the next beat, bar or phrase.
+- **Beat sync.** DropDeck listens to the music, finds the tempo and the first beat of each bar, and times takes, effects and overlays to it.
+- **Auto.** An auto-pilot that changes presets every set number of beats, bars or phrases.
+- **A managed library.** Presets are copied into DropDeck's own library, checked on your Mac for speed, and tagged automatically by colour, brightness, motion, pace and whether they follow the beat.
+- **Overlay layers.** Logo, image, GIF, text and camera layers, eight pads that trigger a picture on screen, and eight FX buttons (strobe, hue, invert, mirrors, quad, kaleido, prism).
+- **Lights.** DropDeck can drive lights over Art-Net, any fixture from a GDTF file or custom made: they follow the picture or its colours, with sixteen Light FX buttons available for effects.
 
 ## Who it is for
 
-DropDeck is for anyone putting visuals on a projector or TV behind music: VJs, DJs who want visuals without a second operator, bands, parties and venues. It works with one screen too, playing the output in a window.
+DropDeck is for anyone putting visuals on a projector or TV behind music: VJs, DJs who want visuals and lights without a second operator, bands, parties and venues. It is intended to be an easy yet powerful app that bridges the gap between entry-level equipment and full professional software such as Resolume.
 
 ## Contents
 
