@@ -75,7 +75,7 @@ A group placed on the picture is one area its fixtures share: a Line is cut into
 
 <img src="images/lights-whole-rig.jpg" width="665" alt="Whole rig's form on the Rig page: Follows, Strips, Width, Cell 1 and Flash limit; Saturation, Darks, Floor, Smoothing and Colour pick under Picture; Spread, Edges and Live colours under Colours">
 
-**Whole rig**, the first row of the Rig page's list, holds the rig's own settings. Every fixture follows them until it sets its own in its form's **Look** (**Follows**, **Saturation**, **Darks**, **Floor**, **Smoothing**, **Colour pick**), where each reads *Rig* until set. So a pixel bar can read the picture while a moving head shows the colours.
+**Whole rig**, the first row of the Rig page's list, holds the rig's own settings. Every fixture follows them until it sets its own in its form's **Look** (**Follows**, **Saturation**, **Darks**, **Floor**, **Smoothing**, **Colour pick**), where each reads *Rig* until set. **Reset**, at the right of the Look heading, puts every one of these back to *Rig*; a double-click puts one slider back. So a pixel bar can read the picture while a moving head shows the colours.
 
 **Follows** is what the fixtures show:
 
