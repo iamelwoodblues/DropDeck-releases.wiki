@@ -1,1 +1,0 @@
-DropDeck is free to download and use; its source code isn't public. The visuals engine, libprojectM, is under the LGPL-2.1 and each release carries its full source with DropDeck's changes. The fonts, icons and texture pack are listed with their licences in the [README](https://github.com/iamelwoodblues/DropDeck-releases#licences).

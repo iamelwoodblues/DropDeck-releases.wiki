@@ -1,1 +1,1 @@
-DropDeck 0.10.9 · [Download](https://github.com/iamelwoodblues/DropDeck-releases/releases/latest) · [README](https://github.com/iamelwoodblues/DropDeck-releases#readme)
+DropDeck 0.10.9 · [Download](https://github.com/iamelwoodblues/DropDeck-releases/releases/latest) · [Release notes](https://github.com/iamelwoodblues/DropDeck-releases/releases) · [Report a problem](https://github.com/iamelwoodblues/DropDeck-releases/issues) · [README](https://github.com/iamelwoodblues/DropDeck-releases#readme)

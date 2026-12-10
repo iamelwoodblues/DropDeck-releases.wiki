@@ -1,49 +1,49 @@
-DropDeck listens to the music, finds the tempo and Beat 1 of every bar, and times takes, Auto, beat effects, overlay motion and FX to that grid. You set up the input and the tempo in the side panel's **Audio** tab, and steer the beat live from the top bar. The tab runs from the top: the **Spectrum**, the levels, the **Input**, **Tempo** and **Sync**.
+DropDeck listens to the music, finds its tempo and Beat 1 of each bar, and times takes, Auto, beat effects, overlay motion and FX to them. The side panel's **Audio** tab sets up the input and the tempo; the top bar steers the beat during the show.
 
-## Choosing the input
+## Spectrum and levels
+
+The tab opens with the **Spectrum** of the input; the status bar's AUDIO readout shows it in stereo, left channel above right. Under it, **Level** shows how loud the input is, **Onsets** flashes on each drum hit, and **Bass**, **Mid** and **Treble** show each part of the sound. If they stay still while music plays, DropDeck isn't hearing it: look at the **Input**.
+
+## Audio input
 
 | Input | Use it for |
 | --- | --- |
-| Default input (named) | The Mac's current input: the built-in microphone, a USB interface, a mixer feed |
-| A named device | Any other input device the Mac has |
-| Mac audio | Whatever is playing on this Mac (Spotify, a DJ app, a browser), with no extra driver. Needs macOS 14.2 or later; macOS asks once for permission. On older macOS use a loopback driver such as BlackHole |
-| Test beat | A built-in beat at **Test BPM** (70 to 180, default 124), for trying things without music |
-| Off | No audio |
+| *Default input* | The Mac's current input, named beside it: the built-in microphone, a USB interface, a mixer feed |
+| A device by name | Any other input the Mac has |
+| *Mac audio* | Whatever plays on this Mac, such as a DJ app. Needs macOS 14.2 or later; on older macOS, use an app such as BlackHole, which passes the Mac's sound to other apps |
+| *Test beat* | A built-in beat for trying DropDeck without music, at **Test BPM**: 70 to 180; default 124 |
+| *Off* | No sound |
 
-Above the input, under the spectrum, are the levels: **Level** (dBFS), an **Onsets** light that flashes on each hit, and **Bass**, **Mid** and **Treble** meters. Below the input, **Gain** boosts or cuts it before analysis and visuals (−24 to +24 dB). **Audio reaction** sets how strongly presets react to the music (0 to 4, default 1).
+If only silence arrives, DropDeck says which permission to turn on in **System Settings › Privacy & Security**: *Microphone* for an input, *Screen & System Audio Recording* for Mac audio. An input that stops reconnects by itself.
 
-If only silence arrives, DropDeck says where to grant permission: *Microphone* for an input, *Screen & System Audio Recording* for Mac audio (both under System Settings › Privacy & Security). If an input stops, it reconnects by itself.
+| Setting | What it does |
+| --- | --- |
+| Gain | Boosts or cuts the input before DropDeck listens to it. −24 to +24 dB; default 0. |
+| Audio reaction | How strongly presets react to the music. 0 to 4; default 1. |
 
-## Tempo
+## Tempo settings
 
-| Control | What it does | Default |
-| --- | --- | --- |
-| Detect BPM | On: the tempo comes from the music. Off: use the tempo you set or tap | On |
-| BPM | The tempo, with the detection's confidence; set it by hand when Detect BPM is off (40 to 250) | 120 |
-| Range | The expected tempo range: 70–140, 85–170 or 100–200. Stops 87 BPM reading as 174; use 100–200 for drum & bass | 85–170 |
-| Beats / bar | 3, 4 or 6 | 4 |
-| Bars / phrase | 4, 8, 16 or 32 | 8 |
+The tempo is counted in BPM, beats per minute. The **Tempo** section shows it large, with *manual*, *detecting…* or how confident the detection is.
 
-## Steering the beat live
-
-The top bar shows the BPM and its state: *listening*, *detecting*, *locked*, *tapped*, *manual* or *silent* (shown after about three seconds without sound, so the gaps between hits don't count). Beside it, the beat lights count the bar and *bar 3/8* counts the phrase.
-
-- **TAP** (or **T**): tap along on the beat. Each tap marks a beat; the tempo is the middle of your last few taps, and a pause over 2 seconds starts afresh. A tapped tempo holds for 20 seconds before detection may move it.
-- **½** and **×2**: halve or double the tempo when detection lands an octave off.
-- **Beat 1** (or **1**): press on the first beat of a bar. Until you do, DropDeck guesses Beat 1 from bass accents.
-- **⟳ Re-detect**: forgets the tempo and listens afresh, after the music changes. It locks again about 6 seconds later. It turns Detect BPM back on if it was off.
+| Setting | What it does |
+| --- | --- |
+| Detect BPM | On: the tempo comes from the music. Off: the tempo stays where it is, or where you set or tap it. Default on. |
+| BPM | The tempo by hand, while Detect BPM is off. 40 to 250; default 120. |
+| Range | The tempos to expect, so 87 BPM never reads as 174; use 100–200 for drum and bass. Default 85–170. |
+| Beats / bar | 3, 4 or 6; default 4. |
+| Bars / phrase | How many bars make a phrase. 4, 8, 16 or 32; default 8. |
 
 ## Sync with the projector
 
-Projectors and TVs add their own delay, so a flash can land after the beat you hear.
+Projectors and TVs add a delay of their own, so a flash can land after the beat you hear. Switch on **Sync test**, which flashes the output and clicks on every beat, and raise **Sync offset** until the two land together. Sync offset fires beat effects earlier: −150 to +250 ms; default 0.
 
-- **Sync test** makes the output flash and the Mac click on every beat. Raise **Sync offset** until they land together.
-- **Sync offset** fires beat effects earlier (−150 to +250 ms) to make up for display delay.
+## Steering the beat from the top bar
 
-## Spectrum
+The top bar shows the BPM and its state (*listening*, *detecting*, *locked*, *tapped*, *manual*, or *silent* after about three seconds without sound), the beat lights for the bar, and *bar 3/8* for the phrase.
 
-The Audio tab opens with a spectrum of the input. The status bar's AUDIO readout shows the same in stereo: 56 bands per channel from 20 Hz to 20 kHz, left above and right below.
+- **TAP** (or **T**): tap on the beat. The tempo follows your last few taps, and a pause of over 2 seconds starts afresh.
+- **½** and **×2**: halve or double the tempo when detection finds half or double the real tempo.
+- **Beat 1** (**1**): press on the first beat of a bar. Until you do, DropDeck guesses it from the bass.
+- **⟳** (Re-detect): forgets the tempo and listens afresh when the music changes. It locks again about 6 seconds later, and switches Detect BPM back on.
 
-## How the beat tracker works
-
-The tracker finds onsets (sudden rises in the spectrum), scores candidate tempos against them, and follows the winner with a phase-locked loop. The beat moves to other onsets only on several beats of evidence or for new music, so fills and syncopation can't throw it. *Drop cuts* and *Match music* in Auto also use it to notice breakdowns and when the bass returns.
+A tapped, halved or doubled tempo holds for 20 seconds before detection may change it. Fills and off-beat hits don't move the beat.

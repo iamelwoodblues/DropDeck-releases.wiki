@@ -1,14 +1,12 @@
+The console is DropDeck's one window, in five areas. This page is a map; the pages after it explain each area.
+
 ![The DropDeck console, its five areas numbered](images/console-areas.jpg)
 
-The console is one window in five areas:
-
-1. **Top bar**: MANUAL | AUTO, the tempo and the beat, Auto's status, help, STOP OUTPUT and QUIT.
-2. **Live controls**: PREVIEW, the take column (BREAKDOWN, DROP, TAKE, CUT, HOLD, FAVOURITE and the T-bar), PROGRAM and MASTER.
-3. **Library**: the list on the left that picks what to show, the toolbar, and the preset tiles.
-4. **Side panel**: PADS & FX (the pads and the FX buttons; with a rig, two pages, **Pads & FX** and **Light FX**) above the eight tabs.
-5. **Status bar**: how the output is running, the audio, MIDI and LIGHTS, the check, the messages and full screen.
-
-PROGRAM, the live picture, is the one box the audience sees; everything else is yours.
+1. **Top bar**: MANUAL | AUTO, the tempo, Auto's status, STOP OUTPUT, QUIT and help.
+2. **Live controls**: PREVIEW, the take column, PROGRAM and MASTER.
+3. **Library**: the list that picks what to show, the toolbar and the preset tiles.
+4. **Side panel**: the pads and FX buttons (with a rig, the Light FX too) above eight tabs.
+5. **Status bar**: the output's health, the sound, MIDI, the lights, the check and messages.
 
 ## Top bar
 
@@ -18,44 +16,35 @@ From left to right:
 
 | Control | What it does |
 | --- | --- |
-| Logo | Animated DROPDECK logo. Hover for the version and build |
-| **MANUAL \| AUTO** | Manual: you choose and take every preset. Auto: DropDeck picks and takes presets on the beat · A |
-| BPM readout | The tempo, with its state underneath: listening, detecting, locked, tapped, manual or silent |
-| Beat lights | One light per beat of the bar; the big one is Beat 1 |
-| bar n/N | Where you are in the current phrase |
-| **TAP** | Tap along to set the tempo · T |
-| **½** and **×2** | Halve or double the tempo |
-| **Beat 1** | Press on the first beat of a bar to line the bars up · 1 |
-| ⟳ | Re-detect the tempo (takes a few seconds) |
-| Auto status | Shown while Auto is on, saying what it is doing: Next in 12 beats (Next in 0:12, in minutes and seconds, without a tempo), Preparing next…, Checking next…, Mixing…, Held, Breakdown, Drop, or Paused (output off) |
-| **?** | Help and shortcuts |
-| **STOP OUTPUT** / **START OUTPUT** | Turn the output off (it asks first while something is live; presets then check at full speed) and back on |
-| **QUIT** | Close DropDeck. It always asks first (only an update's **Restart** quits without asking); while something is live, **Keep running** is the default · ⌘Q |
+| Logo | Hover for the version and build |
+| **MANUAL \| AUTO** | Manual: you choose and take every preset. Auto: DropDeck does it on the beat · A |
+| BPM | The tempo in beats per minute, and its state; see [Steering the beat](Beat-sync-and-the-Audio-tab#steering-the-beat-from-the-top-bar) |
+| Beat lights, bar n/N | The beat of the bar (the big light is Beat 1), and the bar within the phrase, a group of bars set in Audio |
+| **TAP**, **½**, **×2**, **Beat 1**, ⟳ | Tap the tempo (T), halve or double it, mark the first beat of a bar (1), Re-detect. See [Beat sync and the Audio tab](Beat-sync-and-the-Audio-tab) |
+| Auto status | While Auto is on, *Next in 12 beats* or what it waits for. See [Auto](Auto) |
+| **STOP OUTPUT** / **START OUTPUT** | Turn the output off and on. It asks first while something is live |
+| **QUIT** | Close DropDeck. It asks first; while something is live, **Keep running** is the default · ⌘Q |
+| **?** | Help and the main shortcuts |
 
 ## Live controls
 
 ![The live controls: PREVIEW, the take column, PROGRAM and MASTER](images/console-live-controls.jpg)
 
-The row under the top bar holds the two monitors with the take column between them and the master strip on the right. See [Preview and PROGRAM](Preview-and-PROGRAM).
+From left to right: **PREVIEW**, the preset waiting to go live; the take column, with BREAKDOWN and DROP above TAKE, CUT, HOLD, FAVOURITE and the T-bar; **PROGRAM**, what the audience sees; and **MASTER**, the output's level, with **FADE**. Under each monitor, a caption gives the preset's name and icons for its tags. See [Preview and PROGRAM](Preview-and-PROGRAM).
 
-- **PREVIEW** (left): the preset waiting to go live. Only you see it.
-- **Take column** (centre): BREAKDOWN and DROP at the top; TAKE, CUT, HOLD and FAVOURITE at the bottom; the T-bar beside them. How a take happens (Transition, Length, Start) is set in the Auto tab.
-- **PROGRAM** (right): what the audience sees.
-- **MASTER** strip: the master fader with its level and the FADE (blackout) button.
-
-Under each monitor, a caption gives the preset's name and a row of icons for what it is like. Rest the mouse on the icons and they spread apart, each with its words: everything its tags hold. See [The caption](Checking-presets#the-caption).
-
-## Library
+## The library area
 
 ![The library: the list, the toolbar and the tiles](images/console-library.jpg)
 
-The library fills the rest of the window under the live controls. A list on its left picks what to show (All presets, Favourites, Cue list, playlists, Recently played, Needs attention, Unchecked and Folders); the tiles show those presets. A toolbar above holds search, Preset Filters, sort, detail, thumbnail size and the speed filter. See [The preset library](The-preset-library).
+The library fills the window under the live controls. The list on its left picks what the tiles show; the toolbar above them searches, sorts and filters. See [The preset library](The-preset-library).
 
 ## Side panel
 
 <img src="images/console-side-panel.jpg" width="372" alt="The side panel: Pads & FX above the Auto tab">
 
-The panel on the right opens with **PADS & FX** at the top: the eight pads, the eight FX buttons and, while an FX is on, **Stop all**. With a rig set up, its top half has two pages, picked with the tabs at its top left: **Pads & FX** (the pads and the FX buttons) and **Light FX** (the sixteen Light FX buttons, four by four, in the same height, so the settings below stay where they are; while a Light FX is on, **Stop all** there switches every Light FX off). Below are eight tabs: **Auto**, **Display**, **Overlays**, **Lights**, **Audio**, **Control**, **Setup** and **Info**. Picking a tab, or a page, slides it in from that tab's side as the old one slides out the other way (with *Reduce motion* on it fades in instead). The » button folds the panel to a narrow rail of every button, the pads, the FX and, with a rig, the sixteen Light FX (32 in all), which gives the monitors and library more room; « unfolds it.
+**PADS & FX** at the top holds eight pads and eight FX buttons, and **Stop all** while an FX is on. Once the rig has a fixture, the tabs at its top left switch between **Pads & FX** and **Light FX**, the sixteen Light FX buttons.
+
+Below are eight tabs: **Auto**, **Display**, **Overlays**, **Lights**, **Audio**, **Control**, **Setup** and **Info**. The » button folds the panel to a narrow rail of buttons, giving the monitors and the library more room; « unfolds it.
 
 ## Status bar
 
@@ -65,18 +54,14 @@ From left to right:
 
 | Readout | What it shows |
 | --- | --- |
-| Engine light | Green while the output runs, red while it restarts, dark with the output off. It swells yellow when the picture stutters, and stays yellow after five stutters in a minute |
-| FPS | Pictures per second the audience sees, against the target |
-| FRAME | Frame times against the frame budget |
-| CPU | CPU and memory (100% = one core) |
-| HEAT | How hard the Mac works to stay cool: amber or red means lower the resolution |
-| AUDIO | A stereo spectrum, 20 Hz to 20 kHz, left channel above and right below |
-| MIDI | Lights up when MIDI arrives |
-| LIGHTS | Green while a node answers; red when the connection is lost (the cable out, the port with no address, or sending fails); dark with no fixtures, no port chosen or the lights stopped; amber otherwise. Click it to open the Lights window; right-click it to stop or start the lights |
-| UPDATE | Only while there is an update: purple while a newer DropDeck is out or downloading, green once it is ready to install, amber if its download failed. Click it to open the update pop-up |
-| Check status | Checking 1,204 of 9,800 · about 3 min left, with a pause button, and **Stop** for a check you asked for. Paused, it reads Checking paused · 1,204 of 9,800; waiting for the Mac to cool, Cooling · 1,204 of 9,800. On a narrow window it shows the count alone (Cooling while it waits), and the LIGHTS and UPDATE chips fold to their icon and light to make room for it |
-| Messages | The latest messages take turns; click them, or the list icon, to see recent ones |
-| Uptime and helm | How long DropDeck has run, beside a slowly turning helm |
-| Full screen | Fills the screen with the controls and back · ⌃⌘F |
+| Engine light | Green while the output runs, red while it restarts, dark with it off; yellow when the picture stutters, and after five stutters in a minute it stays yellow |
+| FPS, FRAME, CPU, HEAT | Pictures per second the audience sees; time per frame; CPU (100% is one core) and memory; how hard the Mac works to stay cool, where amber or red means lower the resolution |
+| AUDIO | The sound from low to high, left channel above, right below |
+| MIDI | Lights when MIDI arrives. With an X-Touch Mini connected and its layout on, its page letter (A, B or C) shows instead |
+| LIGHTS | Green while a node answers, red when the connection is lost, dark with no fixtures, no network port or the lights stopped, amber otherwise. Click for the Lights window; right-click to **Stop lights** or **Start lights** |
+| UPDATE | Only while there is an update: purple while it is out or downloading, green when ready, amber if the download failed. Click to open it |
+| Check status | The check's progress, with pause, and **Stop** for a check you asked for. See [Checking presets](Checking-presets) |
+| Messages | The latest messages in turn; click them, or the list icon, for recent ones |
+| Uptime, Full screen | How long DropDeck has run; fill the screen with the controls, and back · ⌃⌘F |
 
-Clicking the engine light, FPS, FRAME, CPU or HEAT opens the Performance panel (see Performance panel and messages, below).
+Click the engine light, FPS, FRAME, CPU or HEAT for the [Performance panel](Performance-panel-and-messages).
