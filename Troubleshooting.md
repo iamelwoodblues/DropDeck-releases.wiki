@@ -43,24 +43,28 @@ Most problems show up as a message in the status bar that says what happened and
 
 | Problem | Fix |
 | --- | --- |
-| *No port* | Choose the port the box is plugged into on the Lights window's Connection page |
-| *Looking for the box…* stays | The box may not answer ArtPoll: type its address. Check the cable, and that the box's network matches the Mac's port (box menu › Network) |
-| *No answer* and the fixtures stay dark | The box may not answer polls even though it works: run **Colours**. If the fixtures stay dark, try the other **Universe 1**, and check each tube's ID |
-| *Wrong network* | Set the box's network to match the Mac's port (box menu › Network) |
-| The fixtures show the wrong colours | Change **Colour order** in the Rig page until **Colours** is right |
+| *No port* | Choose the port the node is plugged into on the Lights window's Connection page |
+| *Looking for nodes…* stays | Check the cable, that each node takes Art-Net on its menu, and that its network matches the Mac's port (node menu › Network). A node that never answers ArtPoll: type its address |
+| *No address* | Give the Mac an address on the nodes' network (System Settings › Network › the port › Details › TCP/IP › Manually), typed without leading zeros |
+| *Wrong universe* | Set the fixtures, on their menus and on the Rig page, to a universe a node lists on the Connection page |
+| *No answer* and the fixtures stay dark | The node may not answer polls even though it works: run **Colours**. If the fixtures stay dark, try the other **Universe 1**, and check each tube's ID |
+| Nodes answer and RDM finds the fixtures, but they ignore the show | On each fixture's own menu, set its input to Art-Net (or sACN), and the same address and mode as on the Rig page |
+| *Wrong network* | Set the node's network to match the Mac's port (node menu › Network) |
+| The fixtures show the wrong colours | Check each one's mode and address, on the Rig page and on the fixture, until **Colours** is right; for a strip made here (the RZ360), set its type's **Colour order** on Fixture types |
 | The cell climbs from the top | Set **Cell 1** to Top |
 | A warm white, cool white, lime or other added colour stays dark | The type was imported before DropDeck knew those channels: import its GDTF file again (**Import…** on Fixture types) |
 | A UV fixture stays dark | Only the **UV** Light FX lights UV: put it on a button and press it |
 | A strobe stays dark | A strobe is dark until something flashes it: a strobe effect, the Pads and FX Strobe, DROP or an accent. Check **Strobes off**, the **Strobe master**, and that the header doesn't say *Strobes paused*. For a low glow between flashes, raise its type's **Show level** |
 | A pixel bar's strobe LEDs follow the picture | Its type marks them as a **Dimmer**: set those channels to **Strobe dimmer** on Fixture types |
 | The cell walk stutters | Lower **Update rate** in the Connection page |
-| macOS asked about the local network | Allow it: DropDeck needs it to send to the box |
-| RDM finds nothing | Choose Art-Net (sACN has no RDM), and check the box answers and does RDM, the fixtures do RDM and are switched on, and the cable runs from the box's output through them to a terminator; then press **Find** again |
+| macOS asked about the local network | Allow it: DropDeck needs it to send to the node |
+| RDM finds nothing | Choose Art-Net (sACN has no RDM), and check the node answers and does RDM, the fixtures do RDM and are switched on, and the cable runs from the node's output through them to a terminator; then press **Find** again |
 | A fixture type RDM made has every channel Fixed | The fixture doesn't describe its channels, or that mode wasn't the one it was in: set each channel's What on the Fixture types page, or import its GDTF file and use that type instead |
 | RDM added fixtures that shouldn't be there, or moved some | Press **Undo** under the list: it takes out the fixtures and the fixture types that Add made, and moves the fixtures back on the fixtures themselves (until the next Find or Add, or the window closes) |
 | A moving head turns the wrong way | Set **Invert** for its Pan or Tilt on the Rig page |
-| A head swings too fast, or a fixture's colours flicker | Set its **Limits** on the Rig page: Move speed, Colour fade, Wheel wait or its own Flash limit |
-| A Light FX doesn't play on some fixtures | Check the button's **Fixtures** and **Kinds**, and the fixture type's **Kind** on the Fixture types page |
+| A head swings too fast, or a fixture's colours flicker | Set its **Limits** on the Rig page: Move speed, Colour fade or Wheel wait; Whole rig's Flash limit holds every fixture's flashes |
+| A Light FX doesn't play on some fixtures | Check the button's **Fixtures**, and the fixture type's **Kind** on the Fixture types page: an effect plays only where it suits |
+| A Light FX button is dimmed | No fixture in the rig suits it (Sparkle, Rise and the meters standing upright need fixtures with more than one cell): give it another effect (a meter laid *Horizontal* suits any fixture). It still plays when pressed |
 
 ## Picture and performance
 

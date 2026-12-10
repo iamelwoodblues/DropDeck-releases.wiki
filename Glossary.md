@@ -6,7 +6,7 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Auto | The auto-pilot that picks and takes presets on the beat |
 | Auto (tab) | The side tab with Auto's settings, and how TAKE, BREAKDOWN and DROP play |
 | Area | Where a fixture placed on the Rig page's picture reads, and how its cells lie there: *Strip*, *Line*, *Spot* or *Grid* (*Room* while it follows the room), and its *Turn* |
-| Auto gain | Lifting quiet music so a meter still fills the fixtures |
+| Auto gain | Every meter lifting quiet music so it still fills the fixtures (nothing to set) |
 | Background state | What the fixtures fall back to, when you switch it on (*Fade to: Background state*; what it shows is its *Background look*) |
 | Beat 1 | The first beat of the bar |
 | Blackout | A fade to black and back (FADE, B). Putting the fixtures out is *Lights off* |
@@ -40,7 +40,6 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Identify | Flashing one fixture white to tell which it is; a moving head nods |
 | Intensity | How bright one fixture is against the others, set on its Rig form |
 | Kind | What a fixture type is for, which decides the Light FX that suit its fixtures: *Pixels*, *One-cell*, *Moving head*, *Strobe* (on the *Fixture types* page) |
-| Kinds | Which kinds of fixture a Light FX plays on: *Suitable* (where the effect suits), *All*, *Pixels*, *One-cell*, *Moving heads*, *Strobes* |
 | Fixtures (a Light FX's) | The fixtures a Light FX plays on, ticked in its list: *All*, groups, fixtures (*Truss + 2*, *3 fixtures*) |
 | Order | How a Light FX's fixtures are split and take turns: *At once*, *One at a time*, *Odd/even*, *Left/right*… |
 | Mixed | Where the fixtures selected on the Rig page differ |
@@ -48,18 +47,19 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Light FX | The sixteen buttons that play effects on the fixtures |
 | Flashes, Runs, Washes, Textures, Music, Movers, Zoom | The families the Light FX effects are picked from |
 | Runs | The Light FX that run along and across the fixtures: Chase, Sweep, Ripple, Bounce, Rise, Rain, Build |
-| Movers | The Light FX that move the moving heads round their Aim: Circle, Figure 8, Pan wave, Tilt wave, Fan, Jump |
+| Movers | The Light FX that move the moving heads round their Home: Circle, Figure 8, Pan wave, Tilt wave, Fan, Jump |
 | Zoom | The Light FX that open and close the beams of fixtures with a zoom: Zoom pulse, Zoom wave, Zoom jump |
 | Default moves | What the moving heads play while no Light FX moves them: Movers and Zoom effects, all at once, each on its own fixtures |
-| Aim | Where a moving head points when nothing moves it: its Pan and Tilt, in degrees |
+| Home | Where a moving head points while no move plays: the Home pad, Home pan and Home tilt, in degrees; a group's Home adds to its heads' own |
+| A group's settings | Its own Intensity, Home, fans and limits, working on its fixtures as one on top of each one's own: Home and fans add (before Invert), Intensity multiplies, the stricter limit wins |
 | Invert | Turning a moving head's pan or tilt the other way |
 | Pan limit, Tilt limit | The part of its pan and tilt a moving head is kept within, whatever moves it |
-| Pan fan, Tilt fan | Spreading the selected moving heads' Aim evenly from left to right |
+| Pan fan, Tilt fan | Spreading the selected moving heads' Home evenly from left to right; a group's fan adds to theirs |
 | Levels | What one fixture sends on a channel nothing drives, in place of its type's Default |
-| Limits | How fast one fixture may change: *Move speed*, *Colour fade*, *Wheel wait*, *Flash limit* |
+| Limits | How fast one fixture may change: *Move speed*, *Colour fade*, *Wheel wait* |
 | Pan range, Tilt range | How far a moving head pans and tilts, end to end |
 | Curve | How a fixture's light follows its dimmer: *Linear*, *Square*, *S-curve* or *From file*; DropDeck undoes it |
-| Strobe | How a fixture with a shutter flashes for the strobe effects: *Dimmer*, *Shutter cut* or *Shutter strobe* (its fixture type's *Open*, *Closed*, *Slow strobe* and *Fast strobe* say how) |
+| Shutter cut | How a fixture whose shutter's *Closed* value its type knows flashes: the shutter cuts each flash while its colours hold; the rest flash with their dimmer |
 | Slot | One position of a colour wheel, with the value that turns the wheel to it and its colour |
 | Try | Plays a Light FX on the fixtures from its settings, while held |
 | Effects | A Light FX button's list of effects: each time it starts, it plays one of them at random |
@@ -83,7 +83,7 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | PROGRAM | The live monitor's title |
 | R. strobe | Random strobe, on a small button (Pads and FX, the phone) |
 | Rainbow | A Light FX colour that steps round the twelve light colours |
-| RDM | Finding fixtures through their boxes, setting their address and mode there, and adding them to the rig (*Find*, *Identify*, *Add*, *Add all*, *Undo*, *New type*, *Link*, *Send*; the first row of the *Fixture types* page) |
+| RDM | Finding fixtures through their nodes, setting their address and mode there, and adding them to the rig (*Find*, *Identify*, *Add*, *Add all*, *Undo*, *New type*, *Link*, *Send*; **Find** on the *Rig* page) |
 | Re-detect | Finding the tempo again |
 | Remove background | Keeping just the person in a camera's picture |
 | Repeat | Making a mode's cell-1 channels again for each of its cells |
@@ -91,10 +91,8 @@ DropDeck uses one name for each thing, on the Mac and on the phone.
 | Rig | The fixtures as a set |
 | Rig (page) | The Lights page where fixtures are added, set up and placed, in the room and on the picture (its view: *Room*, *Picture*) |
 | Rig bar | The fixtures as a fixed-width bar each divides, up to eight to a bar (a pixel fixture twice a mover's width), each with its ID, in the colours it shows: in the Lights tab, the Lights window's header and on the phone |
-| Rise time, Fall time | How slowly a meter's levels climb and fall (the Level meter, the Analyser, Bass pulse) |
 | Layout | How a meter lies on the rig: Vertical (up each fixture) or Horizontal (across the fixtures) |
 | Ramp | How far an effect eases up to speed and back down over each of its cycles |
-| HPF, LPF | The lowest and highest frequencies a meter hears (the Level meter, the Analyser, Bass pulse) |
 | Setup (tab) | The output, quality, library and app options |
 | Shrink / grow, Soften | Moving or softening the edge of a removed background |
 | Similar looks | Presets that look alike (*Find similar*) |
