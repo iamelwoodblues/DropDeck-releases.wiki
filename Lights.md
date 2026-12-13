@@ -48,7 +48,7 @@ The header, on every page, shows the connection status, what is in charge (*Ligh
 
 The pages are down the left, in two groups: *Set up* has [Fixture types](Rig-and-fixture-types#fixture-types), [Rig](Rig-and-fixture-types#rig), [Connection](#connection) and [Test](#test-and-calibration); *Show* has [Light FX](Light-FX-and-strobes#light-fx) and [Background & fade](#background--fade).
 
-Esc or **Done** closes the window and ends any test. A double-click on a slider puts it back as it began.
+Esc, **Done** or the pink × at the end of the header closes the window and ends any test. A double-click on a slider puts it back as it began.
 
 ## Connection
 

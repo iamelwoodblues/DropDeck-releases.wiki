@@ -94,6 +94,6 @@ Each has its own light effects, one picked at random each time, playing while th
 
 ## The caption
 
-<img src="images/caption.jpg" width="379" alt="PROGRAM's caption opened out: the preset's colours, movement and pace beside their icons">
+<img src="images/caption.jpg" width="372" alt="PROGRAM with the preset's name above it and its caption opened out below: the colours and the look beside their icons">
 
-Under PREVIEW and PROGRAM, the caption gives the preset's name and icons for its tags. Rest the mouse on the icons for their words: the look, movement, music and warnings, then speed, file, plays, custom tags, pack and where the tags came from. A heartbeat beside the icons shows DropDeck is watching the preset; see [Watching in Preview and live](Checking-presets#watching-in-preview-and-live).
+The caption gives the preset's name above PREVIEW and PROGRAM, and icons for its tags below them. Rest the mouse on the icons for their words: the look, movement, music and warnings, then speed, file, plays, custom tags, pack and where the tags came from. A heartbeat beside the icons shows DropDeck is watching the preset; see [Watching in Preview and live](Checking-presets#watching-in-preview-and-live).

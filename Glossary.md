@@ -20,7 +20,7 @@ DropDeck uses one name for each thing, on the Mac and on the phone. This list gi
 | [BREAKDOWN](Preview-and-PROGRAM) | The button (Z) that morphs to a calm preset until the drop; *Breakdown* in words |
 | [Calibration](Lights) | A still picture the output and the fixtures show at once, to match the fixtures to the projector |
 | [Camera](Overlays-and-pads#cameras) | A live picture from a USB camera, an iPhone or a capture card, as a layer or a pad; *CAM* in the list |
-| [caption](Preview-and-PROGRAM#the-caption) | The line under PREVIEW and PROGRAM with the preset's name and its tags' icons |
+| [caption](Preview-and-PROGRAM#the-caption) | The preset's name above PREVIEW and PROGRAM, and its tags' icons below them |
 | [cell](Rig-and-fixture-types) | One of a fixture's lit sections: a PAR has one, a tube 24 |
 | [Cell walk](Lights) | A test: one cell climbing from the floor on every fixture |
 | [Cells (a Light FX's)](Light-FX-and-strobes) | What a fixture's colour cells do while its strobe LEDs flash: *Keep*, *Dark* or *White* |
