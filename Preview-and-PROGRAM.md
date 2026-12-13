@@ -31,7 +31,7 @@ When the take is through, the two swap: the preset that was live waits in Previe
 
 ## The T-bar
 
-The T-bar beside TAKE fades Preview in by hand: drag it to the other end. It follows every take, so it rests at the end the next take starts from, and grabbing it during a take hands you the fade. Let go part way and the mix holds there until you move it or press TAKE.
+The T-bar beside TAKE fades Preview in by hand: drag it to the other end. It follows every take, easing in and out with TAKE's fill, so it rests at the end the next take starts from, and grabbing it during a take hands you the fade. Let go part way and the mix holds there until you move it or press TAKE.
 
 ## HOLD and FAVOURITE
 
