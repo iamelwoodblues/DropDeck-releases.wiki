@@ -16,7 +16,7 @@ Only phones on the Mac's own networks get an answer, never one through a VPN or 
 
 ## The phone's tabs
 
-The phone has the Mac's buttons and words, laid out for a phone. The waiting preset is **Next** (Preview on the Mac), and Favourites are **Faves**. Skipping the live preset, stopping the output and stopping the lights ask first.
+The phone has the Mac's buttons and words, laid out for a phone, over the Mac's pattern, which follows **Pattern beat** as the Mac's does. The waiting preset is **Next** (Preview on the Mac), and Favourites are **Faves**. Skipping the live preset, stopping the output and stopping the lights ask first.
 
 | Live | Lights | Performance |
 | --- | --- | --- |

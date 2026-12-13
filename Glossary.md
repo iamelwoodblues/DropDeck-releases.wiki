@@ -126,6 +126,7 @@ DropDeck uses one name for each thing, on the Mac and on the phone. This list gi
 | [PAR](Lights) | A simple fixed light with a wide beam of one colour; it has one cell |
 | [part](Light-FX-and-strobes) | One of the parts a Light FX's Order splits its fixtures into, *A*, *B*, *C*…, shown beside each ID on the rig bar (*0·A*) |
 | [Party lights](MIDI-and-the-X-Touch-Mini) | The X-Touch Mini's rings and buttons playing to the music once it is left alone for the *Wait* |
+| [pattern](The-console-at-a-glance) | The faint lines and points behind the console, its windows and the phone's page; **Pattern beat** in Setup sets how strongly they swell on the beat |
 | [Performance](Performance-panel-and-messages) | The panel with the live numbers (frame rate, load, heat), opened from the status bar; also a tab on the phone |
 | [phone remote](Phone-remote) | A page on a phone, on the Mac's own Wi-Fi, that plays DropDeck |
 | [phrase](Beat-sync-and-the-Audio-tab) | A group of bars, default 8, shown as *bar n/N* in the top bar |

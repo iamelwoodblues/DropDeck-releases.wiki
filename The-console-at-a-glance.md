@@ -8,6 +8,8 @@ The console is DropDeck's one window, in five areas. This page is a map; the pag
 4. **Side panel**: the pads and FX buttons (with a rig, the Light FX too) above eight tabs.
 5. **Status bar**: the output's health, the sound, MIDI, the lights, the check and messages.
 
+Behind the console lies a faint pattern of lines and points, and the Lights, help and welcome windows each have one of their own. The library, side panel and status bar show it blurred, as through frosted glass; the top bar is open over it. On the beat its points swell and its lines brighten, as strongly as **Pattern beat** in [Setup](Output-and-the-Setup-tab#app-settings) says. It lies still with no tempo, with Animations off, or with the Mac's *Reduce motion* on.
+
 ## Top bar
 
 ![The top bar](images/console-top-bar.jpg)

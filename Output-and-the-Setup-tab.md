@@ -45,6 +45,7 @@ At the top, a light and a word say where the output is (*Output off*, *Startingâ
 | Setting | What it does |
 | --- | --- |
 | Animations | Moves buttons, menus and panels smoothly, and rolls numbers and words that change into place; the Mac's *Reduce motion* is followed. Default on. |
+| Pattern beat | How strongly the pattern behind the console swells on the beat, on the Mac and the phone. 0% keeps it still. Double-click the slider for the default, 25%. |
 | Launch full screen | Opens the controls in full screen. Leaving full screen doesn't change it. Default off. |
 | Typeface | *Electrolize*, DropDeck's own, or *System*. Default *Electrolize*. |
 | Show welcome | Opens the welcome window. |
