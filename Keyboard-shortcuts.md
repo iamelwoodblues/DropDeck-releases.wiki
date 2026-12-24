@@ -17,12 +17,14 @@ These are DropDeck's keys and mouse shortcuts, in the console and in the Lights 
 
 | Key | What it does |
 | --- | --- |
-| ← ↑ ↓ → | Move through the presets. While the Lights window is open, the arrows are its own |
+| ← ↑ ↓ → | Move through the presets |
 | Return | Cue the selected preset |
 | I | Open the Info tab on the selected preset, or the one under the mouse |
 | S | Favourite the selected preset |
 | ⌘F | Search |
 | Esc | Close the Help window; otherwise clear the search |
+
+These wait while a window or a question is open in front of the library.
 
 ## Tempo and Auto keys
 
@@ -40,7 +42,7 @@ These are DropDeck's keys and mouse shortcuts, in the console and in the Lights 
 | ? | Open the Help window |
 | ⌘Q | Quit. DropDeck always asks first; while something is live, **Keep running** is the highlighted button |
 | Return | Press the highlighted button in the quit question and the update pop-up |
-| Esc | Close the Performance panel, the message list or the Lights window |
+| Esc | Leave the field you are typing in; otherwise close the Performance panel, the message list or the window |
 | Esc on the output | Turn the full-screen output into a window |
 | Tab | Move a bright focus ring from control to control, for working from the keyboard. A click hides it |
 
@@ -59,9 +61,9 @@ These are DropDeck's keys and mouse shortcuts, in the console and in the Lights 
 | ⌘-click | Add a fixture in the Rig page's list to the selection, or take it out |
 | ⇧-click | Select the run of fixtures from the last one picked to this one |
 | Drag on the Room plan | Select the fixtures inside the rectangle you draw; with ⌘ or ⇧, as well as those selected |
-| ← ↑ ↓ → | Nudge the selected fixtures on the Room plan, or the chosen area or group on the Picture view, by 1% a press (with ⇧, 5%). It works while the plan or picture has focus or the mouse is over it |
+| ← ↑ ↓ → | Nudge the selected fixtures on the Room plan, or those placed on the Picture view or the group selected there, by 1% a press (with ⇧, 5%). It works while the plan or picture has focus or the mouse is over it, and the other keys (Space, X, B…) still play the show |
 | ← ↑ ↓ → on the Home pad | Move the Home by 1° a press (with ⇧, 10°) while the pad has focus |
-| Esc | Close the Lights window and end any test, as **Done** does. While a question is open, answer it first |
+| Esc | Leave the field you are typing in; otherwise close the Lights window and end any test, as **Done** does. While a question is open, answer it first |
 
 ## Mouse shortcuts
 
@@ -79,3 +81,12 @@ These are DropDeck's keys and mouse shortcuts, in the console and in the Lights 
 | Right-click a pad or FX button | Edit it or set it up |
 | Click the engine light, FPS, FRAME, CPU or HEAT | Open the Performance panel |
 | Click LIGHTS in the status bar | Open the Lights window; right-click it for **Stop lights** or **Start lights** |
+
+## VoiceOver
+
+VoiceOver, the Mac's screen reader, works in the console and the Lights window. It reads each control's name, whether it is on or what it is set to, and its tooltip as help. A tile is read with its preset's name, and says when that preset is live, in Preview or a favourite.
+
+- VoiceOver's own keys move between the controls and press them, and so do Tab and Space.
+- To set a slider, press the number beside it and type a value. VoiceOver's keys for turning a slider up and down don't move it.
+- The T-bar and **MASTER** have no number to type. Use **TAKE**, **CUT** and **FADE**, or a MIDI control.
+- Status bar messages aren't read out as they arrive. **Show recent messages** in the status bar lists them.

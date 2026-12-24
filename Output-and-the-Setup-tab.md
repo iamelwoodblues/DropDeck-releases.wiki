@@ -2,11 +2,11 @@ The output is the full-screen picture the audience sees. DropDeck finds a projec
 
 ## Starting and stopping the output
 
-**STOP OUTPUT**, at the top right, turns the output black until **START OUTPUT**; it asks first while something is live. While the output is off, presets check at full speed, clicking a preset plays it in Preview, and Auto pauses. **Esc** on the output turns full screen into a window; pick a display in Setup to go full screen again.
+**STOP OUTPUT**, at the top right, turns the output black until **START OUTPUT**, which brings back the preset that was live; it asks first while something is live. While the output is off, presets check at full speed, clicking a preset plays it in Preview, and Auto pauses. **Esc** on the output turns full screen into a window; pick a display in Setup to go full screen again.
 
 ## Output display
 
-At the top, a light and a word say where the output is (*Output off*, *Starting…*, a display's name or *Windowed*); the tooltip gives its size and frame rate.
+At the top, a light and a word say where the output is (*Output off*, *Starting…*, a display's name or *Windowed*).
 
 | Setting | What it does |
 | --- | --- |
@@ -38,7 +38,7 @@ At the top, a light and a word say where the output is (*Output off*, *Starting�
 | --- | --- |
 | Live checks | Keeps checking presets while something is live, giving way to the show. Off gives the show the whole Mac. Default on. |
 | Review *n* heavy presets… | Opens the heavy presets; see [Checking presets](Checking-presets). |
-| Texture folders | Where presets find their pictures, besides your packs and DropDeck's own. **+ Add texture folder…** adds one; × removes it. A preset missing a texture shows the slashed-picture mark. |
+| Texture folders | Where presets find the pictures their own pack doesn't have, besides your other packs and DropDeck's own. **+ Add texture folder…** adds one; × removes it. A preset missing a texture shows the slashed-picture mark. |
 
 ## App settings
 

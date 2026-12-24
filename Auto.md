@@ -8,7 +8,7 @@
 
 With nothing live, Auto takes at once. It pauses while the output is off (*Paused*) and waits while BREAKDOWN or DROP plays.
 
-- Click a preset to choose what comes next; Auto takes it at the usual time.
+- Click a preset to choose what comes next; Auto takes it at the usual time. One chosen during a mix loads once the mix ends, and Auto keeps it. Auto replaces a choice only if it hasn't loaded 5 seconds after it could start.
 - **Cue another**, at the foot of the tab, picks a different preset for Preview.
 - **HOLD** (**H**) keeps the live preset until you release it (*Held*).
 - **TAKE** and **CUT** work at any time.
@@ -27,7 +27,7 @@ Under **Breakdown** and **Drop**, the tab sets how long each moment lasts and, o
 
 | Setting | What it does |
 | --- | --- |
-| Interval | How long each preset plays. 1 to 64 beats, bars or phrases, or 2 to 600 seconds; default 8 bars. |
+| Interval | How often Auto changes. 1 to 64 beats, bars or phrases, from one take to the next; or 2 to 600 seconds, from the end of the transition. Default 8 bars. |
 | No beat | How long each preset plays without a steady beat. 5 to 180 s; default 30 s. |
 | Order | How Auto picks; see [Auto orders](#auto-orders). Default *Shuffle*. |
 | From | *Browser view*, *All presets*, *Favourites* or *Cue list*. Default *Browser view*. |
@@ -36,11 +36,11 @@ Under **Breakdown** and **Drop**, the tab sets how long each moment lasts and, o
 
 ## Drops, heavy presets and Exclude
 
-The first three switches sit under *Smart*.
+Three switches follow **From**, then **Exclude**.
 
 | Setting | What it does |
 | --- | --- |
-| Drop cuts | Takes the next preset on the beat when the bass returns, if the live one has played 4 seconds. Its tooltip counts the drops. Default off. |
+| Drop cuts | Takes the next preset on the beat when the bass returns, if the live one has played 4 seconds. Default off. |
 | Avoid heavy | Skips presets too slow for this Mac. Default on. |
 | Match music | Picks calm presets in breakdowns, and punchy ones (strong on the beat, or fast) around drops. Default off. |
 | Exclude | Keeps out *Flashing* presets, those with *Missing textures*, and *Blackouts*: presets that are black or stay black in Preview. Default all off. |
@@ -51,10 +51,14 @@ The first three switches sit under *Smart*.
 | --- | --- |
 | Shuffle | Every preset once, in a random order |
 | Random | Any preset, but none played lately |
-| In order | Down the list |
+| In order | Down the list, then from the top again |
 | Flow | Presets close in look and energy to the one before, none twice until all have played |
 
+**In order** keeps its place through BREAKDOWN, DROP and presets you take from outside the list. Taking one in the list by hand moves its place there. A list sorted by plays (*Recently played*, *Most played*) is followed in the order it had when Auto began, since each take reorders it.
+
 **Flow** keeps the show smooth: each pick is near the last in colour, brightness, movement, flicker and beat. It picks among the four nearest, so the set still varies. *Match music* counts in Flow too.
+
+**Shuffle** and **Flow** carry on when their list changes, as *Recently played* and *Most played* do with each take: presets that have played wait until the rest have, and ones that join the list get their turn.
 
 ## What Auto never plays
 

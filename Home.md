@@ -1,4 +1,4 @@
-Written for DropDeck 0.10.16, 13 December 2026.
+Written for DropDeck 0.10.17, 24 December 2026.
 
 DropDeck is a macOS app that plays MilkDrop presets full screen on a second display while you run the show from your Mac, like a VJ desk. A preset is a small file that draws one kind of moving picture from the music. You line up the next preset in **Preview**, then **TAKE** it live on the beat, or switch on **Auto** and let DropDeck follow the music by itself.
 
@@ -6,10 +6,10 @@ DropDeck is a macOS app that plays MilkDrop presets full screen on a second disp
 
 |  |  |
 | --- | --- |
-| Platform | macOS 13 or later on Apple Silicon (M1 or later) |
-| Current version | 0.10.16 |
+| Platform | macOS 26 or later on Apple Silicon (M1 or later) |
+| Current version | 0.10.17 |
 | Presets | MilkDrop `.milk` and projectM `.prjm` files, imported by you |
-| Sound | Any audio input, or *Mac audio*, the Mac's own sound (macOS 14.2 or later) |
+| Sound | Any audio input, or *Mac audio*, the Mac's own sound |
 | Control | Mouse and keyboard, MIDI controllers, a phone on the same Wi-Fi |
 | Lights | Fixtures over Art-Net or sACN: PARs, washes, pixel bars, moving heads, strobes and the RZ360 tube |
 | Built on | MilkDrop, played by libprojectM 4.1.8; see [Acknowledgements and licences](Acknowledgements-and-licences) |

@@ -2,7 +2,7 @@ The sixteen Light FX buttons, Default moves and the strobes play on top of the s
 
 ## Light FX
 
-<img src="images/lights-fx-buttons.jpg" width="375" alt="The Light FX tab in the side panel: sixteen buttons, two of them lit in the colours they send">
+<img src="images/lights-fx-buttons.jpg" width="372" alt="The Light FX tab in the side panel: sixteen buttons, two of them lit in the colours they send">
 
 ### Playing Light FX
 
@@ -39,10 +39,10 @@ Click a button on the Lights window's **Light FX** page to set it up, and hold *
 | Colour | *Preset colours*, *Rainbow* (stepping round the twelve light colours), a light colour, or White. **Second colour** is the other half of Split and Stripes, and a meter's loud top. |
 | Blend | *Absolute* (default) owns its fixtures: they show the effect exactly, dark moments included. *Relative* lies over the picture, which plays on between its lights. |
 | Level, Dim show | How strongly it plays; how far it darkens the show around it. |
-| Fixtures | *All*, groups or single fixtures (*Truss + 2*). |
+| Fixtures | *All*, groups or single fixtures (*Truss + 2*). *None* once all of them have been taken out of the rig: it plays on nothing until you tick others. |
 | Order | How its fixtures split into parts: *At once*, *One at a time*, *Odd/even*, *Left/right* and more. One at a time plays each fixture on its own, the next once the one before has played its cycle. |
 | Parts, Stagger | Whether the parts *Take turns*, *Cascade* or play *Together*; and each fixture starting a little after its neighbour. |
-| Rate | How fast it cycles: 1 every 8 beats to 32 a beat. Movers, Zoom wave and Zoom jump count in seconds whatever the tempo, so a head never has to move faster than it can: 1 every 2 s to 1 every 4 min; default 8 s (Figure 8 12 s, Jump and Zoom jump 4 s). |
+| Rate | How fast it cycles: 1 every 8 beats to 32 a beat. Movers, Zoom wave and Zoom jump count in seconds whatever the tempo, so a head never has to move faster than it can: 1 every 2 s to 1 every 4 min; default 8 s (Figure 8 12 s, Jump and Zoom jump 4 s). Changed while it plays, a head or a zoom goes on from where it is. |
 | Ramp | Eases its speed up and down over each cycle. |
 | Size | How big its band, line, drops or blocks are; for Movers, how far the heads turn from Home; for Zoom, how far the beams open from their Level. |
 | Direction | Which way it travels, as the effect allows; for Zoom, *Wider* or *Narrower*. |
@@ -51,9 +51,9 @@ Click a button on the Lights window's **Light FX** page to set it up, and hold *
 | Mode | *Tap/hold* (default), *Toggle*, *Hold* (only while held) or *One shot*. |
 | Length | *Until off*, or a number of beats, bars, phrases or seconds. A button with a Length, or a One shot, plays to its end; a double press stops it sooner. |
 | Start | *Now*, on the next *Beat* or the next *Bar*. A press a moment late counts as on time. |
-| Fade in, Fade out | Up to 4 s each. |
+| Fade in, Fade out | Up to 4 s each. A Mover or Zoom effect started over another eases from that one's move, and back to it. |
 
-An effect that flashes (Random strobe, Stutter and the strobe effects) shows a warning under its Rate: strobing can affect people with photosensitive epilepsy. The warning names the **Flash limit**, the rate the button plays at when that limit slows it at the tempo now, and, with strobes in the rig, the **Strobe limit**. **Set limit** opens Whole rig, where both are set.
+An effect that flashes (Random strobe, Stutter and the strobe effects) shows a warning under its Rate: strobing can affect people with photosensitive epilepsy. The warning names the **Flash limit**; when that limit slows the button, the rate it plays at (a beat at the tempo now, or flashes a second for a Rate in Seconds and for Strobe build's Top speed); and, with strobes in the rig, the **Strobe limit**. **Set limit** opens Whole rig, where both are set.
 
 **Moving heads**, on an effect that isn't one of the Movers or Zoom, plays a move on the moving heads while the button plays: **Move** is *None* or one of the Movers, and **Fixtures** is *Same* (the heads among the button's fixtures), *All*, or the heads ticked. The move has its own Rate, Ramp, Size, Stagger and Direction.
 
@@ -61,7 +61,7 @@ An effect that flashes (Random strobe, Stutter and the strobe effects) shows a w
 
 ### A button's right-click menu
 
-<img src="images/lights-fx-menu.jpg" width="672" alt="A Light FX button's right-click menu: the families and their effects, Colour and Second colour, Blend, Level, Fixtures, Order, Stagger, Rate and Mode">
+<img src="images/lights-fx-menu.jpg" width="684" alt="A Light FX button's right-click menu: the families and their effects, Colour and Second colour, Blend, Level, Fixtures, Order, Stagger, Rate and Mode">
 
 A button's right-click menu in the side panel has the settings you change most during a show. **More settings…** opens the button on the Lights window's Light FX page.
 
@@ -99,3 +99,5 @@ Past 10 flashes a second, a strobe with a Strobe rate channel flashes on its own
 The **Strobe master** turns every strobe down, under Brightness. **Strobes off** stops every strobe flash on every fixture, R. strobe included, until you switch it back, and stays on after a restart. The Lights tab, Whole rig, MIDI and the phone have both.
 
 The **Strobe limit**, in Whole rig, caps the flashes a second of every fixture that strobes, counted over them all: 1 to 24, or *Off* at the top; default 10. Fixed limits hold as well: the strobes flash for 8 s at most, then pause for 4 s, and for no more than 30 s in a minute. While they pause, the window's header says *Strobes paused*. Fixtures that aren't strobes keep to the **Flash limit**.
+
+Both limits hold for each fixture, whatever flashes it: several effects at once, a Rate in flashes a second, and a tempo that changes under them. A flash that would come too soon waits until the limit allows it.

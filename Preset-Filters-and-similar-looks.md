@@ -2,7 +2,7 @@
 
 ## The Preset Filters window
 
-<img src="images/preset-filters.jpg" width="380" alt="The Preset Filters window open under its button: saved looks at the top, then the colours, brightness and energy">
+<img src="images/preset-filters.jpg" width="367" alt="The Preset Filters window open under its button: saved looks at the top, then the colours, brightness and energy">
 
 Click **Preset Filters** in the library's toolbar; the button shows how many filters are on. A filter on something the check finds hides presets not yet checked for it.
 
@@ -20,7 +20,7 @@ The filters that are on show above the tiles as chips, each with × to remove it
 
 ## Saved looks
 
-Once a filter is on, type a **Name** at the bottom of the window and click **Save**; **Clear** empties the filters. Saved looks are listed at the top: click one to use it, right-click it to delete it. A look in use shows above the tiles as a card; click the card to remove it. MIDI can use a saved look too.
+Once a filter is on, type a **Name** at the bottom of the window and click **Save**; **Clear** empties the filters. Saved looks are listed at the top: click one to use it, right-click it to delete it. A look in use shows above the tiles as a card; click the card to remove it. Saving under a name already in the list replaces that look. MIDI can use a saved look too.
 
 ## Find similar
 

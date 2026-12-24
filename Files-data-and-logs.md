@@ -17,6 +17,7 @@ This page lists where DropDeck keeps your presets, settings and logs, how to bac
 - To open your user Library, hold Option in Finder's **Go** menu and choose **Library**.
 - Right-click a pack in the library list › **Reveal** to open its folder.
 - DropDeck knows each preset by what is in its file. A renamed or moved preset keeps its favourite, tags and plays; an edited one keeps your own data and is checked again.
+- A setting that can't be read goes back to its default at the next start and the rest stay as they were. A message says so, and the file as it was is kept beside it as `settings.broken.json`.
 - The caches can go: DropDeck makes thumbnails and text layers again when it needs them.
 - Pictures on pads and layers, and texture folders you added, stay where they are on your Mac. DropDeck reads them there.
 
@@ -80,6 +81,6 @@ Older versions read preset folders where they were. The first launch of a newer 
 - Looking for an update asks GitHub for the latest release. The request carries DropDeck's version number and nothing else. **Update alerts** in Setup › Updates turns looking off, and an update downloads only when you press **Update**.
 - The sound is read live to follow the beat. It is never recorded.
 - A camera's pictures are never saved. They go to the output and to the small pictures in the Overlays tab and on the pads, and nowhere else. **Remove background** runs on the Mac.
-- The phone remote is off until you switch it on. It answers only the Mac itself and phones on the Mac's own network that have the pairing code, and its page loads nothing from anywhere else.
+- The phone remote is off until you switch it on. It answers only the Mac itself and phones on the Mac's own network that have the pairing code, which is never sent over the network, and its page loads nothing from anywhere else.
 - The lights send only through the network port you choose.
 - The logs stay on your Mac. They name your presets, folders and network ports, so read them before you share them.

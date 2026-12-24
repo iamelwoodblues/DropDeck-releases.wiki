@@ -2,7 +2,7 @@ DropDeck listens to the music, finds its tempo and Beat 1 of each bar, and times
 
 ## Spectrum and levels
 
-The tab opens with the **Spectrum** of the input; the status bar's AUDIO readout shows it in stereo, left channel above right. Under it, **Level** shows how loud the input is, **Onsets** flashes on each drum hit, and **Bass**, **Mid** and **Treble** show each part of the sound. If they stay still while music plays, DropDeck isn't hearing it: look at the **Input**.
+The tab opens with the **Spectrum** of the input; the status bar's AUDIO readout shows it in stereo, left channel above right. Under it, **Level** shows how loud the input is, **Hits** flashes on each drum hit, and **Bass**, **Mid** and **Treble** show each part of the sound. If they stay still while music plays, DropDeck isn't hearing it: look at the **Input**.
 
 ## Audio input
 
@@ -10,11 +10,11 @@ The tab opens with the **Spectrum** of the input; the status bar's AUDIO readout
 | --- | --- |
 | *Default input* | The Mac's current input, named beside it: the built-in microphone, a USB interface, a mixer feed |
 | A device by name | Any other input the Mac has |
-| *Mac audio* | Whatever plays on this Mac, such as a DJ app. Needs macOS 14.2 or later; on older macOS, use an app such as BlackHole, which passes the Mac's sound to other apps |
+| *Mac audio* | Whatever plays on this Mac, such as a DJ app |
 | *Test beat* | A built-in beat for trying DropDeck without music, at **Test BPM**: 70 to 180; default 124 |
 | *Off* | No sound |
 
-If only silence arrives, DropDeck says which permission to turn on in **System Settings › Privacy & Security**: *Microphone* for an input, *Screen & System Audio Recording* for Mac audio. An input that stops reconnects by itself.
+If only silence arrives, DropDeck says which permission to turn on in **System Settings › Privacy & Security**: *Microphone* for an input, *Screen & System Audio Recording* for Mac audio. An input that stops reconnects by itself. If an input chosen by name is unplugged, the Mac's default input stands in, with a warning in the Audio tab, the status bar and on the phone, until the chosen one is back; DropDeck then switches back to it within a few seconds.
 
 | Setting | What it does |
 | --- | --- |

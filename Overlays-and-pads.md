@@ -4,7 +4,9 @@
 
 **+ Add** adds a layer: **Image / GIF…** (a PNG or JPEG, transparency kept, or an animated GIF up to 8192 pixels a side), **Text** or **Camera**. **ON** / **OFF** beside it shows or hides every layer; pads still fire.
 
-The **Layers** list numbers each layer and shows its kind (IMG, GIF, T or CAM); MIDI's **Overlay 1** to **4** are the first four. Its tick shows or hides a layer, the arrows move it, and × deletes it. The layer lowest in the list draws last, on top of the others.
+The **Layers** list numbers each layer and shows its kind (IMG, GIF, T or CAM). Its tick shows or hides a layer, the arrows move it, and × deletes it. The layer lowest in the list draws last, on top of the others.
+
+The first 300 frames of a GIF play. All the GIFs on layers and pads share 768 MB of memory, with every pad's loaded ahead so it fires at once. While they fit, each is up to 1024 pixels a side; past that, the ones that take the most are made smaller until all of them do, and grow back when others are taken off. If a GIF looks soft, use a shorter one, or fewer.
 
 Click a layer to edit it. While it is selected in the Overlays tab and the output is on, PROGRAM outlines it: drag it there to move it, and pinch to resize it.
 
@@ -18,11 +20,12 @@ A pad opens in the Overlays tab's editor, with **FIRE** to try it live, **Image�
 
 The editor runs from **List colour** through what it shows, **Showing**, **Placement** and **Look** to **Motion**. A double-click puts a slider back to its default.
 
-<img src="images/overlays-tab.jpg" width="372" alt="The Overlays tab with a layer selected: List colour, Repeat and Motion area">
+<img src="images/overlays-tab.jpg" width="372" alt="The Overlays tab with a text layer selected: the layers, List colour, the text and its settings, and Showing">
 
 - **List colour** marks it in the lists with one of eight colours, or **None**. The picture doesn't change.
-- A picture has a **Name**; on a layer, **Replace image…** swaps it.
-- Text has its words, a font, **Colour**, **Outline**, **Shadow**, **Outline width** (0 to 24 px) and **Left**, **Centre** or **Right**.
+- A picture has a **Name**; on a layer, **Replace image…** swaps it. The old picture, or the text as it was, stays on the output until the new one is ready.
+- A picture whose file is missing, damaged or not a picture shows a warning sign on its pad or its row in the list, and a message names the file. Put the file back, or plug in the drive it is on, and it shows within a few seconds.
+- Text has its words, a font, **Colour**, **Outline**, **Shadow**, **Outline width** (0 to 24 px) and **Left**, **Centre** or **Right**. Any script can be typed: letters the font lacks come from another font on the Mac, and emoji keep their colours. A line longer than about 70 letters wraps.
 - A camera has the settings in [Cameras](#cameras).
 
 **Duplicate** copies a layer (*Logo copy*).

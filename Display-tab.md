@@ -2,7 +2,7 @@ The side panel's **Display** tab changes the whole live picture, whatever preset
 
 | Setting | What it does |
 | --- | --- |
-| Freeze | Holds the current frame. Default off. |
+| Freeze | Holds the current frame. Nothing goes live meanwhile: Auto waits, and TAKE, CUT, BREAKDOWN, DROP and the T-bar do nothing until Freeze is off; a mix it stopped then carries on. PROGRAM and the phone show *FROZEN*. It goes off when the output starts again. Default off. |
 | Blackout fade | How long **FADE** (**B**) takes to fade to black and back. 0 to 10 s; default 1 s. |
 | Speed | How fast presets move. 0.1× to 3×; default 1×. |
 | Zoom | Crops into the centre. 1× to 3×; default 1×. |

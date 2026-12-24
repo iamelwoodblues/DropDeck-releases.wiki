@@ -3,6 +3,7 @@ DropDeck **checks** every preset on your Mac: it plays it for a moment to a test
 ## When the check runs
 
 - **While you work**, one preset at a time. While something is live, only with **Live checks** on (in **Check…** and **Setup › Library**; default on), and it gives way to the show: it waits during a transition, while the picture stutters, a camera is live or the Mac is hot, and doesn't time speed.
+- **For the tiles on screen**, first: a tile with no thumbnail is checked next, with **Live checks** off too. While something is live it gives way to the show in the same way.
 - **With the output off**, at full speed, timing speed too. While the Mac is hot (HEAT red), it waits for it to cool before timing.
 - **When you ask**: **Check…** in the library's toolbar, or right-click › **Check again**.
 
@@ -23,7 +24,7 @@ The status bar shows *Checking 1,204 of 9,800 · about 3 min left*, with pause a
 | Colours | Up to three dots on a tile, and a rainbow dot for four or more colours |
 | Brightness, Darkness | very dark, dark or light; Stays lit, Dips dark or Blacks out |
 | Motion, Pace, Detail | The ways it moves; Slow, Medium or Fast; Minimal, Balanced or Busy |
-| Beat, Driver | Strong beat, Loose beat or Ignores beat; what it follows most: Bass, Hi-hats, Overall level or Mixed |
+| Beat, Reacts to | Strong beat, Loose beat or Ignores beat; what it follows most: Bass, Hi-hats, Overall level or Mixed |
 | Flashes | Some or Strong, as an amber or red bolt (⚠ on the phone) |
 | Textures | A slashed-picture mark when a texture it needs is missing |
 
@@ -38,7 +39,7 @@ During a transition two presets play at once, so each must fit in about half of 
 | *heavy* | Too slow for full resolution beside another preset | Plays at a lower resolution (*plays at 70%*) with **Adaptive resolution** on. With it off, **Avoid heavy** keeps it out of Auto if it won't fit at the render scale |
 | *too slow* | Too slow even at half resolution | Kept out of Auto while **Avoid heavy** is on (default on); hidden by *Hide slow* |
 
-The SPEED row in a preset's card also says whether a lower resolution would help, *spiky* when some frames take much longer than the rest, and *slow to load*. Adaptive resolution and render scale are in [Output and the Setup tab](Output-and-the-Setup-tab); Avoid heavy is in [Auto](Auto).
+The SPEED row in a preset's card also says whether a lower resolution would help, *spiky* when some frames take much longer than the rest, and *slow to load*. For a preset that didn't play when it was checked, it says *can't render* instead, and a note in the card and on the **Info** tab says why (*load fails*, *crashed* or *froze*). Adaptive resolution and render scale are in [Output and the Setup tab](Output-and-the-Setup-tab); Avoid heavy is in [Auto](Auto).
 
 A preset that runs slowly live or in Preview is marked heavy too, and a message says so; but while a camera is live, the check runs or the Mac is warm (HEAT amber or red), every preset is slower, so it is only skipped until you quit.
 
@@ -55,7 +56,7 @@ A preset black in Preview for 3 seconds, while music plays and nothing changes t
 
 ## Presets that fail
 
-A preset that won't load (*Load fails*), crashes a check, the hover preview or the output (*Crashed*), or freezes the output (*Froze*) goes to *Needs attention › Can't render*, and Auto skips it. If a preset takes the output down, a message names it, DropDeck won't use it again, and the output restarts. **Check again** checks it afresh.
+A preset that won't load (*Load fails*), crashes a check, the hover preview or the output (*Crashed*), or freezes the output (*Froze*) goes to *Needs attention › Can't render*, and Auto skips it. A check that crashes or hangs is tried once more by itself before it counts. If four presets in a row crash their checks, checking pauses: the Mac may be short of memory or its graphics may have failed. Press play in the status bar to go on. If a preset takes the output down, a message names it, DropDeck won't use it again, and the output restarts. **Check again** checks it afresh.
 
 ## Watching in Preview and live
 

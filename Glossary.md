@@ -166,7 +166,7 @@ DropDeck uses one name for each thing, on the Mac and on the phone. This list gi
 | [Stagger](Light-FX-and-strobes) | Each fixture of a Light FX starting a little after its neighbour |
 | [Stays black](Checking-presets) | A preset that stayed black in Preview on two cues, until it is checked again; Auto skips it while Exclude › Blackouts is on |
 | [Stop lights, Start lights](Lights) | DropDeck not driving the fixtures at all, and driving them again; the state is *Lights stopped* |
-| [Stop output, Start output](The-console-at-a-glance) | Turning the output off and on; the state is *Output off*. MIDI's **Stop output** does both |
+| [Stop output, Start output](The-console-at-a-glance) | Turning the output off and on; the state is *Output off*. MIDI's **Stop output** does both, and takes two presses to stop while something is live |
 | [strip](Rig-and-fixture-types) | What a fixture reads of the picture when it follows the room: Whole rig's *Strips*, *Across* or *Around* |
 | [strobe](Light-FX-and-strobes) | A fixture that strobes: its type's Kind is *Strobe*, or its mode has strobe LEDs. It is dark between the things that flash it |
 | [strobe cell](Rig-and-fixture-types) | One of a fixture's strobe sections |
@@ -183,7 +183,7 @@ DropDeck uses one name for each thing, on the Mac and on the phone. This list gi
 | [TAKE](Preview-and-PROGRAM) | Sending Preview live with a transition (Space) |
 | [T-bar](Preview-and-PROGRAM) | The lever in the take column for fading to Preview by hand |
 | [Test (a light colour's)](Rig-and-fixture-types) | Lighting one fixture type's fixtures in one light colour, the rest dark, to tune it by eye |
-| [texture](Output-and-the-Setup-tab) | A picture a preset draws with; presets find them in their pack, the texture pack inside DropDeck and your **Texture folders** |
+| [texture](Output-and-the-Setup-tab) | A picture a preset draws with; presets find them in their own pack first, then in your **Texture folders**, your other packs and the texture pack inside DropDeck |
 | [too slow](Checking-presets) | A preset that can't keep up even at half resolution; Auto skips it while **Avoid heavy** is on |
 | [transition](Preview-and-PROGRAM) | How TAKE brings the preset in Preview live: Morph, Crossfade, Cut and the rest |
 | [Try](Light-FX-and-strobes) | Playing a Light FX on the fixtures from its settings, while held |
@@ -194,6 +194,7 @@ DropDeck uses one name for each thing, on the Mac and on the phone. This list gi
 | [update](Output-and-the-Setup-tab#updates) | A newer DropDeck from GitHub: **Update**, **Look now**, **Restart**, **Skip version**, and the status bar's UPDATE chip |
 | [UV](Light-FX-and-strobes) | UV light: a channel's What, and the Light FX that alone lights it |
 | [VJ](Home) | A video jockey: someone who plays visuals live to music, as a DJ plays records |
+| [VoiceOver](Keyboard-shortcuts#voiceover) | The Mac's screen reader: it says aloud what is on the screen |
 | [Warm white, Cool white](Rig-and-fixture-types) | A warm or a cool white LED, apart from a plain White |
 | [Warmth](Rig-and-fixture-types) | How warm a fixture type's white is, shared between its whites or sent on its colour temperature |
 | [wash](Lights) | A fixture that floods an area with soft, even colour |

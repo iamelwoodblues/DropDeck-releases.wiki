@@ -7,11 +7,11 @@ Every change of preset goes through the two monitors at the top of the console. 
 - Right-click a tile and choose **Cue** or **Take**.
 - With MIDI, **Cue next**, **Cue previous** and **Cue random** step through what the library shows.
 
-With the output off, clicking a preset auditions it in Preview (*Auditioning*); it stays there when the output starts again.
+With the output off, clicking a preset auditions it in Preview, whose badge says *Output off*; it stays there when the output starts again.
 
 ## Preview's speed check
 
-While a preset waits in Preview, DropDeck times it: the badge says *checking…*, then *⚠ TOO SLOW 23 ms* if it can't keep up. It is then marked heavy, and Auto cues another. See [Speed badges](Checking-presets#speed-badges-heavy-and-too-slow).
+While a preset waits in Preview, DropDeck times it: the badge says *Checking*, then *Preset too slow* if it can't keep up. It is then marked heavy, and Auto cues another in its place, at once or as soon as Auto is switched on. See [Speed badges](Checking-presets#speed-badges-heavy-and-too-slow).
 
 ## Taking it live
 
@@ -23,26 +23,26 @@ Press **TAKE** or **Space**, or double-click PREVIEW. How a take plays is set at
 | Length | How long the blend takes; dimmed for Cut. 0.25 to 64 beats, or 0.1 to 30 seconds; default 8 beats. |
 | Start | When the take starts: Now, or the next Beat, Bar or Phrase. Default Beat. |
 
-While a take waits for its beat, TAKE says *WAITING* and counts down, and Preview's badge says *Taking in 2.0 beats*: press TAKE again to go now, or click **cancel**. While it mixes, PROGRAM says *MIXING 40%*; press TAKE again (*finish*) to finish at once. Auto can pick a transition at random; see [Auto](Auto).
+While a take waits for its beat, TAKE says *WAITING* and counts down, and Preview's badge says *Next preset in 2.0 beats*: press TAKE again to go now, or click **cancel**. Cue another preset meanwhile and TAKE goes with that one, as soon as it is ready. While it mixes, PROGRAM says how far the T-bar has got (*MIXING 40%*); press TAKE again (*finish*) to finish at once. Auto can pick a transition at random; see [Auto](Auto).
 
-![A take waiting for the bar: TAKE says WAITING, and Preview's badge counts down](images/take-waiting.jpg)
+![A take waiting for the phrase: TAKE says WAITING, and Preview's badge counts down](images/take-waiting.jpg)
 
 When the take is through, the two swap: the preset that was live waits in Preview, marked *Previous*, and TAKE swaps back. **CUT** (or **X**) switches at once, still on the beat, bar or phrase Start sets.
 
 ## The T-bar
 
-The T-bar beside TAKE fades Preview in by hand: drag it to the other end. It follows every take, easing in and out with TAKE's fill, so it rests at the end the next take starts from, and grabbing it during a take hands you the fade. Let go part way and the mix holds there until you move it or press TAKE.
+The T-bar beside TAKE fades Preview in by hand: drag it to the other end. It follows every take, easing in and out with TAKE's fill, so it rests at the end the next take starts from, and grabbing it during a take hands you the fade from where it is. A take pressed elsewhere (a key, MIDI, the phone) while you hold the T-bar takes it out of your hand. Let go part way and the mix holds there until you move it or press TAKE.
 
 ## HOLD and FAVOURITE
 
-- **HOLD** (or **H**) keeps what's live: Auto won't change it, and calls off a change it had planned, until you press HOLD again. TAKE and CUT still work. PROGRAM shows *HELD* meanwhile.
+- **HOLD** (or **H**) keeps what's live: Auto won't change it, and calls off a change it had planned, until you press HOLD again. TAKE and CUT still work. PROGRAM shows *HELD* meanwhile. With nothing live there is nothing to hold, and a message says so.
 - **FAVOURITE** (or **F**) stars the live preset, as the library's star does, and a message says so.
 
 Right-click either for **Learn MIDI shortcut…** or **Unmap**; map other controls in [MIDI](MIDI-and-the-X-Touch-Mini).
 
 ## MASTER and FADE
 
-**MASTER** is the output's level; double-click it for full. **FADE** (or **B**) fades the output to black, and back when pressed again, over the **Blackout fade** time in the [Display tab](Display-tab). PROGRAM shows *BLACKOUT* meanwhile.
+**MASTER** is the output's level; double-click it for full. **FADE** (or **B**) fades the output to black, and back when pressed again, over the **Blackout fade** time in the [Display tab](Display-tab). PROGRAM shows *BLACKOUT* meanwhile. If the output restarts during a blackout, it comes back black.
 
 ## PROGRAM's menu
 
@@ -54,6 +54,8 @@ Two buttons above TAKE for the music's big moments:
 
 - **BREAKDOWN** (or **Z**) morphs to a calm, gently moving preset, starting on the beat, bar or phrase Start sets, and holds it. Meanwhile a preset for the drop loads into Preview, so DROP is instant.
 - **DROP** (or **C**) cuts at once to a lively preset that follows the beat.
+
+Pressed during a mix, either ends the mix there and goes on. One whose preset hasn't loaded after 8 seconds is called off, and a message says so.
 
 | BREAKDOWN playing | DROP playing |
 | --- | --- |
@@ -94,6 +96,6 @@ Each has its own light effects, one picked at random each time, playing while th
 
 ## The caption
 
-<img src="images/caption.jpg" width="372" alt="PROGRAM with the preset's name above it and its caption opened out below: the colours and the look beside their icons">
+<img src="images/caption.jpg" width="375" alt="PROGRAM with the preset's name above it and its caption opened out below: the colours and the look beside their icons">
 
 The caption gives the preset's name above PREVIEW and PROGRAM, and icons for its tags below them. Rest the mouse on the icons for their words: the look, movement, music and warnings, then speed, file, plays, custom tags, pack and where the tags came from. A heartbeat beside the icons shows DropDeck is watching the preset; see [Watching in Preview and live](Checking-presets#watching-in-preview-and-live).

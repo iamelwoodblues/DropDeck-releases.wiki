@@ -1,10 +1,10 @@
 The **Performance** panel, opened from the status bar, shows how the output is running: its frame rate, stutters, frame times, the Mac's load and its heat. Messages, at the right of the status bar, say what DropDeck did and what to do next.
 
-<img src="images/performance.jpg" width="448" alt="The Performance panel: the frame rate and its chart, stutters, dropped frames, the audio delay and the frame time chart">
+<img src="images/performance.jpg" width="443" alt="The Performance panel: the frame rate and its chart, stutters, dropped frames, the audio delay and the frame time chart">
 
 ## Opening the Performance panel
 
-Click the engine light, FPS, FRAME, CPU or HEAT in the status bar. The panel opens above them; press Esc or click anywhere else to close it. On the phone, the **Performance** tab shows the main numbers (see [Phone remote](Phone-remote)).
+Click the engine light, FPS, FRAME, CPU or HEAT in the status bar, or reach the engine light with Tab and press Space. The panel opens above them; press Esc or click anywhere else to close it. On the phone, the **Performance** tab shows the main numbers (see [Phone remote](Phone-remote)).
 
 ## What the Performance panel shows
 

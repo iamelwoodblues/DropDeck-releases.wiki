@@ -32,7 +32,7 @@ From left to right:
 
 ![The live controls: PREVIEW, the take column, PROGRAM and MASTER](images/console-live-controls.jpg)
 
-From left to right: **PREVIEW**, the preset waiting to go live; the take column, with BREAKDOWN and DROP above TAKE, CUT, HOLD, FAVOURITE and the T-bar; **PROGRAM**, what the audience sees; and **MASTER**, the output's level, with **FADE**. Under each monitor, a caption gives the preset's name and icons for its tags. See [Preview and PROGRAM](Preview-and-PROGRAM).
+From left to right: **PREVIEW**, the preset waiting to go live; the take column, with BREAKDOWN and DROP above TAKE, CUT, HOLD, FAVOURITE and the T-bar; **PROGRAM**, what the audience sees; and **MASTER**, the output's level, with **FADE**. The [caption](Preview-and-PROGRAM#the-caption) gives each preset's name above its monitor and icons for its tags below. See [Preview and PROGRAM](Preview-and-PROGRAM).
 
 ## The library area
 

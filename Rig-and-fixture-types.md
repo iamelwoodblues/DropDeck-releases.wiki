@@ -6,17 +6,27 @@ On the left of the Rig page is the list: **Whole rig**, then the fixtures, then 
 
 ### Adding fixtures
 
-- **Add** puts in a fixture like the last one in the list, with the lowest free ID (0 to 63), on the first free channels, next in a row across the room. In an empty rig it is of the type last chosen, imported or made on Fixture types, else an RZ360.
+- **Add** puts in a fixture like the last one in the list, with the lowest free ID (0 to 63), on the first free channels, next in a row across the room, eight to a row, then between the rows. In an empty rig it is of the type last chosen, imported or made on Fixture types, else an RZ360.
 - **Import…** reads a whole rig from an **MVR file**, as lighting desks and CAD programs export it, with each fixture's name, ID, GDTF file, mode, address and place. If the rig has fixtures, choose **Replace** or **Add**. A fixture whose GDTF file isn't in the MVR file is left out, and the log says how many.
 - **Find**, under RDM on the Fixture types page, finds fixtures on the network (see [RDM](#rdm)).
 
-Untick a fixture in the list to keep it dark. Its universe and channels (*U1 · 1–72*) turn red while wrong. ⌘-click, ⇧-click and ⌘A select more than one, and so does dragging across the Room's floor.
+Untick a fixture in the list to keep it dark. × takes it out of the rig (see [Undo](#undo)): it goes dark, and a moving head stays where it points. Its universe and channels (*U1 · 1–72*) turn red while wrong. ⌘-click, ⇧-click and ⌘A select more than one, and so does dragging across the Room's floor.
+
+### Undo
+
+After a fixture or a group is taken out with ×, or an MVR file replaces the rig, a line under the list says what went, with **Undo**.
+
+- A fixture comes back with its address, place, Home, look and groups, and every Light FX button that played on it does again. If another fixture has its ID by then, it takes the lowest free one.
+- A group comes back with its settings and its fixtures.
+- After Replace, Undo brings the whole rig back and takes the file's fixtures out. The fixture types the file brought stay in the library.
+
+Undo works back through everything taken out since the Lights window opened, the last first.
 
 ### Shared channels and Make room
 
-Where fixtures share channels, a red line says so, with **Fix**. Fix moves all but one of them to the nearest free channels, with **Undo**. Fixtures linked by RDM are set to their new channels over RDM; set any other on the fixture.
+Where fixtures share channels, a red line says so, with **Fix**. Fix moves all but one of them to the nearest free channels, with **Undo** until fixtures are added or taken out. Fixtures linked by RDM are set to their new channels over RDM; set any other on the fixture.
 
-When a fixture type or mode takes more channels, **Make room** asks first. **Move** pushes the fixtures after it on as far as they overlap, those past channel 512 into a **Universe** you choose; **Leave** changes the mode alone; **Cancel** keeps things as they were.
+When a fixture type or mode takes more channels, on the Rig page or in the RDM list, **Make room** asks first. **Move** pushes the fixtures after it on as far as they overlap, those past channel 512 into a **Universe** you choose; **Leave** changes the mode alone; **Cancel** keeps things as they were.
 
 ### A fixture's form
 
@@ -60,7 +70,7 @@ A group's form has its **Name**, **Area** and **Turn**, and settings that work o
 
 **Room** is the room seen from above, the screen along the top. Drag a fixture to move it, or press a **Shape** (*Scatter*, *Row*, *Arc*, *Circle*, *Corners*) to arrange the selected fixtures, or all. Where a fixture stands decides when a Sweep or Ripple reaches it, its place in the Left/right, Front/back and In/out orders, and the strip it reads.
 
-**Picture** shows where each fixture reads the live picture. One that isn't placed reads the upright strip the room gives it, drawn dashed. Drag a fixture or group to place it, its corner to size it and its knob to turn it; double-click it to give it back to the room. The arrow keys nudge the selection in either view.
+**Picture** shows where each fixture reads the live picture. One that isn't placed reads the upright strip the room gives it, drawn dashed. Drag a fixture or group to place it, its corner to size it and its knob to turn it; double-click it to give it back to the room. In either view, dragging one of several selected fixtures moves them all, and the arrow keys nudge the selection.
 
 | Area | What it reads |
 | --- | --- |
@@ -73,7 +83,7 @@ A group placed on the picture is one area its fixtures share: a Line is cut into
 
 ## Whole rig and Look
 
-<img src="images/lights-whole-rig.jpg" width="665" alt="Whole rig's form on the Rig page: Follows, Strips, Width, Cell 1 and Flash limit; Saturation, Darks, Floor, Smoothing and Colour pick under Picture; Spread, Edges and Live colours under Colours">
+<img src="images/lights-whole-rig.jpg" width="665" alt="Whole rig's form on the Rig page: Follows, Strips, Width, Cell 1 and Flash limit; Saturation, Darks, Floor, Smoothing and Colour pick under Picture; Spread and Live colours under Colours; Strobe master, Strobes off and Strobe limit under Strobes">
 
 **Whole rig**, the first row of the Rig page's list, holds the rig's own settings. Every fixture follows them until it sets its own in its form's **Look** (**Follows**, **Saturation**, **Darks**, **Floor**, **Smoothing**, **Colour pick**), where each reads *Rig* until set. **Reset**, at the right of the Look heading, puts every one of these back to *Rig*; a double-click puts one slider back. So a pixel bar can read the picture while a moving head shows the colours.
 
@@ -105,7 +115,7 @@ With a strobe in the rig, Whole rig also has the **Strobe master**, **Strobes of
 
 The Fixture types page lists **RDM**, then each fixture type with where it came from (*GDTF* or *Made here*) and how many fixtures use it.
 
-- **Import…** reads a maker's GDTF file, from the maker or GDTF Share, the online library of GDTF files, with all the type's modes and channels. A channel DropDeck doesn't drive, such as focus, comes in as Fixed. Importing a type's file again keeps its Colours, Kind and RDM model.
+- **Import…** reads a maker's GDTF file, from the maker or GDTF Share, the online library of GDTF files, with all the type's modes and channels. A channel DropDeck doesn't drive, such as focus, comes in as Fixed. Importing a type's file again keeps everything you set on the type, and takes the rest from the file.
 - **New** makes a type by hand, with one mode to set up.
 - **Duplicate** copies a type to change.
 
@@ -124,7 +134,7 @@ Zoom plays only on a mode with a Zoom channel, and UV on one with a UV channel.
 
 ### Modes and channels
 
-**Mode** picks one of the type's channel layouts; + adds a copy of it, × removes one no fixture uses, and **Mode name** names it. A line under it sums the mode up (*17 channels · 1 cell · RGBW · dimmer · pan and tilt*).
+**Mode** picks one of the type's channel layouts; + adds a copy of it, × removes one no fixture uses, and **Mode name** names it. A fixture keeps its mode by name, so a name that is empty or another mode's is not taken: the mode keeps its last name, and a note says why, until another is typed. A line under it sums the mode up (*17 channels · 1 cell · RGBW · dimmer · pan and tilt*).
 
 | Setting | What it does |
 | --- | --- |
@@ -135,7 +145,7 @@ Zoom plays only on a mode with a Zoom channel, and UV on one with a UV channel.
 
 The **Channels** table has a row for each channel: its **Name**, as the manual gives it, **What** it does, the **Cell** it serves (*Whole* for every cell) and its **Default**. A **Fixed** channel's row is dimmed: it sends its Default, or the fixture's Level, whatever the show does. A What ending in *fine* is the second channel of a pair, for finer steps.
 
-Extra LEDs (whites, an amber, an **Other colour**, whose light colour you pick under the Whats) are used without setting anything. A colour wheel turns to the nearest slot on the beat, dark while it turns. A UV channel lights only for the UV Light FX.
+Extra LEDs (whites, an amber, an **Other colour**, whose light colour you pick under the Whats) are used without setting anything. A colour wheel turns to the nearest slot on the beat, dark while it turns. In a mode that mixes its colours the wheel stays open, and a light colour can be made with a slot instead. A UV channel lights only for the UV Light FX.
 
 ### Shutter, wheel and the other rows
 
@@ -155,11 +165,11 @@ With no **Open** value, the fixtures may stay dark, and the form warns of it. Sw
 
 ### A type's colours
 
-![A type's Colours: Balance and Warmth, the light colours table with one colour's Test on, and its mix](images/lights-colours.jpg)
+![A type's Colours: Balance, the light colours table with one colour's Test on, and its mix](images/lights-colours.jpg)
 
 A type that makes colour has **Colours** under its tables. They change only what its fixtures are sent, never what the screens show.
 
-- **Balance**: a slider for each colour the type mixes. Turn them down until its white matches the rest of the rig and the **White** calibration picture. **Reset** clears them.
+- **Balance**: a slider for each colour the type mixes. Turn them down until its white matches the rest of the rig and the **White** calibration picture; a CMY flag's keeps it that far in at white. **Reset** clears them.
 - **Warmth**: how warm its white is, shared between its warm and cool whites, or sent on its Colour temperature channel.
 - **Light colours**: the twelve colours the Light FX and the Background state use, and White. Each is **Made with** *Mix*, *Macro* (a macro you pick) or *Slot* (*Nearest*, or a slot you pick). Click a mixed colour's name to light the fixtures in it and see its mix; change it and it reads *Tuned*, and **Reset** makes it *Plain* again. The tuning holds while the fixtures follow the picture too.
 - **Test** lights the type's fixtures in one light colour, and every other fixture dark, to tune it by eye.
